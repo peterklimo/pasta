@@ -5,11 +5,6 @@ import 'package:go_router/go_router.dart';
 import '../../../state/providers.dart';
 
 /// Vyhladavanie podla celkoveho casu pripravy.
-///
-/// POZNAMKA: v aktualnom datasete (assets/data/dishes.json) su
-/// prepTimeMinutes/cookTimeMinutes zatial null pre vsetky jedla - tato
-/// obrazovka je funkcna, ale zoznam bude prazdny, kym sa casy nedoplnia
-/// (dalsi krok obsahovej prace, pozri README v datovej scheme).
 class TimeSearchScreen extends ConsumerWidget {
   const TimeSearchScreen({super.key});
 
@@ -51,7 +46,7 @@ class TimeSearchScreen extends ConsumerWidget {
                     child: Padding(
                       padding: EdgeInsets.all(16),
                       child: Text(
-                        'Žiadne jedlá nezodpovedajú filtru (alebo časy prípravy ešte neboli doplnené do datasetu).',
+                        'Žiadne jedlá nezodpovedajú filtru.',
                         textAlign: TextAlign.center,
                       ),
                     ),

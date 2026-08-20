@@ -11,11 +11,17 @@
       "parmezan"
     ],
     "description": "Bohato vajecne rezance podavane jednoducho s maslom a strúhanými hľuzovkami.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Z múky a väčšieho počtu žĺtkov vypracujte tuhé cesto, zabaľte ho a nechajte 30 minút odpočívať.",
+      "Cesto tenko vyvaľkajte (ideálne strojčekom na cestoviny) a nakrájajte na úzke rezance tajarin.",
+      "Uvarte v hojne osolenej vode 2 – 3 minúty, kým rezance nevyplávajú na hladinu.",
+      "Scedené rezance premiešajte s rozpusteným maslom priamo na panvici.",
+      "Podávajte ihneď s hoblinkami čerstvých hľuzoviek a strúhaným parmezánom."
+    ],
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 5,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/tajarin-al-tartufo.jpg"
   },
   {
@@ -32,11 +38,17 @@
       "salvia"
     ],
     "description": "Male stipnute plnene cestoviny typicke pre juzny Piemont.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Upečte teľacie, bravčové a králičie mäso dosucha, potom ho jemne pomelte s maslom a šalviou na plnku.",
+      "Z múky a vajec pripravte hladké cesto na cestoviny a nechajte ho odpočinúť.",
+      "Cesto tenko vyvaľkajte, na pásy naneste malé kôpky plnky a preložte.",
+      "Cesto medzi plnkou 'uštipnite' (plin) a poprerezávajte na malé vankúšiky.",
+      "Krátko uvarte v osolenej vode a podávajte s rozpusteným maslom a šalviou."
+    ],
+    "prepTimeMinutes": 60,
+    "cookTimeMinutes": 5,
+    "servings": 4,
+    "difficulty": "narocne",
     "imagePath": "assets/images/dishes/agnolotti-del-plin.jpg"
   },
   {
@@ -52,11 +64,17 @@
       "bravcove-maso"
     ],
     "description": "Rustikalne horske jedlo so sladkastym gastanovym cestom a rebierkami.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Rebierka opečte dozlata a potom pomaly duste s mrkvou, zelerom a kapustou do mäkka.",
+      "Z gaštanovej a pšeničnej múky pripravte cesto a nakrájajte na fettuccine.",
+      "Cestoviny uvarte v osolenej vode do mäkka.",
+      "Scedené fettuccine premiešajte s dusenou zeleninou a šťavou z rebierok.",
+      "Podávajte horúce, rebierka pridajte navrch."
+    ],
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 90,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/fettuccine-di-castagne-con-verze-e-costine.jpg"
   },
   {
@@ -71,11 +89,17 @@
       "speck"
     ],
     "description": "Alpske jedlo s francuzsko-svajciarskym vplyvom, s hnedym maslom a cibulou.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Z múky, vajec a mlieka vymiešajte hladké riedke cesto.",
+      "Cesto po malých kúskoch preškrabávajte do vriacej osolenej vody, kým nevyplávajú na povrch.",
+      "Na masle opražte nadrobno pokrájanú cibuľu a speck dozlata.",
+      "Scedené haluštičky premiešajte s opraženou cibuľou a speckom v hnedom masle.",
+      "Podávajte hneď, posypané strúhaným syrom."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/chnefflene.jpg"
   },
   {
@@ -92,11 +116,17 @@
       "syr-fontina"
     ],
     "description": "Husta polievka s bobmi, klobasou a syrom fontina.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Namočené bôby uvarte do mäkka spolu s klobásou a slaninou.",
+      "Pridajte nakrájaný chlieb a syr fontina, aby polievka zhustla.",
+      "Za stáleho miešania duste na miernom ohni, kým sa chlieb nerozvarí.",
+      "Dochuťte a nechajte chvíľu odstáť pred podávaním.",
+      "Podávajte horúce v hlbokom tanieri s kúskom klobásy navrch."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 60,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/favo.jpg"
   },
   {
@@ -113,11 +143,17 @@
       "syr-casera"
     ],
     "description": "Pohankove rezance s zemiakmi, kapustou a maslom, typicke pre Valtellinu.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Zemiaky a kapustu nakrájajte na kúsky a uvarte spolu s pohánkovými rezancami v osolenej vode.",
+      "Scedenú zmes vrstvite do zapekacej misy so syrom Casera.",
+      "Na masle opražte cesnak a šalviu dozlata.",
+      "Poliate horúcim maslom a premiešajte, kým sa syr nerozpustí.",
+      "Podávajte ihneď, posypané parmezánom."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/pizzoccheri.jpg"
   },
   {
@@ -133,11 +169,17 @@
       "slanina"
     ],
     "description": "Plnene cestoviny typu ravioli plnene zvyskami peceneho masa.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Zvyšky pečeného mäsa pomelte spolu so slaninou a strúhankou na plnku.",
+      "Z múky a vajec vypracujte cesto na cestoviny, nechajte odpočinúť.",
+      "Cesto tenko vyvaľkajte, vykrajujte krúžky, naplňte a preložte na polmesiačiky.",
+      "Uvarte v osolenej vode do mäkka.",
+      "Podávajte s rozpusteným maslom, slaninou a šalviou."
+    ],
+    "prepTimeMinutes": 60,
+    "cookTimeMinutes": 8,
+    "servings": 4,
+    "difficulty": "narocne",
     "imagePath": "assets/images/dishes/casoncelli.jpg"
   },
   {
@@ -154,11 +196,16 @@
       "syr-fontina"
     ],
     "description": "Chlebove knedlicky podavane vo vyvare alebo s maslom a salviou.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Nakrájaný chlieb zalejte teplým mliekom a nechajte napučať.",
+      "Pridajte vajcia, speck, syr fontina a trochu múky, aby cesto držalo tvar.",
+      "Vytvarujte guľky a uvarte vo vývare alebo osolenej vode 15 – 20 minút.",
+      "Scedené knedličky podávajte vo vývare, alebo prelejte rozpusteným maslom so šalviou."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/canederli.jpg"
   },
   {
@@ -172,11 +219,16 @@
       "maslo"
     ],
     "description": "Drobne haluskovite cestoviny podavane so zverinovym ragu alebo v polievke.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Z múky, vajec a trošky vody vymiešajte hladké husté cesto.",
+      "Cesto pretlačte cez strúhadlo na spätzle priamo do vriacej osolenej vody.",
+      "Uvarte, kým haluštičky nevyplávajú na povrch, potom scedťe.",
+      "Podávajte s rozpusteným maslom, alebo prelejte zverinovým ragú."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/spatzle.jpg"
   },
   {
@@ -191,11 +243,16 @@
       "sardinky"
     ],
     "description": "Hrube celozrnne bigoli s cibulovo-sardelovou omackou.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Cibuľu nakrájajte najemno a pomaly duste na oleji do sklovita.",
+      "Pridajte rozvarené sardinky a biele víno, dochuťte a nechajte prevariť.",
+      "Hrubé bigoli uvarte v osolenej vode do mäkka.",
+      "Scedené bigoli premiešajte priamo v panvici s cibuľovo-sardelovou omáčkou."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/bigoli-in-salsa.jpg"
   },
   {
@@ -209,11 +266,16 @@
       "paradajky"
     ],
     "description": "Bigoli s bohatym kacacim ragu.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Kačacie mäso opečte dozlata a potom pomaly duste s paradajkami niekoľko hodín do mäkka.",
+      "Mäso vyberte, odkostite a vráťte späť do omáčky rozdrobené.",
+      "Hrubé bigoli uvarte v osolenej vode.",
+      "Scedené cestoviny premiešajte s kačacím ragú a podávajte horúce."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 90,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/bigoli-s-kacacim-ragu.jpg"
   },
   {
@@ -230,11 +292,17 @@
       "maslo"
     ],
     "description": "Polmesiacikove ravioli so sladko-slanou plnkou, typicke pre Friuli.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Zemiaky uvarte a rozmixujte s tvarohom, nasekanými hruškami a škoricou na sladko-slanú plnku.",
+      "Z múky a vajec pripravte cesto, tenko vyvaľkajte a vykrajujte kolieska.",
+      "Naplňte plnkou, preložte na polmesiačiky a dobre zatlačte okraje.",
+      "Uvarte v osolenej vode do mäkka.",
+      "Podávajte poliate rozpusteným maslom."
+    ],
+    "prepTimeMinutes": 60,
+    "cookTimeMinutes": 8,
+    "servings": 4,
+    "difficulty": "narocne",
     "imagePath": "assets/images/dishes/cjarsons.jpg"
   },
   {
@@ -249,11 +317,16 @@
       "salvia"
     ],
     "description": "Halusky z tekvice podavane s maslom a salviou.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Tekvicu upečte a rozmixujte na pyré, zmiešajte s múkou na hladké cesto.",
+      "Cesto vyvaľkajte na valčeky a nakrájajte na haluštičky.",
+      "Uvarte v osolenej vode, kým nevyplávajú na povrch.",
+      "Podávajte poliate rozpusteným maslom a šalviou."
+    ],
+    "prepTimeMinutes": 40,
+    "cookTimeMinutes": 5,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/tekvicove-gnocchi.jpg"
   },
   {
@@ -272,11 +345,16 @@
       "cesnak"
     ],
     "description": "Krutene cestoviny s klasickym janovskym pestom, zemiakmi a fazulkami.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Z múky a vody vypracujte cesto a rukou vytvarujte krútené trofie.",
+      "Zemiaky a zelené fazuľky nakrájajte a pridajte do hrnca k cestovinám počas varenia.",
+      "Bazalku, cesnak, píniové oriešky a olej rozotrite v mažiari alebo mixéri na pesto, primiešajte parmezán.",
+      "Scedené cestoviny so zeleninou premiešajte s pestom."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/trofie-al-pesto.jpg"
   },
   {
@@ -293,11 +371,15 @@
       "cesnak"
     ],
     "description": "Ploche uzke rezance s janovskym pestom.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Bazalku, cesnak, píniové oriešky, olej a parmezán rozmixujte na hladké pesto.",
+      "Trenette uvarte v osolenej vode podľa návodu.",
+      "Scedené cestoviny premiešajte priamo s pestom, prípadne pridajte lyžicu vody z varenia."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/trenette-al-pesto.jpg"
   },
   {
@@ -315,11 +397,17 @@
       "cervene-vino"
     ],
     "description": "Vajecne rezance s klasickym bolonskym ragu.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Na oleji opražte najemno pokrájanú mrkvu, cibuľu a zeler.",
+      "Pridajte mleté mäso a opečte dozlata.",
+      "Podlejte červeným vínom, nechajte odpariť, potom pridajte paradajky.",
+      "Ragú pomaly duste na miernom ohni aspoň hodinu a pol.",
+      "Uvarené tagliatelle premiešajte s ragú a podávajte posypané parmezánom."
+    ],
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 120,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/tagliatelle-alla-bolognese.jpg"
   },
   {
@@ -336,11 +424,17 @@
       "muskatovy-oriesok"
     ],
     "description": "Plnene prstencove cestoviny podavane vo vyvare.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Bravčové mäso, prosciutto a mortadelu pomelte spolu s parmezánom a muškátovým orieškom na plnku.",
+      "Z múky a vajec pripravte cesto, tenko vyvaľkajte a nakrájajte na štvorčeky.",
+      "Naplňte, preložte a stočte do tvaru tortellini.",
+      "Uvarte krátko vo vriacom mäsovom vývare.",
+      "Podávajte priamo vo vývare."
+    ],
+    "prepTimeMinutes": 90,
+    "cookTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "narocne",
     "imagePath": "assets/images/dishes/tortellini-in-brodo.jpg"
   },
   {
@@ -357,11 +451,17 @@
       "parmezan"
     ],
     "description": "Vrstvene zapekane cestoviny s bolonskym ragu a besamelom.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Pripravte bolonské ragú (mleté mäso, zelenina, paradajky) a nechajte ho pomaly dusiť.",
+      "Z masla, múky a mlieka pripravte hladký béšamel.",
+      "Uvarené alebo čerstvé plátky cestovín striedavo vrstvite s ragú, béšamelom a parmezánom.",
+      "Zapekajte v rúre dozlata a do prevarenia.",
+      "Pred krájaním nechajte niekoľko minút odstáť."
+    ],
+    "prepTimeMinutes": 45,
+    "cookTimeMinutes": 45,
+    "servings": 6,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/lasagne-al-forno.jpg"
   },
   {
@@ -376,11 +476,16 @@
       "paradajky"
     ],
     "description": "Hrube rucne valcovane spagety s cesnakovo-paradajkovou omackou.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Z múky, vody a trošky oleja vypracujte tuhšie cesto bez vajec.",
+      "Rukou vyvaľkajte hrubšie povrazce cesta (pici).",
+      "Cesnak podusrte na oleji, pridajte paradajky a nechajte zhustnúť.",
+      "Uvarené pici premiešajte s omáčkou a podávajte posypané syrom."
+    ],
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/pici-allaglione.jpg"
   },
   {
@@ -395,11 +500,16 @@
       "cervene-vino"
     ],
     "description": "Siroke rezance s bohatym ragu z diviaciny.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Diviacinu marinujte cez noc v červenom víne s bylinkami.",
+      "Mäso opečte dozlata a potom pomaly duste s paradajkami a marinádou niekoľko hodín.",
+      "Mäso rozdrobte alebo nakrájajte na kúsky a vráťte do omáčky.",
+      "Uvarené pappardelle premiešajte s ragú z diviny."
+    ],
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 150,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/pappardelle-al-cinghiale.jpg"
   },
   {
@@ -415,11 +525,16 @@
       "hluzovky-truffles"
     ],
     "description": "Rezance s klobasou z Norcie, smotanou a hluzovkami.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Klobásu z Norcie rozdrobte a opečte na panvici.",
+      "Podlejte smotanou, pridajte strúhaný pecorino a nechajte zhustnúť.",
+      "Strangozzi uvarte v osolenej vode.",
+      "Premiešajte s omáčkou a navrch nastrúhajte čerstvé hľuzovky."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/strangozzi-alla-norcina.jpg"
   },
   {
@@ -434,11 +549,16 @@
       "cili"
     ],
     "description": "Hrube rucne robene spagety s pikantnou cesnakovo-paradajkovou omackou.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Cesnak nakrájajte na plátky a podusrte na oleji spolu s čili.",
+      "Pridajte paradajky a duste do zhustnutia omáčky.",
+      "Hrubé umbricelli uvarte v osolenej vode.",
+      "Scedené cestoviny premiešajte s pikantnou paradajkovo-cesnakovou omáčkou."
+    ],
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/umbricelli-allaglione.jpg"
   },
   {
@@ -455,11 +575,17 @@
       "parmezan"
     ],
     "description": "Vrstvene cestoviny typu lasagne s bohatym mäsovym ragu.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Kačacie, králičie a bravčové mäso spolu s vnútornosťami pomaly duste do mäkka na bohaté ragú.",
+      "Pripravte béšamel z masla, múky a mlieka.",
+      "Plátky cestovín striedavo vrstvite s ragú, béšamelom a parmezánom.",
+      "Zapekajte v rúre do zlatista.",
+      "Pred porciovaním nechajte pár minút odstáť."
+    ],
+    "prepTimeMinutes": 60,
+    "cookTimeMinutes": 45,
+    "servings": 6,
+    "difficulty": "narocne",
     "imagePath": "assets/images/dishes/vincisgrassi.jpg"
   },
   {
@@ -474,11 +600,16 @@
       "vajcia"
     ],
     "description": "Netradicna sladka verzia tagliolini podavana na Nanebovstupenie.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Z múky a vajec pripravte cesto, tenko vyvaľkajte a nakrájajte na tenké tagliolini.",
+      "Vajcia, mlieko a cukor prešľahajte dohladka.",
+      "Vo vriacom vývare krátko uvarte tagliolini.",
+      "Vlejte vaječno-mliečnu zmes a jemne prehrievajte, kým nezhustne."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/tagliolini-in-brodo-sladke.jpg"
   },
   {
@@ -494,11 +625,16 @@
       "cierne-korenie"
     ],
     "description": "Klasicke rimske spagety s vajcom, guanciale a pecorinom.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Guanciale nakrájajte na kocky a opečte dochrumkava bez oleja.",
+      "Vajcia rozšľahajte so strúhaným pecorinom a hrubo mletým čiernym korením.",
+      "Spaghetti uvarte v osolenej vode al dente.",
+      "Scedené spaghetti premiešajte mimo ohňa s guanciale a vaječnou zmesou, kým nevznikne krémová omáčka."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/spaghetti-alla-carbonara.jpg"
   },
   {
@@ -514,11 +650,16 @@
       "cili"
     ],
     "description": "Bucatini s paradajkovou omackou, guanciale a chilli.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Guanciale nakrájajte na kocky a opečte dochrumkava.",
+      "Pridajte paradajky a čili, krátko preduste.",
+      "Bucatini uvarte v osolenej vode.",
+      "Premiešajte s omáčkou a podávajte posypané pecorinom."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 25,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/bucatini-allamatriciana.jpg"
   },
   {
@@ -532,11 +673,16 @@
       "cierne-korenie"
     ],
     "description": "Minimalisticke jedlo z pecorina a cierneho korenia.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Tonnarelli uvarte v menej osolenej vode, vodu z varenia si odložte.",
+      "Čierne korenie nasucho opražte na panvici, kým nezavonia.",
+      "Pecorino rozmiešajte s trochou vody z varenia na hladkú pastu.",
+      "Scedené cestoviny mimo ohňa premiešajte s korením a syrovou pastou, kým nevznikne krémová omáčka."
+    ],
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 12,
+    "servings": 2,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/cacio-e-pepe.jpg"
   },
   {
@@ -552,11 +698,16 @@
       "paradajky"
     ],
     "description": "Hranate spagety s bohatym mäsovym ragu.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Cesto na cestoviny pretlačte cez strunovú 'gitaru' na hranaté spaghetti alla chitarra.",
+      "Jahňacie, bravčové a hovädzie mäso opečte a pomaly duste s paradajkami do mäkka.",
+      "Cestoviny uvarte v osolenej vode.",
+      "Premiešajte s bohatým mäsovým ragú a podávajte posypané syrom."
+    ],
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 90,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/spaghetti-alla-chitarra.jpg"
   },
   {
@@ -572,11 +723,16 @@
       "zeler"
     ],
     "description": "Husty pokrm z fazule a kratkych tagliatelle.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Fazuľu uvarte do mäkka spolu s mrkvou a zelerom.",
+      "Pridajte paradajky a nechajte poduste.",
+      "Krátke tagliatelle (sagne) uvarte priamo v tejto zmesi do mäkka.",
+      "Podávajte horúce ako hustú polievku."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 60,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/sagne-e-fagioli.jpg"
   },
   {
@@ -591,11 +747,16 @@
       "pecorino"
     ],
     "description": "Cavatelli s klobasou alebo brokolicou a pecorinom.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Klobásu rozdrobte a opečte, prípadne pridajte brokolicu a krátko poduste.",
+      "Cavatelli uvarte v osolenej vode do mäkka.",
+      "Scedené cestoviny premiešajte s klobásou alebo brokolicou.",
+      "Podávajte posypané strúhaným pecorinom."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/cavatelli-al-sugo.jpg"
   },
   {
@@ -612,11 +773,16 @@
       "petrzlen"
     ],
     "description": "Spagety s morskymi mislami vongole, cesnakom a bielym vinom.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Mušle vongole nechajte pár hodín v slanej vode, aby sa zbavili piesku.",
+      "Cesnak a čili opražte na oleji, pridajte mušle a podlejte bielym vínom.",
+      "Mušle duste pod pokrievkou, kým sa neotvoria.",
+      "Uvarené spaghetti premiešajte s mušľami a šťavou, posypte petržlenom."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/spaghetti-alle-vongole.jpg"
   },
   {
@@ -630,11 +796,16 @@
       "cibula"
     ],
     "description": "Ziti s dlho dusenou cibulovo-hovadzou omackou 'genovese'.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Cibuľu nakrájajte najemno a spolu s hovädzím mäsom pomaly duste niekoľko hodín na miernom ohni, kým cibuľa úplne nezmäkne.",
+      "Mäso vyberte, omáčku podľa potreby scedťe alebo nechajte hustú.",
+      "Ziti uvarte v osolenej vode.",
+      "Premiešajte s cibuľovo-mäsovou omáčkou a podávajte posypané syrom."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 180,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/ziti-alla-genovese.jpg"
   },
   {
@@ -651,11 +822,16 @@
       "cesnak"
     ],
     "description": "Pikantne spagety s ancovickami, olivami a kapracami.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Cesnak opražte na oleji, pridajte ančovičky a nechajte sa rozpustiť.",
+      "Pridajte paradajky, olivy a kapary, krátko preduste.",
+      "Spaghetti uvarte v osolenej vode.",
+      "Premiešajte s pikantnou omáčkou a podávajte ihneď."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/spaghetti-alla-puttanesca.jpg"
   },
   {
@@ -670,11 +846,16 @@
       "cesnak"
     ],
     "description": "Velke rurkovite cestoviny s moraskymi plodmi.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Cesnak opražte na oleji, pridajte morské plody a krátko opečte.",
+      "Podlejte paradajkami a nechajte krátko poduste.",
+      "Paccheri uvarte v osolenej vode al dente.",
+      "Premiešajte s morskými plodmi a podávajte s petržlenom."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/paccheri-ai-frutti-di-mare.jpg"
   },
   {
@@ -690,11 +871,16 @@
       "pecorino"
     ],
     "description": "Cestoviny v tvare usok s kelom siatym a ancovickami.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Kel siaty (cime di rapa) očistite a nakrájajte.",
+      "Cesnak a ančovičky opražte na oleji, pridajte kel a poduste do mäkka.",
+      "Orecchiette uvarte v tej istej vode ako kel.",
+      "Scedené cestoviny premiešajte so zeleninou a podávajte posypané pecorinom."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/orecchiette-alle-cime-di-rapa.jpg"
   },
   {
@@ -710,11 +896,16 @@
       "bobkovy-list"
     ],
     "description": "Cestoviny s cicerom, z casti vyprazane, z casti varene.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Cícer namočte a uvarte do mäkka s bobkovým listom.",
+      "Časť cestovín (tria) osmažte na oleji dochrumkava.",
+      "Zvyšné cestoviny uvarte klasicky vo vode.",
+      "Uvarené a vyprážané cestoviny zmiešajte s cícerom a paradajkami."
+    ],
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 30,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/ciceri-e-tria.jpg"
   },
   {
@@ -729,11 +920,16 @@
       "cesnak"
     ],
     "description": "Cestoviny s chrumkavymi susenymi paprikami a strúhankou.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Strúhanku opražte na oleji do zlatista a chrumkava.",
+      "Sušené papriky krátko osmažte na horúcom oleji, kým nezhrubnú.",
+      "Strascinati uvarte v osolenej vode.",
+      "Premiešajte s cesnakom, strúhankou a chrumkavými paprikami."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/strascinati-con-mollica-e-peperoni-cruschi.jpg"
   },
   {
@@ -749,11 +945,16 @@
       "jahnacie-maso"
     ],
     "description": "Plnene ravioli s ovcim masovym ragu.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Jahňacie mäso pomaly duste do mäkka a rozdrobte na ragú.",
+      "Šunku, petržlen a ricottu zmiešajte na plnku.",
+      "Z cesta vykrajujte kolieska, naplňte a preložte na ravioli.",
+      "Uvarte v osolenej vode a podávajte poliate jahňacím ragú."
+    ],
+    "prepTimeMinutes": 60,
+    "cookTimeMinutes": 8,
+    "servings": 4,
+    "difficulty": "narocne",
     "imagePath": "assets/images/dishes/ravioli-alla-potentina.jpg"
   },
   {
@@ -771,11 +972,16 @@
       "pecorino"
     ],
     "description": "Dlhe krutene cestoviny s hribami a klobasou z oblasti Sila.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Cesto rukou zatočte okolo tenkej ihlice na typický tvar fileja.",
+      "Hríby a klobásu opražte na oleji, pridajte paradajky a guanciale.",
+      "Cestoviny uvarte v osolenej vode.",
+      "Premiešajte s omáčkou a posypte caciocavallo a pecorinom."
+    ],
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 30,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/fileja-alla-silana.jpg"
   },
   {
@@ -790,11 +996,16 @@
       "paradajky"
     ],
     "description": "Rigatoni s pikantnou klobasou nduja.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Nduju rozpustite na panvici s trochou oleja.",
+      "Pridajte paradajky a čili, krátko preduste.",
+      "Rigatoni uvarte v osolenej vode.",
+      "Premiešajte s pikantnou omáčkou a podávajte horúce."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/rigatoni-alla-silana.jpg"
   },
   {
@@ -810,11 +1021,16 @@
       "bazalka"
     ],
     "description": "Cestoviny s vyprazanym baklazanom, paradajkovou omackou a ricottou salata.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Baklažán nakrájajte na kocky, osoľte a nechajte odstáť, potom osmažte dozlata.",
+      "Pripravte jednoduchú paradajkovú omáčku s cesnakom a bazalkou.",
+      "Rigatoni uvarte v osolenej vode.",
+      "Premiešajte s paradajkovou omáčkou a vyprážaným baklažánom, posypte ricottou salata."
+    ],
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 30,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/pasta-alla-norma.jpg"
   },
   {
@@ -830,11 +1046,15 @@
       "bazalka"
     ],
     "description": "Krutene cestoviny s trapanskym pestom z mandli a paradajok.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Paradajky, mandle, cesnak a bazalku rozmixujte na hrubšie trapanské pesto.",
+      "Busiate uvarte v osolenej vode al dente.",
+      "Scedené cestoviny premiešajte priamo s pestom, podľa potreby zrieďte vodou z varenia."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/busiate-al-pesto-trapanese.jpg"
   },
   {
@@ -851,11 +1071,16 @@
       "safran"
     ],
     "description": "Bucatini so sardinkami, divym feniklom a safranom.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Divý fenikel uvarte v osolenej vode, vodu si odložte.",
+      "Na oleji opražte cibuľu, pridajte sardinky, hrozienka, píniové oriešky a šafran.",
+      "Bucatini uvarte vo vode od fenikla.",
+      "Premiešajte cestoviny so sardinkovou omáčkou a fenikelom."
+    ],
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 30,
+    "servings": 4,
+    "difficulty": "stredne",
     "imagePath": "assets/images/dishes/pasta-con-le-sarde.jpg"
   },
   {
@@ -871,11 +1096,16 @@
       "pecorino"
     ],
     "description": "Drobne ryhovane gnocchetti so safranovo-paradajkovou omackou a klobasou.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Klobásu rozdrobte a opečte na oleji.",
+      "Pridajte paradajky a šafran, nechajte zhustnúť.",
+      "Malloreddus uvarte v osolenej vode.",
+      "Premiešajte s omáčkou a posypte strúhaným pecorinom."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 30,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/malloreddus-alla-campidanese.jpg"
   },
   {
@@ -891,11 +1121,16 @@
       "olivovy-olej"
     ],
     "description": "Sardinske pripekane gulocky z cesta so susenou rybacou ikrou.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Fregolu opražte nasucho v panvici, kým mierne nezhnedne.",
+      "Podlejte vývarom a duste ako rizoto, kým nezmäkne.",
+      "Pridajte cesnak, petržlen a olivový olej.",
+      "Pred podávaním navrch nastrúhajte bottargu."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "lahke",
     "imagePath": "assets/images/dishes/fregola-con-la-bottarga.jpg"
   },
   {
@@ -911,11 +1146,16 @@
       "pecorino"
     ],
     "description": "Plnene cestoviny podobne knedlickam, typicke pre Sardiniu.",
-    "recipeSteps": [],
-    "prepTimeMinutes": null,
-    "cookTimeMinutes": null,
-    "servings": null,
-    "difficulty": null,
+    "recipeSteps": [
+      "Zemiaky uvarte, rozpučte a zmiešajte s mätou, cesnakom a pecorinom na plnku.",
+      "Z múky a vody pripravte cesto, tenko vyvaľkajte a vykrajujte kolieska.",
+      "Naplňte plnkou a rukou zaštipujte do tvaru klasu.",
+      "Uvarte v osolenej vode a podávajte poliate rozpusteným maslom alebo paradajkovou omáčkou."
+    ],
+    "prepTimeMinutes": 60,
+    "cookTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "narocne",
     "imagePath": "assets/images/dishes/culurgiones.jpg"
   }
 ]

@@ -4,6 +4,17 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../data/models/dish.dart';
 import '../../../state/providers.dart';
 
+String _difficultyLabel(Difficulty difficulty) {
+  switch (difficulty) {
+    case Difficulty.lahke:
+      return 'Ľahké';
+    case Difficulty.stredne:
+      return 'Stredné';
+    case Difficulty.narocne:
+      return 'Náročné';
+  }
+}
+
 class DishDetailScreen extends ConsumerWidget {
   const DishDetailScreen({super.key, required this.dishId});
 
@@ -44,6 +55,30 @@ class DishDetailScreen extends ConsumerWidget {
               if (shape != null)
                 Text('Tvar cestovín: ${shape.name}',
                     style: Theme.of(context).textTheme.titleMedium),
+              const SizedBox(height: 12),
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: [
+                  if (dish.totalTimeMinutes != null)
+                    Chip(
+                      avatar: const Icon(Icons.timer_outlined, size: 18),
+                      label: Text('${dish.totalTimeMinutes} min spolu'
+                          ' (príprava ${dish.prepTimeMinutes ?? 0}'
+                          ' + varenie ${dish.cookTimeMinutes ?? 0})'),
+                    ),
+                  if (dish.servings != null)
+                    Chip(
+                      avatar: const Icon(Icons.restaurant_outlined, size: 18),
+                      label: Text('${dish.servings} porcie'),
+                    ),
+                  if (dish.difficulty != null)
+                    Chip(
+                      avatar: const Icon(Icons.bar_chart, size: 18),
+                      label: Text(_difficultyLabel(dish.difficulty!)),
+                    ),
+                ],
+              ),
               const SizedBox(height: 12),
               Text(dish.description),
               const SizedBox(height: 16),
