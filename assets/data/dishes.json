@@ -1,0 +1,921 @@
+[
+  {
+    "id": "tajarin-al-tartufo",
+    "nameIt": "Tajarin al tartufo",
+    "nameSk": null,
+    "regionId": "piemonte",
+    "pastaShapeId": "tajarin",
+    "keyIngredientIds": [
+      "maslo",
+      "hluzovky-truffles",
+      "parmezan"
+    ],
+    "description": "Bohato vajecne rezance podavane jednoducho s maslom a strúhanými hľuzovkami.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/tajarin-al-tartufo.jpg"
+  },
+  {
+    "id": "agnolotti-del-plin",
+    "nameIt": "Agnolotti del plin",
+    "nameSk": null,
+    "regionId": "piemonte",
+    "pastaShapeId": "agnolotti-del-plin",
+    "keyIngredientIds": [
+      "telacie-maso",
+      "bravcove-maso",
+      "kralicie-maso",
+      "maslo",
+      "salvia"
+    ],
+    "description": "Male stipnute plnene cestoviny typicke pre juzny Piemont.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/agnolotti-del-plin.jpg"
+  },
+  {
+    "id": "fettuccine-di-castagne-con-verze-e-costine",
+    "nameIt": "Fettuccine di castagne con verze e costine",
+    "nameSk": null,
+    "regionId": "valle-daosta",
+    "pastaShapeId": "fettuccine-di-castagne",
+    "keyIngredientIds": [
+      "kapusta",
+      "mrkva",
+      "zeler",
+      "bravcove-maso"
+    ],
+    "description": "Rustikalne horske jedlo so sladkastym gastanovym cestom a rebierkami.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/fettuccine-di-castagne-con-verze-e-costine.jpg"
+  },
+  {
+    "id": "chnefflene",
+    "nameIt": "Chnéffléne",
+    "nameSk": null,
+    "regionId": "valle-daosta",
+    "pastaShapeId": "chnefflene",
+    "keyIngredientIds": [
+      "maslo",
+      "cibula",
+      "speck"
+    ],
+    "description": "Alpske jedlo s francuzsko-svajciarskym vplyvom, s hnedym maslom a cibulou.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/chnefflene.jpg"
+  },
+  {
+    "id": "favo",
+    "nameIt": "Favò",
+    "nameSk": null,
+    "regionId": "valle-daosta",
+    "pastaShapeId": "maltagliati",
+    "keyIngredientIds": [
+      "boby",
+      "klobasa",
+      "chlieb",
+      "slanina",
+      "syr-fontina"
+    ],
+    "description": "Husta polievka s bobmi, klobasou a syrom fontina.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/favo.jpg"
+  },
+  {
+    "id": "pizzoccheri",
+    "nameIt": "Pizzoccheri",
+    "nameSk": null,
+    "regionId": "lombardia",
+    "pastaShapeId": "pizzoccheri",
+    "keyIngredientIds": [
+      "pohankova-muka",
+      "zemiaky",
+      "kapusta",
+      "maslo",
+      "syr-casera"
+    ],
+    "description": "Pohankove rezance s zemiakmi, kapustou a maslom, typicke pre Valtellinu.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/pizzoccheri.jpg"
+  },
+  {
+    "id": "casoncelli",
+    "nameIt": "Casoncelli",
+    "nameSk": null,
+    "regionId": "lombardia",
+    "pastaShapeId": "casoncelli",
+    "keyIngredientIds": [
+      "bravcove-maso",
+      "maslo",
+      "salvia",
+      "slanina"
+    ],
+    "description": "Plnene cestoviny typu ravioli plnene zvyskami peceneho masa.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/casoncelli.jpg"
+  },
+  {
+    "id": "canederli",
+    "nameIt": "Canederli",
+    "nameSk": null,
+    "regionId": "trentino-alto-adige",
+    "pastaShapeId": "canederli",
+    "keyIngredientIds": [
+      "chlieb",
+      "mlieko",
+      "vajcia",
+      "speck",
+      "syr-fontina"
+    ],
+    "description": "Chlebove knedlicky podavane vo vyvare alebo s maslom a salviou.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/canederli.jpg"
+  },
+  {
+    "id": "spatzle",
+    "nameIt": "Spätzle",
+    "nameSk": null,
+    "regionId": "trentino-alto-adige",
+    "pastaShapeId": "spatzle",
+    "keyIngredientIds": [
+      "vajcia",
+      "maslo"
+    ],
+    "description": "Drobne haluskovite cestoviny podavane so zverinovym ragu alebo v polievke.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/spatzle.jpg"
+  },
+  {
+    "id": "bigoli-in-salsa",
+    "nameIt": "Bigoli in salsa",
+    "nameSk": null,
+    "regionId": "veneto",
+    "pastaShapeId": "bigoli",
+    "keyIngredientIds": [
+      "cibula",
+      "biele-vino",
+      "sardinky"
+    ],
+    "description": "Hrube celozrnne bigoli s cibulovo-sardelovou omackou.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/bigoli-in-salsa.jpg"
+  },
+  {
+    "id": "bigoli-s-kacacim-ragu",
+    "nameIt": "Bigoli s kačacím ragú",
+    "nameSk": null,
+    "regionId": "veneto",
+    "pastaShapeId": "bigoli",
+    "keyIngredientIds": [
+      "kacacie-maso",
+      "paradajky"
+    ],
+    "description": "Bigoli s bohatym kacacim ragu.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/bigoli-s-kacacim-ragu.jpg"
+  },
+  {
+    "id": "cjarsons",
+    "nameIt": "Cjarsons",
+    "nameSk": null,
+    "regionId": "friuli-venezia-giulia",
+    "pastaShapeId": "cjarsons",
+    "keyIngredientIds": [
+      "zemiaky",
+      "tvaroh",
+      "hrusky",
+      "skorica",
+      "maslo"
+    ],
+    "description": "Polmesiacikove ravioli so sladko-slanou plnkou, typicke pre Friuli.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/cjarsons.jpg"
+  },
+  {
+    "id": "tekvicove-gnocchi",
+    "nameIt": "Tekvicové gnocchi",
+    "nameSk": null,
+    "regionId": "friuli-venezia-giulia",
+    "pastaShapeId": "gnocchi",
+    "keyIngredientIds": [
+      "tekvica",
+      "maslo",
+      "salvia"
+    ],
+    "description": "Halusky z tekvice podavane s maslom a salviou.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/tekvicove-gnocchi.jpg"
+  },
+  {
+    "id": "trofie-al-pesto",
+    "nameIt": "Trofie al pesto",
+    "nameSk": null,
+    "regionId": "liguria",
+    "pastaShapeId": "trofie",
+    "keyIngredientIds": [
+      "bazalka",
+      "olivovy-olej",
+      "zemiaky",
+      "zelene-fazulky",
+      "parmezan",
+      "piniove-oriesky",
+      "cesnak"
+    ],
+    "description": "Krutene cestoviny s klasickym janovskym pestom, zemiakmi a fazulkami.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/trofie-al-pesto.jpg"
+  },
+  {
+    "id": "trenette-al-pesto",
+    "nameIt": "Trenette al pesto",
+    "nameSk": null,
+    "regionId": "liguria",
+    "pastaShapeId": "trenette",
+    "keyIngredientIds": [
+      "bazalka",
+      "olivovy-olej",
+      "parmezan",
+      "piniove-oriesky",
+      "cesnak"
+    ],
+    "description": "Ploche uzke rezance s janovskym pestom.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/trenette-al-pesto.jpg"
+  },
+  {
+    "id": "tagliatelle-alla-bolognese",
+    "nameIt": "Tagliatelle alla Bolognese",
+    "nameSk": null,
+    "regionId": "emilia-romagna",
+    "pastaShapeId": "tagliatelle",
+    "keyIngredientIds": [
+      "mlete-maso",
+      "mrkva",
+      "cibula",
+      "zeler",
+      "paradajky",
+      "cervene-vino"
+    ],
+    "description": "Vajecne rezance s klasickym bolonskym ragu.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/tagliatelle-alla-bolognese.jpg"
+  },
+  {
+    "id": "tortellini-in-brodo",
+    "nameIt": "Tortellini in brodo",
+    "nameSk": null,
+    "regionId": "emilia-romagna",
+    "pastaShapeId": "tortellini",
+    "keyIngredientIds": [
+      "bravcove-maso",
+      "prosciutto",
+      "mortadela",
+      "parmezan",
+      "muskatovy-oriesok"
+    ],
+    "description": "Plnene prstencove cestoviny podavane vo vyvare.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/tortellini-in-brodo.jpg"
+  },
+  {
+    "id": "lasagne-al-forno",
+    "nameIt": "Lasagne al forno",
+    "nameSk": null,
+    "regionId": "emilia-romagna",
+    "pastaShapeId": "lasagne",
+    "keyIngredientIds": [
+      "mlete-maso",
+      "paradajky",
+      "maslo",
+      "mlieko",
+      "parmezan"
+    ],
+    "description": "Vrstvene zapekane cestoviny s bolonskym ragu a besamelom.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/lasagne-al-forno.jpg"
+  },
+  {
+    "id": "pici-allaglione",
+    "nameIt": "Pici all'aglione",
+    "nameSk": null,
+    "regionId": "toscana",
+    "pastaShapeId": "pici",
+    "keyIngredientIds": [
+      "cesnak",
+      "olivovy-olej",
+      "paradajky"
+    ],
+    "description": "Hrube rucne valcovane spagety s cesnakovo-paradajkovou omackou.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/pici-allaglione.jpg"
+  },
+  {
+    "id": "pappardelle-al-cinghiale",
+    "nameIt": "Pappardelle al cinghiale",
+    "nameSk": null,
+    "regionId": "toscana",
+    "pastaShapeId": "pappardelle",
+    "keyIngredientIds": [
+      "diviacie-maso",
+      "paradajky",
+      "cervene-vino"
+    ],
+    "description": "Siroke rezance s bohatym ragu z diviaciny.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/pappardelle-al-cinghiale.jpg"
+  },
+  {
+    "id": "strangozzi-alla-norcina",
+    "nameIt": "Strangozzi alla Norcina",
+    "nameSk": null,
+    "regionId": "umbria",
+    "pastaShapeId": "strangozzi",
+    "keyIngredientIds": [
+      "klobasa",
+      "smotana",
+      "pecorino",
+      "hluzovky-truffles"
+    ],
+    "description": "Rezance s klobasou z Norcie, smotanou a hluzovkami.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/strangozzi-alla-norcina.jpg"
+  },
+  {
+    "id": "umbricelli-allaglione",
+    "nameIt": "Umbricelli all'aglione",
+    "nameSk": null,
+    "regionId": "umbria",
+    "pastaShapeId": "umbricelli",
+    "keyIngredientIds": [
+      "cesnak",
+      "paradajky",
+      "cili"
+    ],
+    "description": "Hrube rucne robene spagety s pikantnou cesnakovo-paradajkovou omackou.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/umbricelli-allaglione.jpg"
+  },
+  {
+    "id": "vincisgrassi",
+    "nameIt": "Vincisgrassi",
+    "nameSk": null,
+    "regionId": "marche",
+    "pastaShapeId": "vincisgrassi",
+    "keyIngredientIds": [
+      "kacacie-maso",
+      "kralicie-maso",
+      "bravcove-maso",
+      "vnutornosti",
+      "parmezan"
+    ],
+    "description": "Vrstvene cestoviny typu lasagne s bohatym mäsovym ragu.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/vincisgrassi.jpg"
+  },
+  {
+    "id": "tagliolini-in-brodo-sladke",
+    "nameIt": "Tagliolini in brodo (sladké)",
+    "nameSk": null,
+    "regionId": "marche",
+    "pastaShapeId": "tagliolini",
+    "keyIngredientIds": [
+      "mlieko",
+      "cukor",
+      "vajcia"
+    ],
+    "description": "Netradicna sladka verzia tagliolini podavana na Nanebovstupenie.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/tagliolini-in-brodo-sladke.jpg"
+  },
+  {
+    "id": "spaghetti-alla-carbonara",
+    "nameIt": "Spaghetti alla Carbonara",
+    "nameSk": null,
+    "regionId": "lazio",
+    "pastaShapeId": "spaghetti",
+    "keyIngredientIds": [
+      "vajcia",
+      "guanciale",
+      "pecorino",
+      "cierne-korenie"
+    ],
+    "description": "Klasicke rimske spagety s vajcom, guanciale a pecorinom.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/spaghetti-alla-carbonara.jpg"
+  },
+  {
+    "id": "bucatini-allamatriciana",
+    "nameIt": "Bucatini all'Amatriciana",
+    "nameSk": null,
+    "regionId": "lazio",
+    "pastaShapeId": "bucatini",
+    "keyIngredientIds": [
+      "guanciale",
+      "paradajky",
+      "pecorino",
+      "cili"
+    ],
+    "description": "Bucatini s paradajkovou omackou, guanciale a chilli.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/bucatini-allamatriciana.jpg"
+  },
+  {
+    "id": "cacio-e-pepe",
+    "nameIt": "Cacio e pepe",
+    "nameSk": null,
+    "regionId": "lazio",
+    "pastaShapeId": "tonnarelli",
+    "keyIngredientIds": [
+      "pecorino",
+      "cierne-korenie"
+    ],
+    "description": "Minimalisticke jedlo z pecorina a cierneho korenia.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/cacio-e-pepe.jpg"
+  },
+  {
+    "id": "spaghetti-alla-chitarra",
+    "nameIt": "Spaghetti alla chitarra",
+    "nameSk": null,
+    "regionId": "abruzzo",
+    "pastaShapeId": "spaghetti-alla-chitarra",
+    "keyIngredientIds": [
+      "jahnacie-maso",
+      "bravcove-maso",
+      "hovadzie-maso",
+      "paradajky"
+    ],
+    "description": "Hranate spagety s bohatym mäsovym ragu.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/spaghetti-alla-chitarra.jpg"
+  },
+  {
+    "id": "sagne-e-fagioli",
+    "nameIt": "Sagne e fagioli",
+    "nameSk": null,
+    "regionId": "abruzzo",
+    "pastaShapeId": "sagne",
+    "keyIngredientIds": [
+      "fazula",
+      "paradajky",
+      "mrkva",
+      "zeler"
+    ],
+    "description": "Husty pokrm z fazule a kratkych tagliatelle.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/sagne-e-fagioli.jpg"
+  },
+  {
+    "id": "cavatelli-al-sugo",
+    "nameIt": "Cavatelli al sugo",
+    "nameSk": null,
+    "regionId": "molise",
+    "pastaShapeId": "cavatelli",
+    "keyIngredientIds": [
+      "klobasa",
+      "brokolica",
+      "pecorino"
+    ],
+    "description": "Cavatelli s klobasou alebo brokolicou a pecorinom.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/cavatelli-al-sugo.jpg"
+  },
+  {
+    "id": "spaghetti-alle-vongole",
+    "nameIt": "Spaghetti alle vongole",
+    "nameSk": null,
+    "regionId": "campania",
+    "pastaShapeId": "spaghetti",
+    "keyIngredientIds": [
+      "musle-vongole",
+      "cesnak",
+      "cili",
+      "biele-vino",
+      "petrzlen"
+    ],
+    "description": "Spagety s morskymi mislami vongole, cesnakom a bielym vinom.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/spaghetti-alle-vongole.jpg"
+  },
+  {
+    "id": "ziti-alla-genovese",
+    "nameIt": "Ziti alla genovese",
+    "nameSk": null,
+    "regionId": "campania",
+    "pastaShapeId": "ziti",
+    "keyIngredientIds": [
+      "hovadzie-maso",
+      "cibula"
+    ],
+    "description": "Ziti s dlho dusenou cibulovo-hovadzou omackou 'genovese'.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/ziti-alla-genovese.jpg"
+  },
+  {
+    "id": "spaghetti-alla-puttanesca",
+    "nameIt": "Spaghetti alla puttanesca",
+    "nameSk": null,
+    "regionId": "campania",
+    "pastaShapeId": "spaghetti",
+    "keyIngredientIds": [
+      "ancovicky",
+      "olivy",
+      "kapary",
+      "paradajky",
+      "cesnak"
+    ],
+    "description": "Pikantne spagety s ancovickami, olivami a kapracami.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/spaghetti-alla-puttanesca.jpg"
+  },
+  {
+    "id": "paccheri-ai-frutti-di-mare",
+    "nameIt": "Paccheri ai frutti di mare",
+    "nameSk": null,
+    "regionId": "campania",
+    "pastaShapeId": "paccheri",
+    "keyIngredientIds": [
+      "morske-plody-mix",
+      "paradajky",
+      "cesnak"
+    ],
+    "description": "Velke rurkovite cestoviny s moraskymi plodmi.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/paccheri-ai-frutti-di-mare.jpg"
+  },
+  {
+    "id": "orecchiette-alle-cime-di-rapa",
+    "nameIt": "Orecchiette alle cime di rapa",
+    "nameSk": null,
+    "regionId": "puglia",
+    "pastaShapeId": "orecchiette",
+    "keyIngredientIds": [
+      "kel-siaty-cime-di-rapa",
+      "cesnak",
+      "ancovicky",
+      "pecorino"
+    ],
+    "description": "Cestoviny v tvare usok s kelom siatym a ancovickami.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/orecchiette-alle-cime-di-rapa.jpg"
+  },
+  {
+    "id": "ciceri-e-tria",
+    "nameIt": "Ciceri e tria",
+    "nameSk": null,
+    "regionId": "puglia",
+    "pastaShapeId": "tria",
+    "keyIngredientIds": [
+      "cicer",
+      "paradajky",
+      "mrkva",
+      "bobkovy-list"
+    ],
+    "description": "Cestoviny s cicerom, z casti vyprazane, z casti varene.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/ciceri-e-tria.jpg"
+  },
+  {
+    "id": "strascinati-con-mollica-e-peperoni-cruschi",
+    "nameIt": "Strascinati con mollica e peperoni cruschi",
+    "nameSk": null,
+    "regionId": "basilicata",
+    "pastaShapeId": "strascinati",
+    "keyIngredientIds": [
+      "susene-papriky-peperoni-cruschi",
+      "struhanka",
+      "cesnak"
+    ],
+    "description": "Cestoviny s chrumkavymi susenymi paprikami a strúhankou.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/strascinati-con-mollica-e-peperoni-cruschi.jpg"
+  },
+  {
+    "id": "ravioli-alla-potentina",
+    "nameIt": "Ravioli alla potentina",
+    "nameSk": null,
+    "regionId": "basilicata",
+    "pastaShapeId": "ravioli",
+    "keyIngredientIds": [
+      "sunka",
+      "petrzlen",
+      "ricotta",
+      "jahnacie-maso"
+    ],
+    "description": "Plnene ravioli s ovcim masovym ragu.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/ravioli-alla-potentina.jpg"
+  },
+  {
+    "id": "fileja-alla-silana",
+    "nameIt": "Fileja alla Silana",
+    "nameSk": null,
+    "regionId": "calabria",
+    "pastaShapeId": "fileja",
+    "keyIngredientIds": [
+      "hriby",
+      "klobasa",
+      "paradajky",
+      "guanciale",
+      "caciocavallo",
+      "pecorino"
+    ],
+    "description": "Dlhe krutene cestoviny s hribami a klobasou z oblasti Sila.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/fileja-alla-silana.jpg"
+  },
+  {
+    "id": "rigatoni-alla-silana",
+    "nameIt": "Rigatoni alla Silana",
+    "nameSk": null,
+    "regionId": "calabria",
+    "pastaShapeId": "rigatoni",
+    "keyIngredientIds": [
+      "nduja-pikantna-klobasa",
+      "cili",
+      "paradajky"
+    ],
+    "description": "Rigatoni s pikantnou klobasou nduja.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/rigatoni-alla-silana.jpg"
+  },
+  {
+    "id": "pasta-alla-norma",
+    "nameIt": "Pasta alla Norma",
+    "nameSk": null,
+    "regionId": "sicilia",
+    "pastaShapeId": "rigatoni",
+    "keyIngredientIds": [
+      "baklazan",
+      "paradajky",
+      "ricotta-salata",
+      "bazalka"
+    ],
+    "description": "Cestoviny s vyprazanym baklazanom, paradajkovou omackou a ricottou salata.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/pasta-alla-norma.jpg"
+  },
+  {
+    "id": "busiate-al-pesto-trapanese",
+    "nameIt": "Busiate al pesto trapanese",
+    "nameSk": null,
+    "regionId": "sicilia",
+    "pastaShapeId": "busiate",
+    "keyIngredientIds": [
+      "paradajky",
+      "mandle",
+      "cesnak",
+      "bazalka"
+    ],
+    "description": "Krutene cestoviny s trapanskym pestom z mandli a paradajok.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/busiate-al-pesto-trapanese.jpg"
+  },
+  {
+    "id": "pasta-con-le-sarde",
+    "nameIt": "Pasta con le sarde",
+    "nameSk": null,
+    "regionId": "sicilia",
+    "pastaShapeId": "bucatini",
+    "keyIngredientIds": [
+      "sardinky",
+      "divy-fenikel",
+      "hrozienka",
+      "piniove-oriesky",
+      "safran"
+    ],
+    "description": "Bucatini so sardinkami, divym feniklom a safranom.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/pasta-con-le-sarde.jpg"
+  },
+  {
+    "id": "malloreddus-alla-campidanese",
+    "nameIt": "Malloreddus alla Campidanese",
+    "nameSk": null,
+    "regionId": "sardegna",
+    "pastaShapeId": "malloreddus",
+    "keyIngredientIds": [
+      "safran",
+      "paradajky",
+      "klobasa",
+      "pecorino"
+    ],
+    "description": "Drobne ryhovane gnocchetti so safranovo-paradajkovou omackou a klobasou.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/malloreddus-alla-campidanese.jpg"
+  },
+  {
+    "id": "fregola-con-la-bottarga",
+    "nameIt": "Fregola con la bottarga",
+    "nameSk": null,
+    "regionId": "sardegna",
+    "pastaShapeId": "fregola",
+    "keyIngredientIds": [
+      "bottarga-rybacia-ikra",
+      "cesnak",
+      "petrzlen",
+      "olivovy-olej"
+    ],
+    "description": "Sardinske pripekane gulocky z cesta so susenou rybacou ikrou.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/fregola-con-la-bottarga.jpg"
+  },
+  {
+    "id": "culurgiones",
+    "nameIt": "Culurgiones",
+    "nameSk": null,
+    "regionId": "sardegna",
+    "pastaShapeId": "culurgiones",
+    "keyIngredientIds": [
+      "zemiaky",
+      "mata",
+      "cesnak",
+      "pecorino"
+    ],
+    "description": "Plnene cestoviny podobne knedlickam, typicke pre Sardiniu.",
+    "recipeSteps": [],
+    "prepTimeMinutes": null,
+    "cookTimeMinutes": null,
+    "servings": null,
+    "difficulty": null,
+    "imagePath": "assets/images/dishes/culurgiones.jpg"
+  }
+]

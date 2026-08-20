@@ -1,0 +1,162 @@
+[
+  {
+    "id": "piemonte",
+    "nameSk": "Piemont",
+    "nameIt": "Piemonte",
+    "mapSvgId": "piemonte",
+    "description": "",
+    "imagePath": "assets/images/regions/piemonte.jpg"
+  },
+  {
+    "id": "valle-daosta",
+    "nameSk": "Valle d'Aosta",
+    "nameIt": "Valle d'Aosta",
+    "mapSvgId": "valle-daosta",
+    "description": "",
+    "imagePath": "assets/images/regions/valle-daosta.jpg"
+  },
+  {
+    "id": "lombardia",
+    "nameSk": "Lombardsko",
+    "nameIt": "Lombardia",
+    "mapSvgId": "lombardia",
+    "description": "",
+    "imagePath": "assets/images/regions/lombardia.jpg"
+  },
+  {
+    "id": "trentino-alto-adige",
+    "nameSk": "Trentino-Alto Adige",
+    "nameIt": "Trentino-Alto Adige",
+    "mapSvgId": "trentino-alto-adige",
+    "description": "",
+    "imagePath": "assets/images/regions/trentino-alto-adige.jpg"
+  },
+  {
+    "id": "veneto",
+    "nameSk": "Benátsko",
+    "nameIt": "Veneto",
+    "mapSvgId": "veneto",
+    "description": "",
+    "imagePath": "assets/images/regions/veneto.jpg"
+  },
+  {
+    "id": "friuli-venezia-giulia",
+    "nameSk": "Friuli-Venezia Giulia",
+    "nameIt": "Friuli-Venezia Giulia",
+    "mapSvgId": "friuli-venezia-giulia",
+    "description": "",
+    "imagePath": "assets/images/regions/friuli-venezia-giulia.jpg"
+  },
+  {
+    "id": "liguria",
+    "nameSk": "Ligúria",
+    "nameIt": "Liguria",
+    "mapSvgId": "liguria",
+    "description": "",
+    "imagePath": "assets/images/regions/liguria.jpg"
+  },
+  {
+    "id": "emilia-romagna",
+    "nameSk": "Emilia-Romagna",
+    "nameIt": "Emilia-Romagna",
+    "mapSvgId": "emilia-romagna",
+    "description": "",
+    "imagePath": "assets/images/regions/emilia-romagna.jpg"
+  },
+  {
+    "id": "toscana",
+    "nameSk": "Toskánsko",
+    "nameIt": "Toscana",
+    "mapSvgId": "toscana",
+    "description": "",
+    "imagePath": "assets/images/regions/toscana.jpg"
+  },
+  {
+    "id": "umbria",
+    "nameSk": "Umbria",
+    "nameIt": "Umbria",
+    "mapSvgId": "umbria",
+    "description": "",
+    "imagePath": "assets/images/regions/umbria.jpg"
+  },
+  {
+    "id": "marche",
+    "nameSk": "Marche",
+    "nameIt": "Marche",
+    "mapSvgId": "marche",
+    "description": "",
+    "imagePath": "assets/images/regions/marche.jpg"
+  },
+  {
+    "id": "lazio",
+    "nameSk": "Lazio",
+    "nameIt": "Lazio",
+    "mapSvgId": "lazio",
+    "description": "",
+    "imagePath": "assets/images/regions/lazio.jpg"
+  },
+  {
+    "id": "abruzzo",
+    "nameSk": "Abruzzo",
+    "nameIt": "Abruzzo",
+    "mapSvgId": "abruzzo",
+    "description": "",
+    "imagePath": "assets/images/regions/abruzzo.jpg"
+  },
+  {
+    "id": "molise",
+    "nameSk": "Molise",
+    "nameIt": "Molise",
+    "mapSvgId": "molise",
+    "description": "",
+    "imagePath": "assets/images/regions/molise.jpg"
+  },
+  {
+    "id": "campania",
+    "nameSk": "Kampánsko",
+    "nameIt": "Campania",
+    "mapSvgId": "campania",
+    "description": "",
+    "imagePath": "assets/images/regions/campania.jpg"
+  },
+  {
+    "id": "puglia",
+    "nameSk": "Apúlia",
+    "nameIt": "Puglia",
+    "mapSvgId": "puglia",
+    "description": "",
+    "imagePath": "assets/images/regions/puglia.jpg"
+  },
+  {
+    "id": "basilicata",
+    "nameSk": "Basilicata",
+    "nameIt": "Basilicata",
+    "mapSvgId": "basilicata",
+    "description": "",
+    "imagePath": "assets/images/regions/basilicata.jpg"
+  },
+  {
+    "id": "calabria",
+    "nameSk": "Kalábria",
+    "nameIt": "Calabria",
+    "mapSvgId": "calabria",
+    "description": "",
+    "imagePath": "assets/images/regions/calabria.jpg"
+  },
+  {
+    "id": "sicilia",
+    "nameSk": "Sicília",
+    "nameIt": "Sicilia",
+    "mapSvgId": "sicilia",
+    "description": "",
+    "imagePath": "assets/images/regions/sicilia.jpg"
+  },
+  {
+    "id": "sardegna",
+    "nameSk": "Sardínia",
+    "nameIt": "Sardegna",
+    "mapSvgId": "sardegna",
+    "description": "",
+    "imagePath": "assets/images/regions/sardegna.jpg"
+  }
+]

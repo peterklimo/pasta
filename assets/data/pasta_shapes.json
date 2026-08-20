@@ -1,0 +1,289 @@
+[
+  {
+    "id": "tajarin",
+    "name": "Tajarin",
+    "category": "cerstve",
+    "description": "Tenke vajecne rezance z Piemontu, bohate na zltka.",
+    "imagePath": "assets/images/shapes/tajarin.jpg"
+  },
+  {
+    "id": "agnolotti-del-plin",
+    "name": "Agnolotti del plin",
+    "category": "plnene",
+    "description": "Male stipnute plnene vrecuska z juzneho Piemontu.",
+    "imagePath": "assets/images/shapes/agnolotti-del-plin.jpg"
+  },
+  {
+    "id": "fettuccine-di-castagne",
+    "name": "Fettuccine di castagne",
+    "category": "cerstve",
+    "description": "Rezance z gastanoveho cesta, typicke pre Valle d'Aosta.",
+    "imagePath": "assets/images/shapes/fettuccine-di-castagne.jpg"
+  },
+  {
+    "id": "chnefflene",
+    "name": "Chnefflene",
+    "category": "halusky_knedle",
+    "description": "Drobne haluskovite cestoviny alpskeho typu.",
+    "imagePath": "assets/images/shapes/chnefflene.jpg"
+  },
+  {
+    "id": "maltagliati",
+    "name": "Maltagliati",
+    "category": "cerstve",
+    "description": "Nepravidelne narezane kusky plocheho cesta do polievok.",
+    "imagePath": "assets/images/shapes/maltagliati.jpg"
+  },
+  {
+    "id": "pizzoccheri",
+    "name": "Pizzoccheri",
+    "category": "cerstve",
+    "description": "Pohankove rezance z oblasti Valtelliny (Lombardsko).",
+    "imagePath": "assets/images/shapes/pizzoccheri.jpg"
+  },
+  {
+    "id": "casoncelli",
+    "name": "Casoncelli",
+    "category": "plnene",
+    "description": "Plnene cestoviny typu ravioli z Lombardska.",
+    "imagePath": "assets/images/shapes/casoncelli.jpg"
+  },
+  {
+    "id": "canederli",
+    "name": "Canederli",
+    "category": "halusky_knedle",
+    "description": "Chlebove knedlicky z Trentino-Alto Adige.",
+    "imagePath": "assets/images/shapes/canederli.jpg"
+  },
+  {
+    "id": "spatzle",
+    "name": "Spatzle",
+    "category": "halusky_knedle",
+    "description": "Drobne haluskovite cestoviny z alpskych oblasti.",
+    "imagePath": "assets/images/shapes/spatzle.jpg"
+  },
+  {
+    "id": "bigoli",
+    "name": "Bigoli",
+    "category": "susene",
+    "description": "Hrube celozrnne cestoviny z Benatska, pretlacane cez bigolaro.",
+    "imagePath": "assets/images/shapes/bigoli.jpg"
+  },
+  {
+    "id": "cjarsons",
+    "name": "Cjarsons",
+    "category": "plnene",
+    "description": "Polmesiacikove plnene ravioli z Friuli-Venezia Giulia.",
+    "imagePath": "assets/images/shapes/cjarsons.jpg"
+  },
+  {
+    "id": "gnocchi",
+    "name": "Gnocchi",
+    "category": "cerstve",
+    "description": "Halusky zo zemiakov alebo tekvice.",
+    "imagePath": "assets/images/shapes/gnocchi.jpg"
+  },
+  {
+    "id": "trofie",
+    "name": "Trofie",
+    "category": "cerstve",
+    "description": "Kratke krutene cestoviny z Ligurie, typicke k pestu.",
+    "imagePath": "assets/images/shapes/trofie.jpg"
+  },
+  {
+    "id": "trenette",
+    "name": "Trenette",
+    "category": "susene",
+    "description": "Ploche uzke rezance z Ligurie.",
+    "imagePath": "assets/images/shapes/trenette.jpg"
+  },
+  {
+    "id": "tagliatelle",
+    "name": "Tagliatelle",
+    "category": "cerstve",
+    "description": "Ploche vajecne rezance typicke pre Emilia-Romagna.",
+    "imagePath": "assets/images/shapes/tagliatelle.jpg"
+  },
+  {
+    "id": "tortellini",
+    "name": "Tortellini",
+    "category": "plnene",
+    "description": "Male prstencove plnene cestoviny z Emilia-Romagna.",
+    "imagePath": "assets/images/shapes/tortellini.jpg"
+  },
+  {
+    "id": "lasagne",
+    "name": "Lasagne",
+    "category": "cerstve",
+    "description": "Ploche vrstvene platy cesta na zapekanie.",
+    "imagePath": "assets/images/shapes/lasagne.jpg"
+  },
+  {
+    "id": "pici",
+    "name": "Pici",
+    "category": "cerstve",
+    "description": "Hrube rucne valcovane spagety z Toskanska.",
+    "imagePath": "assets/images/shapes/pici.jpg"
+  },
+  {
+    "id": "pappardelle",
+    "name": "Pappardelle",
+    "category": "cerstve",
+    "description": "Siroke vajecne rezance z Toskanska.",
+    "imagePath": "assets/images/shapes/pappardelle.jpg"
+  },
+  {
+    "id": "strangozzi",
+    "name": "Strangozzi",
+    "category": "cerstve",
+    "description": "Rucne robene rezance z Umbrie, podobne tagliatelle.",
+    "imagePath": "assets/images/shapes/strangozzi.jpg"
+  },
+  {
+    "id": "umbricelli",
+    "name": "Umbricelli",
+    "category": "cerstve",
+    "description": "Hrube rucne robene spagety z Umbrie.",
+    "imagePath": "assets/images/shapes/umbricelli.jpg"
+  },
+  {
+    "id": "vincisgrassi",
+    "name": "Vincisgrassi",
+    "category": "cerstve",
+    "description": "Vrstvene cestoviny typu lasagne z regionu Marche.",
+    "imagePath": "assets/images/shapes/vincisgrassi.jpg"
+  },
+  {
+    "id": "tagliolini",
+    "name": "Tagliolini",
+    "category": "cerstve",
+    "description": "Velmi tenke vajecne rezance.",
+    "imagePath": "assets/images/shapes/tagliolini.jpg"
+  },
+  {
+    "id": "spaghetti",
+    "name": "Spaghetti",
+    "category": "susene",
+    "description": "Klasicke okruhle susene cestoviny.",
+    "imagePath": "assets/images/shapes/spaghetti.jpg"
+  },
+  {
+    "id": "bucatini",
+    "name": "Bucatini",
+    "category": "susene",
+    "description": "Hrubsie spagety s dierkou v strede, typicke pre Lazio.",
+    "imagePath": "assets/images/shapes/bucatini.jpg"
+  },
+  {
+    "id": "tonnarelli",
+    "name": "Tonnarelli",
+    "category": "cerstve",
+    "description": "Hranate vajecne cestoviny podobne spagetam.",
+    "imagePath": "assets/images/shapes/tonnarelli.jpg"
+  },
+  {
+    "id": "spaghetti-alla-chitarra",
+    "name": "Spaghetti alla chitarra",
+    "category": "cerstve",
+    "description": "Hranate spagety rezane na dreveno-drotenej 'gitare' z Abruzza.",
+    "imagePath": "assets/images/shapes/spaghetti-alla-chitarra.jpg"
+  },
+  {
+    "id": "sagne",
+    "name": "Sagne",
+    "category": "cerstve",
+    "description": "Kratke tagliatelle typicke pre Abruzzo.",
+    "imagePath": "assets/images/shapes/sagne.jpg"
+  },
+  {
+    "id": "cavatelli",
+    "name": "Cavatelli",
+    "category": "cerstve",
+    "description": "Male pretocene cestoviny s drazkou z Molise a juzneho Talianska.",
+    "imagePath": "assets/images/shapes/cavatelli.jpg"
+  },
+  {
+    "id": "ziti",
+    "name": "Ziti",
+    "category": "susene",
+    "description": "Dlhe rurkovite cestoviny, pred varenim sa lamu.",
+    "imagePath": "assets/images/shapes/ziti.jpg"
+  },
+  {
+    "id": "paccheri",
+    "name": "Paccheri",
+    "category": "susene",
+    "description": "Velke hladke rurkovite cestoviny z Kampanska.",
+    "imagePath": "assets/images/shapes/paccheri.jpg"
+  },
+  {
+    "id": "orecchiette",
+    "name": "Orecchiette",
+    "category": "cerstve",
+    "description": "Cestoviny v tvare usok, typicke pre Apuliu.",
+    "imagePath": "assets/images/shapes/orecchiette.jpg"
+  },
+  {
+    "id": "tria",
+    "name": "Tria",
+    "category": "susene",
+    "description": "Cast cestovin je vyprazana, typicke pre jedlo Ciceri e tria.",
+    "imagePath": "assets/images/shapes/tria.jpg"
+  },
+  {
+    "id": "strascinati",
+    "name": "Strascinati",
+    "category": "cerstve",
+    "description": "Pretahovane cestoviny podobne orecchiette, z Basilicaty.",
+    "imagePath": "assets/images/shapes/strascinati.jpg"
+  },
+  {
+    "id": "ravioli",
+    "name": "Ravioli",
+    "category": "plnene",
+    "description": "Stvorcove plnene cestoviny.",
+    "imagePath": "assets/images/shapes/ravioli.jpg"
+  },
+  {
+    "id": "fileja",
+    "name": "Fileja",
+    "category": "cerstve",
+    "description": "Dlhe krutene cestoviny z Kalabrie.",
+    "imagePath": "assets/images/shapes/fileja.jpg"
+  },
+  {
+    "id": "rigatoni",
+    "name": "Rigatoni",
+    "category": "susene",
+    "description": "Rurkovite ryhovane cestoviny.",
+    "imagePath": "assets/images/shapes/rigatoni.jpg"
+  },
+  {
+    "id": "busiate",
+    "name": "Busiate",
+    "category": "cerstve",
+    "description": "Krutene cestoviny zo Sicilie.",
+    "imagePath": "assets/images/shapes/busiate.jpg"
+  },
+  {
+    "id": "malloreddus",
+    "name": "Malloreddus",
+    "category": "cerstve",
+    "description": "Drobne ryhovane 'gnocchetti' zo Sardinie.",
+    "imagePath": "assets/images/shapes/malloreddus.jpg"
+  },
+  {
+    "id": "fregola",
+    "name": "Fregola",
+    "category": "cerstve",
+    "description": "Drobne pripekane guliocky z cesta, sardinska obdoba kuskusu.",
+    "imagePath": "assets/images/shapes/fregola.jpg"
+  },
+  {
+    "id": "culurgiones",
+    "name": "Culurgiones",
+    "category": "plnene",
+    "description": "Plnene cestoviny podobne knedlickam zo Sardinie.",
+    "imagePath": "assets/images/shapes/culurgiones.jpg"
+  }
+]

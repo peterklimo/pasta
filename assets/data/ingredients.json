@@ -1,0 +1,470 @@
+[
+  {
+    "id": "mlete-maso",
+    "nameSk": "Mleté mäso",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/mlete-maso.png"
+  },
+  {
+    "id": "hovadzie-maso",
+    "nameSk": "Hovädzie mäso",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/hovadzie-maso.png"
+  },
+  {
+    "id": "bravcove-maso",
+    "nameSk": "Bravčové mäso",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/bravcove-maso.png"
+  },
+  {
+    "id": "jahnacie-maso",
+    "nameSk": "Jahňacie mäso",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/jahnacie-maso.png"
+  },
+  {
+    "id": "telacie-maso",
+    "nameSk": "Teľacie mäso",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/telacie-maso.png"
+  },
+  {
+    "id": "kralicie-maso",
+    "nameSk": "Králičie mäso",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/kralicie-maso.png"
+  },
+  {
+    "id": "kacacie-maso",
+    "nameSk": "Kačacie mäso",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/kacacie-maso.png"
+  },
+  {
+    "id": "husacie-maso",
+    "nameSk": "Husacie mäso",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/husacie-maso.png"
+  },
+  {
+    "id": "diviacie-maso",
+    "nameSk": "Diviačie mäso",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/diviacie-maso.png"
+  },
+  {
+    "id": "vnutornosti",
+    "nameSk": "Vnútornosti",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/vnutornosti.png"
+  },
+  {
+    "id": "guanciale",
+    "nameSk": "Guanciale",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/guanciale.png"
+  },
+  {
+    "id": "prosciutto",
+    "nameSk": "Prosciutto",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/prosciutto.png"
+  },
+  {
+    "id": "mortadela",
+    "nameSk": "Mortadela",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/mortadela.png"
+  },
+  {
+    "id": "slanina",
+    "nameSk": "Slanina",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/slanina.png"
+  },
+  {
+    "id": "speck",
+    "nameSk": "Speck",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/speck.png"
+  },
+  {
+    "id": "klobasa",
+    "nameSk": "Klobása",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/klobasa.png"
+  },
+  {
+    "id": "nduja-pikantna-klobasa",
+    "nameSk": "Nduja (pikantná klobása)",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/nduja-pikantna-klobasa.png"
+  },
+  {
+    "id": "sunka",
+    "nameSk": "Šunka",
+    "category": "maso",
+    "iconPath": "assets/images/ingredients/sunka.png"
+  },
+  {
+    "id": "musle-vongole",
+    "nameSk": "Mušle vongole",
+    "category": "ryby_moreplody",
+    "iconPath": "assets/images/ingredients/musle-vongole.png"
+  },
+  {
+    "id": "sardinky",
+    "nameSk": "Sardinky",
+    "category": "ryby_moreplody",
+    "iconPath": "assets/images/ingredients/sardinky.png"
+  },
+  {
+    "id": "ancovicky",
+    "nameSk": "Ančovičky",
+    "category": "ryby_moreplody",
+    "iconPath": "assets/images/ingredients/ancovicky.png"
+  },
+  {
+    "id": "bottarga-rybacia-ikra",
+    "nameSk": "Bottarga (rybacia ikra)",
+    "category": "ryby_moreplody",
+    "iconPath": "assets/images/ingredients/bottarga-rybacia-ikra.png"
+  },
+  {
+    "id": "morske-plody-mix",
+    "nameSk": "Morské plody (mix)",
+    "category": "ryby_moreplody",
+    "iconPath": "assets/images/ingredients/morske-plody-mix.png"
+  },
+  {
+    "id": "paradajky",
+    "nameSk": "Paradajky",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/paradajky.png"
+  },
+  {
+    "id": "cibula",
+    "nameSk": "Cibuľa",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/cibula.png"
+  },
+  {
+    "id": "cesnak",
+    "nameSk": "Cesnak",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/cesnak.png"
+  },
+  {
+    "id": "mrkva",
+    "nameSk": "Mrkva",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/mrkva.png"
+  },
+  {
+    "id": "zeler",
+    "nameSk": "Zeler",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/zeler.png"
+  },
+  {
+    "id": "kapusta",
+    "nameSk": "Kapusta",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/kapusta.png"
+  },
+  {
+    "id": "kel-siaty-cime-di-rapa",
+    "nameSk": "Kel siaty (cime di rapa)",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/kel-siaty-cime-di-rapa.png"
+  },
+  {
+    "id": "brokolica",
+    "nameSk": "Brokolica",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/brokolica.png"
+  },
+  {
+    "id": "baklazan",
+    "nameSk": "Baklažán",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/baklazan.png"
+  },
+  {
+    "id": "zemiaky",
+    "nameSk": "Zemiaky",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/zemiaky.png"
+  },
+  {
+    "id": "susene-papriky-peperoni-cruschi",
+    "nameSk": "Sušené papriky (peperoni cruschi)",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/susene-papriky-peperoni-cruschi.png"
+  },
+  {
+    "id": "zelene-fazulky",
+    "nameSk": "Zelené fazuľky",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/zelene-fazulky.png"
+  },
+  {
+    "id": "divy-fenikel",
+    "nameSk": "Divý fenikel",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/divy-fenikel.png"
+  },
+  {
+    "id": "hriby",
+    "nameSk": "Hríby",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/hriby.png"
+  },
+  {
+    "id": "tekvica",
+    "nameSk": "Tekvica",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/tekvica.png"
+  },
+  {
+    "id": "fazula",
+    "nameSk": "Fazuľa",
+    "category": "strukoviny",
+    "iconPath": "assets/images/ingredients/fazula.png"
+  },
+  {
+    "id": "cicer",
+    "nameSk": "Cícer",
+    "category": "strukoviny",
+    "iconPath": "assets/images/ingredients/cicer.png"
+  },
+  {
+    "id": "boby",
+    "nameSk": "Bôby",
+    "category": "strukoviny",
+    "iconPath": "assets/images/ingredients/boby.png"
+  },
+  {
+    "id": "pohankova-muka",
+    "nameSk": "Pohánková múka",
+    "category": "obilniny",
+    "iconPath": "assets/images/ingredients/pohankova-muka.png"
+  },
+  {
+    "id": "chlieb",
+    "nameSk": "Chlieb",
+    "category": "obilniny",
+    "iconPath": "assets/images/ingredients/chlieb.png"
+  },
+  {
+    "id": "struhanka",
+    "nameSk": "Strúhanka",
+    "category": "obilniny",
+    "iconPath": "assets/images/ingredients/struhanka.png"
+  },
+  {
+    "id": "parmezan",
+    "nameSk": "Parmezán",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/parmezan.png"
+  },
+  {
+    "id": "pecorino",
+    "nameSk": "Pecorino",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/pecorino.png"
+  },
+  {
+    "id": "ricotta",
+    "nameSk": "Ricotta",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/ricotta.png"
+  },
+  {
+    "id": "ricotta-salata",
+    "nameSk": "Ricotta salata",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/ricotta-salata.png"
+  },
+  {
+    "id": "caciocavallo",
+    "nameSk": "Caciocavallo",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/caciocavallo.png"
+  },
+  {
+    "id": "syr-casera",
+    "nameSk": "Syr Casera",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/syr-casera.png"
+  },
+  {
+    "id": "syr-fontina",
+    "nameSk": "Syr Fontina",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/syr-fontina.png"
+  },
+  {
+    "id": "maslo",
+    "nameSk": "Maslo",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/maslo.png"
+  },
+  {
+    "id": "smotana",
+    "nameSk": "Smotana",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/smotana.png"
+  },
+  {
+    "id": "mlieko",
+    "nameSk": "Mlieko",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/mlieko.png"
+  },
+  {
+    "id": "vajcia",
+    "nameSk": "Vajcia",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/vajcia.png"
+  },
+  {
+    "id": "bazalka",
+    "nameSk": "Bazalka",
+    "category": "korenie_byliny",
+    "iconPath": "assets/images/ingredients/bazalka.png"
+  },
+  {
+    "id": "petrzlen",
+    "nameSk": "Petržlen",
+    "category": "korenie_byliny",
+    "iconPath": "assets/images/ingredients/petrzlen.png"
+  },
+  {
+    "id": "salvia",
+    "nameSk": "Šalvia",
+    "category": "korenie_byliny",
+    "iconPath": "assets/images/ingredients/salvia.png"
+  },
+  {
+    "id": "skorica",
+    "nameSk": "Škorica",
+    "category": "korenie_byliny",
+    "iconPath": "assets/images/ingredients/skorica.png"
+  },
+  {
+    "id": "mata",
+    "nameSk": "Mäta",
+    "category": "korenie_byliny",
+    "iconPath": "assets/images/ingredients/mata.png"
+  },
+  {
+    "id": "bobkovy-list",
+    "nameSk": "Bobkový list",
+    "category": "korenie_byliny",
+    "iconPath": "assets/images/ingredients/bobkovy-list.png"
+  },
+  {
+    "id": "muskatovy-oriesok",
+    "nameSk": "Muškátový oriešok",
+    "category": "korenie_byliny",
+    "iconPath": "assets/images/ingredients/muskatovy-oriesok.png"
+  },
+  {
+    "id": "safran",
+    "nameSk": "Šafran",
+    "category": "korenie_byliny",
+    "iconPath": "assets/images/ingredients/safran.png"
+  },
+  {
+    "id": "cierne-korenie",
+    "nameSk": "Čierne korenie",
+    "category": "korenie_byliny",
+    "iconPath": "assets/images/ingredients/cierne-korenie.png"
+  },
+  {
+    "id": "cili",
+    "nameSk": "Čili",
+    "category": "korenie_byliny",
+    "iconPath": "assets/images/ingredients/cili.png"
+  },
+  {
+    "id": "piniove-oriesky",
+    "nameSk": "Píniové oriešky",
+    "category": "orechy",
+    "iconPath": "assets/images/ingredients/piniove-oriesky.png"
+  },
+  {
+    "id": "mandle",
+    "nameSk": "Mandle",
+    "category": "orechy",
+    "iconPath": "assets/images/ingredients/mandle.png"
+  },
+  {
+    "id": "hrozienka",
+    "nameSk": "Hrozienka",
+    "category": "ostatne",
+    "iconPath": "assets/images/ingredients/hrozienka.png"
+  },
+  {
+    "id": "olivy",
+    "nameSk": "Olivy",
+    "category": "ostatne",
+    "iconPath": "assets/images/ingredients/olivy.png"
+  },
+  {
+    "id": "kapary",
+    "nameSk": "Kapary",
+    "category": "ostatne",
+    "iconPath": "assets/images/ingredients/kapary.png"
+  },
+  {
+    "id": "hluzovky-truffles",
+    "nameSk": "Hľuzovky (truffles)",
+    "category": "ostatne",
+    "iconPath": "assets/images/ingredients/hluzovky-truffles.png"
+  },
+  {
+    "id": "olivovy-olej",
+    "nameSk": "Olivový olej",
+    "category": "ostatne",
+    "iconPath": "assets/images/ingredients/olivovy-olej.png"
+  },
+  {
+    "id": "biele-vino",
+    "nameSk": "Biele víno",
+    "category": "ostatne",
+    "iconPath": "assets/images/ingredients/biele-vino.png"
+  },
+  {
+    "id": "cervene-vino",
+    "nameSk": "Červené víno",
+    "category": "ostatne",
+    "iconPath": "assets/images/ingredients/cervene-vino.png"
+  },
+  {
+    "id": "cukor",
+    "nameSk": "Cukor",
+    "category": "ostatne",
+    "iconPath": "assets/images/ingredients/cukor.png"
+  },
+  {
+    "id": "gastany",
+    "nameSk": "Gaštany",
+    "category": "ostatne",
+    "iconPath": "assets/images/ingredients/gastany.png"
+  },
+  {
+    "id": "hrusky",
+    "nameSk": "Hrušky",
+    "category": "ostatne",
+    "iconPath": "assets/images/ingredients/hrusky.png"
+  },
+  {
+    "id": "tvaroh",
+    "nameSk": "Tvaroh",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/tvaroh.png"
+  }
+]
