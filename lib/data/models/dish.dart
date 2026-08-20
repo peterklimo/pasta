@@ -29,6 +29,7 @@ class Dish {
   final int? servings;
   final Difficulty? difficulty;
   final String imagePath;
+  final String? youtubeVideoId;
 
   const Dish({
     required this.id,
@@ -44,6 +45,7 @@ class Dish {
     this.servings,
     this.difficulty,
     this.imagePath = '',
+    this.youtubeVideoId,
   });
 
   /// Celkovy cas (priprava + varenie) v minutach, ak su oba/aspon jeden znamy.
@@ -54,6 +56,15 @@ class Dish {
 
   /// Zobrazovany nazov - uprednostni slovensky preklad, inak taliansky original.
   String get displayName => nameSk ?? nameIt;
+
+  /// Odkaz na YouTube video s receptom, ak je k dispozicii.
+  String? get youtubeUrl =>
+      youtubeVideoId == null ? null : 'https://www.youtube.com/watch?v=$youtubeVideoId';
+
+  /// Miniatura YouTube videa (staticka URL zo standardnej CDN konvencie).
+  String? get youtubeThumbnailUrl => youtubeVideoId == null
+      ? null
+      : 'https://img.youtube.com/vi/$youtubeVideoId/hqdefault.jpg';
 
   factory Dish.fromJson(Map<String, dynamic> json) => Dish(
         id: json['id'] as String,
@@ -71,5 +82,6 @@ class Dish {
         servings: json['servings'] as int?,
         difficulty: difficultyFromJson(json['difficulty'] as String?),
         imagePath: (json['imagePath'] as String?) ?? '',
+        youtubeVideoId: json['youtubeVideoId'] as String?,
       );
 }

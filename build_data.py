@@ -190,6 +190,7 @@ for name, category in INGREDIENTS:
 DISHES = [
     {
         "nameIt": "Tajarin al tartufo", "region": "Piemonte", "shape": "Tajarin",
+        "youtubeVideoId": "fhRJ61cNd28",
         "ingredients": ["Maslo", "Hľuzovky (truffles)", "Parmezán"],
         "description": "Bohato vajecne rezance podavane jednoducho s maslom a strúhanými hľuzovkami.",
         "recipeSteps": [
@@ -203,6 +204,7 @@ DISHES = [
     },
     {
         "nameIt": "Agnolotti del plin", "region": "Piemonte", "shape": "Agnolotti del plin",
+        "youtubeVideoId": "05WbyRIdIaU",
         "ingredients": ["Teľacie mäso", "Bravčové mäso", "Králičie mäso", "Maslo", "Šalvia"],
         "description": "Male stipnute plnene cestoviny typicke pre juzny Piemont.",
         "recipeSteps": [
@@ -217,6 +219,7 @@ DISHES = [
     {
         "nameIt": "Fettuccine di castagne con verze e costine", "region": "Valle d'Aosta",
         "shape": "Fettuccine di castagne",
+        "youtubeVideoId": "VMTEpNRD9t8",
         "ingredients": ["Kapusta", "Mrkva", "Zeler", "Bravčové mäso"],
         "description": "Rustikalne horske jedlo so sladkastym gastanovym cestom a rebierkami.",
         "recipeSteps": [
@@ -230,6 +233,7 @@ DISHES = [
     },
     {
         "nameIt": "Chnéffléne", "region": "Valle d'Aosta", "shape": "Chnefflene",
+        "youtubeVideoId": "dc7anDq2xbw",
         "ingredients": ["Maslo", "Cibuľa", "Speck"],
         "description": "Alpske jedlo s francuzsko-svajciarskym vplyvom, s hnedym maslom a cibulou.",
         "recipeSteps": [
@@ -243,6 +247,7 @@ DISHES = [
     },
     {
         "nameIt": "Favò", "region": "Valle d'Aosta", "shape": "Maltagliati",
+        "youtubeVideoId": "Uiyyfi4wHGY",
         "ingredients": ["Bôby", "Klobása", "Chlieb", "Slanina", "Syr Fontina"],
         "description": "Husta polievka s bobmi, klobasou a syrom fontina.",
         "recipeSteps": [
@@ -256,6 +261,7 @@ DISHES = [
     },
     {
         "nameIt": "Pizzoccheri", "region": "Lombardia", "shape": "Pizzoccheri",
+        "youtubeVideoId": "8ll_bzya8k8",
         "ingredients": ["Pohánková múka", "Zemiaky", "Kapusta", "Maslo", "Syr Casera"],
         "description": "Pohankove rezance s zemiakmi, kapustou a maslom, typicke pre Valtellinu.",
         "recipeSteps": [
@@ -269,6 +275,7 @@ DISHES = [
     },
     {
         "nameIt": "Casoncelli", "region": "Lombardia", "shape": "Casoncelli",
+        "youtubeVideoId": "G7A3heX-f7c",
         "ingredients": ["Bravčové mäso", "Maslo", "Šalvia", "Slanina"],
         "description": "Plnene cestoviny typu ravioli plnene zvyskami peceneho masa.",
         "recipeSteps": [
@@ -282,6 +289,7 @@ DISHES = [
     },
     {
         "nameIt": "Canederli", "region": "Trentino-Alto Adige", "shape": "Canederli",
+        "youtubeVideoId": "Vpie9p3PJWw",
         "ingredients": ["Chlieb", "Mlieko", "Vajcia", "Speck", "Syr Fontina"],
         "description": "Chlebove knedlicky podavane vo vyvare alebo s maslom a salviou.",
         "recipeSteps": [
@@ -294,6 +302,7 @@ DISHES = [
     },
     {
         "nameIt": "Spätzle", "region": "Trentino-Alto Adige", "shape": "Spatzle",
+        "youtubeVideoId": "MzCtVa02kNU",
         "ingredients": ["Vajcia", "Maslo"],
         "description": "Drobne haluskovite cestoviny podavane so zverinovym ragu alebo v polievke.",
         "recipeSteps": [
@@ -306,6 +315,7 @@ DISHES = [
     },
     {
         "nameIt": "Bigoli in salsa", "region": "Veneto", "shape": "Bigoli",
+        "youtubeVideoId": "y3GzYQIrGgI",
         "ingredients": ["Cibuľa", "Biele víno", "Sardinky"],
         "description": "Hrube celozrnne bigoli s cibulovo-sardelovou omackou.",
         "recipeSteps": [
@@ -318,6 +328,7 @@ DISHES = [
     },
     {
         "nameIt": "Bigoli s kačacím ragú", "region": "Veneto", "shape": "Bigoli",
+        "youtubeVideoId": "HeuAq5yAkpI",
         "ingredients": ["Kačacie mäso", "Paradajky"],
         "description": "Bigoli s bohatym kacacim ragu.",
         "recipeSteps": [
@@ -330,6 +341,7 @@ DISHES = [
     },
     {
         "nameIt": "Cjarsons", "region": "Friuli-Venezia Giulia", "shape": "Cjarsons",
+        "youtubeVideoId": "RUpWHelVh9w",
         "ingredients": ["Zemiaky", "Tvaroh", "Hrušky", "Škorica", "Maslo"],
         "description": "Polmesiacikove ravioli so sladko-slanou plnkou, typicke pre Friuli.",
         "recipeSteps": [
@@ -343,6 +355,7 @@ DISHES = [
     },
     {
         "nameIt": "Tekvicové gnocchi", "region": "Friuli-Venezia Giulia", "shape": "Gnocchi",
+        "youtubeVideoId": "RURkr6LP9Hk",
         "ingredients": ["Tekvica", "Maslo", "Šalvia"],
         "description": "Halusky z tekvice podavane s maslom a salviou.",
         "recipeSteps": [
@@ -355,6 +368,7 @@ DISHES = [
     },
     {
         "nameIt": "Trofie al pesto", "region": "Liguria", "shape": "Trofie",
+        "youtubeVideoId": "vd8XYqoKKyA",
         "ingredients": ["Bazalka", "Olivový olej", "Zemiaky", "Zelené fazuľky", "Parmezán", "Píniové oriešky", "Cesnak"],
         "description": "Krutene cestoviny s klasickym janovskym pestom, zemiakmi a fazulkami.",
         "recipeSteps": [
@@ -367,6 +381,7 @@ DISHES = [
     },
     {
         "nameIt": "Trenette al pesto", "region": "Liguria", "shape": "Trenette",
+        "youtubeVideoId": "yM3ejX8NDGI",
         "ingredients": ["Bazalka", "Olivový olej", "Parmezán", "Píniové oriešky", "Cesnak"],
         "description": "Ploche uzke rezance s janovskym pestom.",
         "recipeSteps": [
@@ -378,6 +393,7 @@ DISHES = [
     },
     {
         "nameIt": "Tagliatelle alla Bolognese", "region": "Emilia-Romagna", "shape": "Tagliatelle",
+        "youtubeVideoId": "KdQrtg4xUJU",
         "ingredients": ["Mleté mäso", "Mrkva", "Cibuľa", "Zeler", "Paradajky", "Červené víno"],
         "description": "Vajecne rezance s klasickym bolonskym ragu.",
         "recipeSteps": [
@@ -391,6 +407,7 @@ DISHES = [
     },
     {
         "nameIt": "Tortellini in brodo", "region": "Emilia-Romagna", "shape": "Tortellini",
+        "youtubeVideoId": "aHL0nPOyJKU",
         "ingredients": ["Bravčové mäso", "Prosciutto", "Mortadela", "Parmezán", "Muškátový oriešok"],
         "description": "Plnene prstencove cestoviny podavane vo vyvare.",
         "recipeSteps": [
@@ -404,6 +421,7 @@ DISHES = [
     },
     {
         "nameIt": "Lasagne al forno", "region": "Emilia-Romagna", "shape": "Lasagne",
+        "youtubeVideoId": "R4ikODA8A1s",
         "ingredients": ["Mleté mäso", "Paradajky", "Maslo", "Mlieko", "Parmezán"],
         "description": "Vrstvene zapekane cestoviny s bolonskym ragu a besamelom.",
         "recipeSteps": [
@@ -417,6 +435,7 @@ DISHES = [
     },
     {
         "nameIt": "Pici all'aglione", "region": "Toscana", "shape": "Pici",
+        "youtubeVideoId": "YvaB7DWKBSY",
         "ingredients": ["Cesnak", "Olivový olej", "Paradajky"],
         "description": "Hrube rucne valcovane spagety s cesnakovo-paradajkovou omackou.",
         "recipeSteps": [
@@ -429,6 +448,7 @@ DISHES = [
     },
     {
         "nameIt": "Pappardelle al cinghiale", "region": "Toscana", "shape": "Pappardelle",
+        "youtubeVideoId": "RB6bNNBRe4U",
         "ingredients": ["Diviačie mäso", "Paradajky", "Červené víno"],
         "description": "Siroke rezance s bohatym ragu z diviaciny.",
         "recipeSteps": [
@@ -441,6 +461,7 @@ DISHES = [
     },
     {
         "nameIt": "Strangozzi alla Norcina", "region": "Umbria", "shape": "Strangozzi",
+        "youtubeVideoId": "Scq6wqRLMys",
         "ingredients": ["Klobása", "Smotana", "Pecorino", "Hľuzovky (truffles)"],
         "description": "Rezance s klobasou z Norcie, smotanou a hluzovkami.",
         "recipeSteps": [
@@ -465,6 +486,7 @@ DISHES = [
     },
     {
         "nameIt": "Vincisgrassi", "region": "Marche", "shape": "Vincisgrassi",
+        "youtubeVideoId": "Y1nM_TF9vTk",
         "ingredients": ["Kačacie mäso", "Králičie mäso", "Bravčové mäso", "Vnútornosti", "Parmezán"],
         "description": "Vrstvene cestoviny typu lasagne s bohatym mäsovym ragu.",
         "recipeSteps": [
@@ -490,6 +512,7 @@ DISHES = [
     },
     {
         "nameIt": "Spaghetti alla Carbonara", "region": "Lazio", "shape": "Spaghetti",
+        "youtubeVideoId": "_T6jkRvhlkk",
         "ingredients": ["Vajcia", "Guanciale", "Pecorino", "Čierne korenie"],
         "description": "Klasicke rimske spagety s vajcom, guanciale a pecorinom.",
         "recipeSteps": [
@@ -502,6 +525,7 @@ DISHES = [
     },
     {
         "nameIt": "Bucatini all'Amatriciana", "region": "Lazio", "shape": "Bucatini",
+        "youtubeVideoId": "NLQKrGHlP9o",
         "ingredients": ["Guanciale", "Paradajky", "Pecorino", "Čili"],
         "description": "Bucatini s paradajkovou omackou, guanciale a chilli.",
         "recipeSteps": [
@@ -514,6 +538,7 @@ DISHES = [
     },
     {
         "nameIt": "Cacio e pepe", "region": "Lazio", "shape": "Tonnarelli",
+        "youtubeVideoId": "eUpzJs-k0Hg",
         "ingredients": ["Pecorino", "Čierne korenie"],
         "description": "Minimalisticke jedlo z pecorina a cierneho korenia.",
         "recipeSteps": [
@@ -526,6 +551,7 @@ DISHES = [
     },
     {
         "nameIt": "Spaghetti alla chitarra", "region": "Abruzzo", "shape": "Spaghetti alla chitarra",
+        "youtubeVideoId": "ZdZEopWjGXI",
         "ingredients": ["Jahňacie mäso", "Bravčové mäso", "Hovädzie mäso", "Paradajky"],
         "description": "Hranate spagety s bohatym mäsovym ragu.",
         "recipeSteps": [
@@ -538,6 +564,7 @@ DISHES = [
     },
     {
         "nameIt": "Sagne e fagioli", "region": "Abruzzo", "shape": "Sagne",
+        "youtubeVideoId": "j67RP6FWgRE",
         "ingredients": ["Fazuľa", "Paradajky", "Mrkva", "Zeler"],
         "description": "Husty pokrm z fazule a kratkych tagliatelle.",
         "recipeSteps": [
@@ -550,6 +577,7 @@ DISHES = [
     },
     {
         "nameIt": "Cavatelli al sugo", "region": "Molise", "shape": "Cavatelli",
+        "youtubeVideoId": "N3eILU5gZug",
         "ingredients": ["Klobása", "Brokolica", "Pecorino"],
         "description": "Cavatelli s klobasou alebo brokolicou a pecorinom.",
         "recipeSteps": [
@@ -562,6 +590,7 @@ DISHES = [
     },
     {
         "nameIt": "Spaghetti alle vongole", "region": "Campania", "shape": "Spaghetti",
+        "youtubeVideoId": "3XZKqVpLBKA",
         "ingredients": ["Mušle vongole", "Cesnak", "Čili", "Biele víno", "Petržlen"],
         "description": "Spagety s morskymi mislami vongole, cesnakom a bielym vinom.",
         "recipeSteps": [
@@ -574,6 +603,7 @@ DISHES = [
     },
     {
         "nameIt": "Ziti alla genovese", "region": "Campania", "shape": "Ziti",
+        "youtubeVideoId": "1q5i5C35ISE",
         "ingredients": ["Hovädzie mäso", "Cibuľa"],
         "description": "Ziti s dlho dusenou cibulovo-hovadzou omackou 'genovese'.",
         "recipeSteps": [
@@ -586,6 +616,7 @@ DISHES = [
     },
     {
         "nameIt": "Spaghetti alla puttanesca", "region": "Campania", "shape": "Spaghetti",
+        "youtubeVideoId": "7lYHs90pq3c",
         "ingredients": ["Ančovičky", "Olivy", "Kapary", "Paradajky", "Cesnak"],
         "description": "Pikantne spagety s ancovickami, olivami a kapracami.",
         "recipeSteps": [
@@ -598,6 +629,7 @@ DISHES = [
     },
     {
         "nameIt": "Paccheri ai frutti di mare", "region": "Campania", "shape": "Paccheri",
+        "youtubeVideoId": "y7ROGdhxkh8",
         "ingredients": ["Morské plody (mix)", "Paradajky", "Cesnak"],
         "description": "Velke rurkovite cestoviny s moraskymi plodmi.",
         "recipeSteps": [
@@ -610,6 +642,7 @@ DISHES = [
     },
     {
         "nameIt": "Orecchiette alle cime di rapa", "region": "Puglia", "shape": "Orecchiette",
+        "youtubeVideoId": "FGCjgU1JSrs",
         "ingredients": ["Kel siaty (cime di rapa)", "Cesnak", "Ančovičky", "Pecorino"],
         "description": "Cestoviny v tvare usok s kelom siatym a ancovickami.",
         "recipeSteps": [
@@ -622,6 +655,7 @@ DISHES = [
     },
     {
         "nameIt": "Ciceri e tria", "region": "Puglia", "shape": "Tria",
+        "youtubeVideoId": "-_IOpaGIpxI",
         "ingredients": ["Cícer", "Paradajky", "Mrkva", "Bobkový list"],
         "description": "Cestoviny s cicerom, z casti vyprazane, z casti varene.",
         "recipeSteps": [
@@ -634,6 +668,7 @@ DISHES = [
     },
     {
         "nameIt": "Strascinati con mollica e peperoni cruschi", "region": "Basilicata", "shape": "Strascinati",
+        "youtubeVideoId": "N76SzAJCFD0",
         "ingredients": ["Sušené papriky (peperoni cruschi)", "Strúhanka", "Cesnak"],
         "description": "Cestoviny s chrumkavymi susenymi paprikami a strúhankou.",
         "recipeSteps": [
@@ -658,6 +693,7 @@ DISHES = [
     },
     {
         "nameIt": "Fileja alla Silana", "region": "Calabria", "shape": "Fileja",
+        "youtubeVideoId": "BDrsOncuhjM",
         "ingredients": ["Hríby", "Klobása", "Paradajky", "Guanciale", "Caciocavallo", "Pecorino"],
         "description": "Dlhe krutene cestoviny s hribami a klobasou z oblasti Sila.",
         "recipeSteps": [
@@ -670,6 +706,7 @@ DISHES = [
     },
     {
         "nameIt": "Rigatoni alla Silana", "region": "Calabria", "shape": "Rigatoni",
+        "youtubeVideoId": "t5qWEGcLu8A",
         "ingredients": ["Nduja (pikantná klobása)", "Čili", "Paradajky"],
         "description": "Rigatoni s pikantnou klobasou nduja.",
         "recipeSteps": [
@@ -682,6 +719,7 @@ DISHES = [
     },
     {
         "nameIt": "Pasta alla Norma", "region": "Sicilia", "shape": "Rigatoni",
+        "youtubeVideoId": "eRBqVJqAtJE",
         "ingredients": ["Baklažán", "Paradajky", "Ricotta salata", "Bazalka"],
         "description": "Cestoviny s vyprazanym baklazanom, paradajkovou omackou a ricottou salata.",
         "recipeSteps": [
@@ -694,6 +732,7 @@ DISHES = [
     },
     {
         "nameIt": "Busiate al pesto trapanese", "region": "Sicilia", "shape": "Busiate",
+        "youtubeVideoId": "wQAjMYoUmDQ",
         "ingredients": ["Paradajky", "Mandle", "Cesnak", "Bazalka"],
         "description": "Krutene cestoviny s trapanskym pestom z mandli a paradajok.",
         "recipeSteps": [
@@ -705,6 +744,7 @@ DISHES = [
     },
     {
         "nameIt": "Pasta con le sarde", "region": "Sicilia", "shape": "Bucatini",
+        "youtubeVideoId": "cl1WFuQ_t84",
         "ingredients": ["Sardinky", "Divý fenikel", "Hrozienka", "Píniové oriešky", "Šafran"],
         "description": "Bucatini so sardinkami, divym feniklom a safranom.",
         "recipeSteps": [
@@ -717,6 +757,7 @@ DISHES = [
     },
     {
         "nameIt": "Malloreddus alla Campidanese", "region": "Sardegna", "shape": "Malloreddus",
+        "youtubeVideoId": "e5U-HBKZN7o",
         "ingredients": ["Šafran", "Paradajky", "Klobása", "Pecorino"],
         "description": "Drobne ryhovane gnocchetti so safranovo-paradajkovou omackou a klobasou.",
         "recipeSteps": [
@@ -729,6 +770,7 @@ DISHES = [
     },
     {
         "nameIt": "Fregola con la bottarga", "region": "Sardegna", "shape": "Fregola",
+        "youtubeVideoId": "ol_AMSa0Ofs",
         "ingredients": ["Bottarga (rybacia ikra)", "Cesnak", "Petržlen", "Olivový olej"],
         "description": "Sardinske pripekane gulocky z cesta so susenou rybacou ikrou.",
         "recipeSteps": [
@@ -741,6 +783,7 @@ DISHES = [
     },
     {
         "nameIt": "Culurgiones", "region": "Sardegna", "shape": "Culurgiones",
+        "youtubeVideoId": "12y5MSZOfpQ",
         "ingredients": ["Zemiaky", "Mäta", "Cesnak", "Pecorino"],
         "description": "Plnene cestoviny podobne knedlickam, typicke pre Sardiniu.",
         "recipeSteps": [
@@ -791,6 +834,7 @@ for dish in DISHES:
         "servings": dish["servings"],
         "difficulty": dish["difficulty"],
         "imagePath": f"assets/images/dishes/{did}.jpg",
+        "youtubeVideoId": dish.get("youtubeVideoId"),
     })
 
 # ---------------------------------------------------------------------------

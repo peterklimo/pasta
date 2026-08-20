@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../../data/models/dish.dart';
 import '../../../state/providers.dart';
@@ -12,6 +13,64 @@ String _difficultyLabel(Difficulty difficulty) {
       return 'Stredné';
     case Difficulty.narocne:
       return 'Náročné';
+  }
+}
+
+class _YoutubeThumbnail extends StatelessWidget {
+  const _YoutubeThumbnail({required this.dish});
+
+  final Dish dish;
+
+  @override
+  Widget build(BuildContext context) {
+    final url = dish.youtubeUrl;
+    final thumbnailUrl = dish.youtubeThumbnailUrl;
+    if (url == null || thumbnailUrl == null) return const SizedBox.shrink();
+
+    return InkWell(
+      borderRadius: BorderRadius.circular(12),
+      onTap: () =>
+          launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(12),
+        child: AspectRatio(
+          aspectRatio: 16 / 9,
+          child: Stack(
+            fit: StackFit.expand,
+            children: [
+              Image.network(
+                thumbnailUrl,
+                fit: BoxFit.cover,
+                errorBuilder: (context, error, stack) => Container(
+                  color: Theme.of(context).colorScheme.surfaceContainerHighest,
+                ),
+              ),
+              Container(color: Colors.black.withValues(alpha: 0.15)),
+              const Center(
+                child: Icon(
+                  Icons.play_circle_fill,
+                  color: Colors.white,
+                  size: 56,
+                ),
+              ),
+              Positioned(
+                left: 8,
+                bottom: 8,
+                child: Text(
+                  'Video recept na YouTube',
+                  style: Theme.of(context).textTheme.labelLarge?.copyWith(
+                        color: Colors.white,
+                        shadows: const [
+                          Shadow(blurRadius: 4, color: Colors.black),
+                        ],
+                      ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
   }
 }
 
@@ -95,6 +154,10 @@ class DishDetailScreen extends ConsumerWidget {
                     ),
                 ],
               ),
+              if (dish.youtubeVideoId != null) ...[
+                const SizedBox(height: 16),
+                _YoutubeThumbnail(dish: dish),
+              ],
               const SizedBox(height: 16),
               if (dish.recipeSteps.isEmpty)
                 const Text(

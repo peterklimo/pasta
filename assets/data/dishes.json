@@ -22,7 +22,8 @@
     "cookTimeMinutes": 5,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/tajarin-al-tartufo.jpg"
+    "imagePath": "assets/images/dishes/tajarin-al-tartufo.jpg",
+    "youtubeVideoId": "fhRJ61cNd28"
   },
   {
     "id": "agnolotti-del-plin",
@@ -49,7 +50,8 @@
     "cookTimeMinutes": 5,
     "servings": 4,
     "difficulty": "narocne",
-    "imagePath": "assets/images/dishes/agnolotti-del-plin.jpg"
+    "imagePath": "assets/images/dishes/agnolotti-del-plin.jpg",
+    "youtubeVideoId": "05WbyRIdIaU"
   },
   {
     "id": "fettuccine-di-castagne-con-verze-e-costine",
@@ -75,7 +77,8 @@
     "cookTimeMinutes": 90,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/fettuccine-di-castagne-con-verze-e-costine.jpg"
+    "imagePath": "assets/images/dishes/fettuccine-di-castagne-con-verze-e-costine.jpg",
+    "youtubeVideoId": "VMTEpNRD9t8"
   },
   {
     "id": "chnefflene",
@@ -100,7 +103,8 @@
     "cookTimeMinutes": 20,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/chnefflene.jpg"
+    "imagePath": "assets/images/dishes/chnefflene.jpg",
+    "youtubeVideoId": "dc7anDq2xbw"
   },
   {
     "id": "favo",
@@ -127,7 +131,8 @@
     "cookTimeMinutes": 60,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/favo.jpg"
+    "imagePath": "assets/images/dishes/favo.jpg",
+    "youtubeVideoId": "Uiyyfi4wHGY"
   },
   {
     "id": "pizzoccheri",
@@ -154,7 +159,8 @@
     "cookTimeMinutes": 20,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/pizzoccheri.jpg"
+    "imagePath": "assets/images/dishes/pizzoccheri.jpg",
+    "youtubeVideoId": "8ll_bzya8k8"
   },
   {
     "id": "casoncelli",
@@ -180,7 +186,8 @@
     "cookTimeMinutes": 8,
     "servings": 4,
     "difficulty": "narocne",
-    "imagePath": "assets/images/dishes/casoncelli.jpg"
+    "imagePath": "assets/images/dishes/casoncelli.jpg",
+    "youtubeVideoId": "G7A3heX-f7c"
   },
   {
     "id": "canederli",
@@ -206,7 +213,8 @@
     "cookTimeMinutes": 20,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/canederli.jpg"
+    "imagePath": "assets/images/dishes/canederli.jpg",
+    "youtubeVideoId": "Vpie9p3PJWw"
   },
   {
     "id": "spatzle",
@@ -229,7 +237,8 @@
     "cookTimeMinutes": 10,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/spatzle.jpg"
+    "imagePath": "assets/images/dishes/spatzle.jpg",
+    "youtubeVideoId": "MzCtVa02kNU"
   },
   {
     "id": "bigoli-in-salsa",
@@ -253,7 +262,8 @@
     "cookTimeMinutes": 20,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/bigoli-in-salsa.jpg"
+    "imagePath": "assets/images/dishes/bigoli-in-salsa.jpg",
+    "youtubeVideoId": "y3GzYQIrGgI"
   },
   {
     "id": "bigoli-s-kacacim-ragu",
@@ -276,7 +286,8 @@
     "cookTimeMinutes": 90,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/bigoli-s-kacacim-ragu.jpg"
+    "imagePath": "assets/images/dishes/bigoli-s-kacacim-ragu.jpg",
+    "youtubeVideoId": "HeuAq5yAkpI"
   },
   {
     "id": "cjarsons",
@@ -303,7 +314,8 @@
     "cookTimeMinutes": 8,
     "servings": 4,
     "difficulty": "narocne",
-    "imagePath": "assets/images/dishes/cjarsons.jpg"
+    "imagePath": "assets/images/dishes/cjarsons.jpg",
+    "youtubeVideoId": "RUpWHelVh9w"
   },
   {
     "id": "tekvicove-gnocchi",
@@ -327,7 +339,8 @@
     "cookTimeMinutes": 5,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/tekvicove-gnocchi.jpg"
+    "imagePath": "assets/images/dishes/tekvicove-gnocchi.jpg",
+    "youtubeVideoId": "RURkr6LP9Hk"
   },
   {
     "id": "trofie-al-pesto",
@@ -355,7 +368,8 @@
     "cookTimeMinutes": 15,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/trofie-al-pesto.jpg"
+    "imagePath": "assets/images/dishes/trofie-al-pesto.jpg",
+    "youtubeVideoId": "vd8XYqoKKyA"
   },
   {
     "id": "trenette-al-pesto",
@@ -380,7 +394,8 @@
     "cookTimeMinutes": 10,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/trenette-al-pesto.jpg"
+    "imagePath": "assets/images/dishes/trenette-al-pesto.jpg",
+    "youtubeVideoId": "yM3ejX8NDGI"
   },
   {
     "id": "tagliatelle-alla-bolognese",
@@ -408,7 +423,8 @@
     "cookTimeMinutes": 120,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/tagliatelle-alla-bolognese.jpg"
+    "imagePath": "assets/images/dishes/tagliatelle-alla-bolognese.jpg",
+    "youtubeVideoId": "KdQrtg4xUJU"
   },
   {
     "id": "tortellini-in-brodo",
@@ -435,7 +451,8 @@
     "cookTimeMinutes": 10,
     "servings": 4,
     "difficulty": "narocne",
-    "imagePath": "assets/images/dishes/tortellini-in-brodo.jpg"
+    "imagePath": "assets/images/dishes/tortellini-in-brodo.jpg",
+    "youtubeVideoId": "aHL0nPOyJKU"
   },
   {
     "id": "lasagne-al-forno",
@@ -462,7 +479,8 @@
     "cookTimeMinutes": 45,
     "servings": 6,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/lasagne-al-forno.jpg"
+    "imagePath": "assets/images/dishes/lasagne-al-forno.jpg",
+    "youtubeVideoId": "R4ikODA8A1s"
   },
   {
     "id": "pici-allaglione",
@@ -486,7 +504,8 @@
     "cookTimeMinutes": 15,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/pici-allaglione.jpg"
+    "imagePath": "assets/images/dishes/pici-allaglione.jpg",
+    "youtubeVideoId": "YvaB7DWKBSY"
   },
   {
     "id": "pappardelle-al-cinghiale",
@@ -510,7 +529,8 @@
     "cookTimeMinutes": 150,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/pappardelle-al-cinghiale.jpg"
+    "imagePath": "assets/images/dishes/pappardelle-al-cinghiale.jpg",
+    "youtubeVideoId": "RB6bNNBRe4U"
   },
   {
     "id": "strangozzi-alla-norcina",
@@ -535,7 +555,8 @@
     "cookTimeMinutes": 20,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/strangozzi-alla-norcina.jpg"
+    "imagePath": "assets/images/dishes/strangozzi-alla-norcina.jpg",
+    "youtubeVideoId": "Scq6wqRLMys"
   },
   {
     "id": "umbricelli-allaglione",
@@ -559,7 +580,8 @@
     "cookTimeMinutes": 15,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/umbricelli-allaglione.jpg"
+    "imagePath": "assets/images/dishes/umbricelli-allaglione.jpg",
+    "youtubeVideoId": null
   },
   {
     "id": "vincisgrassi",
@@ -586,7 +608,8 @@
     "cookTimeMinutes": 45,
     "servings": 6,
     "difficulty": "narocne",
-    "imagePath": "assets/images/dishes/vincisgrassi.jpg"
+    "imagePath": "assets/images/dishes/vincisgrassi.jpg",
+    "youtubeVideoId": "Y1nM_TF9vTk"
   },
   {
     "id": "tagliolini-in-brodo-sladke",
@@ -610,7 +633,8 @@
     "cookTimeMinutes": 10,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/tagliolini-in-brodo-sladke.jpg"
+    "imagePath": "assets/images/dishes/tagliolini-in-brodo-sladke.jpg",
+    "youtubeVideoId": null
   },
   {
     "id": "spaghetti-alla-carbonara",
@@ -635,7 +659,8 @@
     "cookTimeMinutes": 15,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/spaghetti-alla-carbonara.jpg"
+    "imagePath": "assets/images/dishes/spaghetti-alla-carbonara.jpg",
+    "youtubeVideoId": "_T6jkRvhlkk"
   },
   {
     "id": "bucatini-allamatriciana",
@@ -660,7 +685,8 @@
     "cookTimeMinutes": 25,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/bucatini-allamatriciana.jpg"
+    "imagePath": "assets/images/dishes/bucatini-allamatriciana.jpg",
+    "youtubeVideoId": "NLQKrGHlP9o"
   },
   {
     "id": "cacio-e-pepe",
@@ -683,7 +709,8 @@
     "cookTimeMinutes": 12,
     "servings": 2,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/cacio-e-pepe.jpg"
+    "imagePath": "assets/images/dishes/cacio-e-pepe.jpg",
+    "youtubeVideoId": "eUpzJs-k0Hg"
   },
   {
     "id": "spaghetti-alla-chitarra",
@@ -708,7 +735,8 @@
     "cookTimeMinutes": 90,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/spaghetti-alla-chitarra.jpg"
+    "imagePath": "assets/images/dishes/spaghetti-alla-chitarra.jpg",
+    "youtubeVideoId": "ZdZEopWjGXI"
   },
   {
     "id": "sagne-e-fagioli",
@@ -733,7 +761,8 @@
     "cookTimeMinutes": 60,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/sagne-e-fagioli.jpg"
+    "imagePath": "assets/images/dishes/sagne-e-fagioli.jpg",
+    "youtubeVideoId": "j67RP6FWgRE"
   },
   {
     "id": "cavatelli-al-sugo",
@@ -757,7 +786,8 @@
     "cookTimeMinutes": 20,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/cavatelli-al-sugo.jpg"
+    "imagePath": "assets/images/dishes/cavatelli-al-sugo.jpg",
+    "youtubeVideoId": "N3eILU5gZug"
   },
   {
     "id": "spaghetti-alle-vongole",
@@ -783,7 +813,8 @@
     "cookTimeMinutes": 15,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/spaghetti-alle-vongole.jpg"
+    "imagePath": "assets/images/dishes/spaghetti-alle-vongole.jpg",
+    "youtubeVideoId": "3XZKqVpLBKA"
   },
   {
     "id": "ziti-alla-genovese",
@@ -806,7 +837,8 @@
     "cookTimeMinutes": 180,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/ziti-alla-genovese.jpg"
+    "imagePath": "assets/images/dishes/ziti-alla-genovese.jpg",
+    "youtubeVideoId": "1q5i5C35ISE"
   },
   {
     "id": "spaghetti-alla-puttanesca",
@@ -832,7 +864,8 @@
     "cookTimeMinutes": 20,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/spaghetti-alla-puttanesca.jpg"
+    "imagePath": "assets/images/dishes/spaghetti-alla-puttanesca.jpg",
+    "youtubeVideoId": "7lYHs90pq3c"
   },
   {
     "id": "paccheri-ai-frutti-di-mare",
@@ -856,7 +889,8 @@
     "cookTimeMinutes": 20,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/paccheri-ai-frutti-di-mare.jpg"
+    "imagePath": "assets/images/dishes/paccheri-ai-frutti-di-mare.jpg",
+    "youtubeVideoId": "y7ROGdhxkh8"
   },
   {
     "id": "orecchiette-alle-cime-di-rapa",
@@ -881,7 +915,8 @@
     "cookTimeMinutes": 15,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/orecchiette-alle-cime-di-rapa.jpg"
+    "imagePath": "assets/images/dishes/orecchiette-alle-cime-di-rapa.jpg",
+    "youtubeVideoId": "FGCjgU1JSrs"
   },
   {
     "id": "ciceri-e-tria",
@@ -906,7 +941,8 @@
     "cookTimeMinutes": 30,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/ciceri-e-tria.jpg"
+    "imagePath": "assets/images/dishes/ciceri-e-tria.jpg",
+    "youtubeVideoId": "-_IOpaGIpxI"
   },
   {
     "id": "strascinati-con-mollica-e-peperoni-cruschi",
@@ -930,7 +966,8 @@
     "cookTimeMinutes": 15,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/strascinati-con-mollica-e-peperoni-cruschi.jpg"
+    "imagePath": "assets/images/dishes/strascinati-con-mollica-e-peperoni-cruschi.jpg",
+    "youtubeVideoId": "N76SzAJCFD0"
   },
   {
     "id": "ravioli-alla-potentina",
@@ -955,7 +992,8 @@
     "cookTimeMinutes": 8,
     "servings": 4,
     "difficulty": "narocne",
-    "imagePath": "assets/images/dishes/ravioli-alla-potentina.jpg"
+    "imagePath": "assets/images/dishes/ravioli-alla-potentina.jpg",
+    "youtubeVideoId": null
   },
   {
     "id": "fileja-alla-silana",
@@ -982,7 +1020,8 @@
     "cookTimeMinutes": 30,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/fileja-alla-silana.jpg"
+    "imagePath": "assets/images/dishes/fileja-alla-silana.jpg",
+    "youtubeVideoId": "BDrsOncuhjM"
   },
   {
     "id": "rigatoni-alla-silana",
@@ -1006,7 +1045,8 @@
     "cookTimeMinutes": 20,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/rigatoni-alla-silana.jpg"
+    "imagePath": "assets/images/dishes/rigatoni-alla-silana.jpg",
+    "youtubeVideoId": "t5qWEGcLu8A"
   },
   {
     "id": "pasta-alla-norma",
@@ -1031,7 +1071,8 @@
     "cookTimeMinutes": 30,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/pasta-alla-norma.jpg"
+    "imagePath": "assets/images/dishes/pasta-alla-norma.jpg",
+    "youtubeVideoId": "eRBqVJqAtJE"
   },
   {
     "id": "busiate-al-pesto-trapanese",
@@ -1055,7 +1096,8 @@
     "cookTimeMinutes": 10,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/busiate-al-pesto-trapanese.jpg"
+    "imagePath": "assets/images/dishes/busiate-al-pesto-trapanese.jpg",
+    "youtubeVideoId": "wQAjMYoUmDQ"
   },
   {
     "id": "pasta-con-le-sarde",
@@ -1081,7 +1123,8 @@
     "cookTimeMinutes": 30,
     "servings": 4,
     "difficulty": "stredne",
-    "imagePath": "assets/images/dishes/pasta-con-le-sarde.jpg"
+    "imagePath": "assets/images/dishes/pasta-con-le-sarde.jpg",
+    "youtubeVideoId": "cl1WFuQ_t84"
   },
   {
     "id": "malloreddus-alla-campidanese",
@@ -1106,7 +1149,8 @@
     "cookTimeMinutes": 30,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/malloreddus-alla-campidanese.jpg"
+    "imagePath": "assets/images/dishes/malloreddus-alla-campidanese.jpg",
+    "youtubeVideoId": "e5U-HBKZN7o"
   },
   {
     "id": "fregola-con-la-bottarga",
@@ -1131,7 +1175,8 @@
     "cookTimeMinutes": 15,
     "servings": 4,
     "difficulty": "lahke",
-    "imagePath": "assets/images/dishes/fregola-con-la-bottarga.jpg"
+    "imagePath": "assets/images/dishes/fregola-con-la-bottarga.jpg",
+    "youtubeVideoId": "ol_AMSa0Ofs"
   },
   {
     "id": "culurgiones",
@@ -1156,6 +1201,7 @@
     "cookTimeMinutes": 15,
     "servings": 4,
     "difficulty": "narocne",
-    "imagePath": "assets/images/dishes/culurgiones.jpg"
+    "imagePath": "assets/images/dishes/culurgiones.jpg",
+    "youtubeVideoId": "12y5MSZOfpQ"
   }
 ]
