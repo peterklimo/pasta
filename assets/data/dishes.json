@@ -23,7 +23,27 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/tajarin-al-tartufo.jpg",
-    "youtubeVideoId": "fhRJ61cNd28"
+    "youtubeVideoId": "fhRJ61cNd28",
+    "restaurants": [
+      {
+        "name": "Locanda in Cannubi",
+        "city": "Barolo",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g1410653-d3460146-Reviews-Locanda_in_Cannubi-Barolo_Province_of_Cuneo_Piedmont.html",
+        "rating": "4.5"
+      },
+      {
+        "name": "Osteria del Boccondivino",
+        "city": "Bra",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g194699-d789163-Reviews-Osteria_del_Boccondivino-Bra_Province_of_Cuneo_Piedmont.html",
+        "rating": "4.3"
+      },
+      {
+        "name": "Ristorante Italia",
+        "city": "Serralunga d'Alba",
+        "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g1410632-d3322865-Reviews-Albergo_Ristorante_Italia-Serralunga_d_Alba_Province_of_Cuneo_Piedmont.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "agnolotti-del-plin",
@@ -51,7 +71,21 @@
     "servings": 4,
     "difficulty": "narocne",
     "imagePath": "assets/images/dishes/agnolotti-del-plin.jpg",
-    "youtubeVideoId": "05WbyRIdIaU"
+    "youtubeVideoId": "05WbyRIdIaU",
+    "restaurants": [
+      {
+        "name": "Osteria Veglio",
+        "city": "La Morra",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g815384-d1581737-Reviews-Osteria_Veglio-La_Morra_Province_of_Cuneo_Piedmont.html",
+        "rating": "4.4"
+      },
+      {
+        "name": "Tre Galline",
+        "city": "Torino",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187855-d779019-Reviews-Tre_Galline-Turin_Province_of_Turin_Piedmont.html",
+        "rating": "4.2"
+      }
+    ]
   },
   {
     "id": "fettuccine-di-castagne-con-verze-e-costine",
@@ -78,7 +112,21 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/fettuccine-di-castagne-con-verze-e-costine.jpg",
-    "youtubeVideoId": "VMTEpNRD9t8"
+    "youtubeVideoId": "VMTEpNRD9t8",
+    "restaurants": [
+      {
+        "name": "Lou Ressignon",
+        "city": "Cogne",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g736252-d1368533-Reviews-Lou_Ressignon-Cogne_Valle_d_Aosta.html",
+        "rating": "4.6"
+      },
+      {
+        "name": "Osteria da Nando",
+        "city": "Aosta",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187863-d2020574-Reviews-Osteria_da_Nando-Aosta_Valle_d_Aosta.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "chnefflene",
@@ -104,7 +152,21 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/chnefflene.jpg",
-    "youtubeVideoId": "dc7anDq2xbw"
+    "youtubeVideoId": "dc7anDq2xbw",
+    "restaurants": [
+      {
+        "name": "Lou Ressignon",
+        "city": "Cogne",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g736252-d1368533-Reviews-Lou_Ressignon-Cogne_Valle_d_Aosta.html",
+        "rating": "4.6"
+      },
+      {
+        "name": "Osteria da Nando",
+        "city": "Aosta",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187863-d2020574-Reviews-Osteria_da_Nando-Aosta_Valle_d_Aosta.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "favo",
@@ -132,7 +194,21 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/favo.jpg",
-    "youtubeVideoId": "Uiyyfi4wHGY"
+    "youtubeVideoId": "Uiyyfi4wHGY",
+    "restaurants": [
+      {
+        "name": "Lou Ressignon",
+        "city": "Cogne",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g736252-d1368533-Reviews-Lou_Ressignon-Cogne_Valle_d_Aosta.html",
+        "rating": "4.6"
+      },
+      {
+        "name": "Osteria da Nando",
+        "city": "Aosta",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187863-d2020574-Reviews-Osteria_da_Nando-Aosta_Valle_d_Aosta.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "pizzoccheri",
@@ -160,7 +236,27 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/pizzoccheri.jpg",
-    "youtubeVideoId": "8ll_bzya8k8"
+    "youtubeVideoId": "8ll_bzya8k8",
+    "restaurants": [
+      {
+        "name": "Vecchia Combo",
+        "city": "Bormio",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g194697-d1523692-Reviews-Vecchia_Combo-Bormio_Province_of_Sondrio_Lombardy.html",
+        "rating": "4.4"
+      },
+      {
+        "name": "Ristorante Combolo",
+        "city": "Teglio",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g1632628-d2141912-Reviews-Ristorante_Combolo-Teglio_Province_of_Sondrio_Lombardy.html",
+        "rating": "4.4"
+      },
+      {
+        "name": "Ristorante La Rasiga",
+        "city": "Bormio",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g194697-d2064977-Reviews-Ristorante_La_Rasiga-Bormio_Province_of_Sondrio_Lombardy.html",
+        "rating": "4.1"
+      }
+    ]
   },
   {
     "id": "casoncelli",
@@ -187,7 +283,27 @@
     "servings": 4,
     "difficulty": "narocne",
     "imagePath": "assets/images/dishes/casoncelli.jpg",
-    "youtubeVideoId": "G7A3heX-f7c"
+    "youtubeVideoId": "G7A3heX-f7c",
+    "restaurants": [
+      {
+        "name": "Osteria da Berto",
+        "city": "Leffe",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g968310-d2469501-Reviews-Osteria_da_Berto-Leffe_Province_of_Bergamo_Lombardy.html",
+        "rating": "4.5"
+      },
+      {
+        "name": "Trattoria dei Casoncelli",
+        "city": "Torre Boldone",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g1653175-d4258934-Reviews-Trattoria_dei_Casoncelli-Torre_Boldone_Province_of_Bergamo_Lombardy.html",
+        "rating": "4.2"
+      },
+      {
+        "name": "Antica Trattoria La Colombina",
+        "city": "Bergamo",
+        "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g187830-d1157303-Reviews-Trattoria_La_Colombina-Bergamo_Province_of_Bergamo_Lombardy.html",
+        "rating": "4.0"
+      }
+    ]
   },
   {
     "id": "canederli",
@@ -214,7 +330,27 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/canederli.jpg",
-    "youtubeVideoId": "Vpie9p3PJWw"
+    "youtubeVideoId": "Vpie9p3PJWw",
+    "restaurants": [
+      {
+        "name": "Franziskanerstuben",
+        "city": "Bolzano",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187857-d1056993-Reviews-Franziskanerstuben-Bolzano_Province_of_South_Tyrol_Trentino_Alto_Adige.html",
+        "rating": "4.3"
+      },
+      {
+        "name": "Forsterbräu Trento",
+        "city": "Trento",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187861-d1128630-Reviews-Forsterbrau_Trento-Trento_Province_of_Trento_Trentino_Alto_Adige.html",
+        "rating": "4.2"
+      },
+      {
+        "name": "Ristorante Cavallino Bianco (Weisses Rössl)",
+        "city": "Bolzano",
+        "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g187857-d806076-Reviews-or30-Ristorante_Cavallino_Bianco-Bolzano_Province_of_South_Tyrol_Trentino_Alto_Adi.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "spatzle",
@@ -238,7 +374,21 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/spatzle.jpg",
-    "youtubeVideoId": "MzCtVa02kNU"
+    "youtubeVideoId": "MzCtVa02kNU",
+    "restaurants": [
+      {
+        "name": "Franziskanerstuben",
+        "city": "Bolzano",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187857-d1056993-Reviews-Franziskanerstuben-Bolzano_Province_of_South_Tyrol_Trentino_Alto_Adige.html",
+        "rating": "4.3"
+      },
+      {
+        "name": "Ristorante Cavallino Bianco (Weisses Rössl)",
+        "city": "Bolzano",
+        "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g187857-d806076-Reviews-or30-Ristorante_Cavallino_Bianco-Bolzano_Province_of_South_Tyrol_Trentino_Alto_Adi.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "bigoli-in-salsa",
@@ -263,7 +413,21 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/bigoli-in-salsa.jpg",
-    "youtubeVideoId": "y3GzYQIrGgI"
+    "youtubeVideoId": "y3GzYQIrGgI",
+    "restaurants": [
+      {
+        "name": "Cantina Do Spade",
+        "city": "Venice",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187870-d1034679-Reviews-Cantina_Do_Spade-Venice_Veneto.html",
+        "rating": "4.2"
+      },
+      {
+        "name": "Trattoria da Rino",
+        "city": "Venice",
+        "tripadvisorUrl": "https://www.tripadvisor.com/LocationPhotoDirectLink-g187870-d2489959-i108942749-Trattoria_da_Rino-Venice_Veneto.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "bigoli-s-kacacim-ragu",
@@ -287,7 +451,27 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/bigoli-s-kacacim-ragu.jpg",
-    "youtubeVideoId": "HeuAq5yAkpI"
+    "youtubeVideoId": "HeuAq5yAkpI",
+    "restaurants": [
+      {
+        "name": "Osteria Monelli",
+        "city": "Vicenza",
+        "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g187872-d2178066-Reviews-Osteria_Monelli-Vicenza_Province_of_Vicenza_Veneto.html",
+        "rating": "3.9"
+      },
+      {
+        "name": "Ristorante La Sciabola",
+        "city": "Padua",
+        "tripadvisorUrl": "https://www.tripadvisor.com/LocationPhotoDirectLink-g187867-d8554988-i495402954-Ristorante_La_Sciabola-Padua_Province_of_Padua_Veneto.html",
+        "rating": null
+      },
+      {
+        "name": "Osteria al Portego",
+        "city": "Venice",
+        "tripadvisorUrl": "https://www.tripadvisor.com/LocationPhotoDirectLink-g187870-d1034685-i45425522-Osteria_al_Portego-Venice_Veneto.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "cjarsons",
@@ -315,7 +499,27 @@
     "servings": 4,
     "difficulty": "narocne",
     "imagePath": "assets/images/dishes/cjarsons.jpg",
-    "youtubeVideoId": "RUpWHelVh9w"
+    "youtubeVideoId": "RUpWHelVh9w",
+    "restaurants": [
+      {
+        "name": "Trattoria Carnia Da Modesto",
+        "city": "Tolmezzo",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g790408-d3662889-Reviews-Trattoria_Carnia_Da_Modesto-Tolmezzo_Province_of_Udine_Friuli_Venezia_Giulia.html",
+        "rating": null
+      },
+      {
+        "name": "Trattoria Locanda Da Dino",
+        "city": "Ovaro",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g2623987-d3628676-Reviews-Trattoria_Locanda_Da_Dino-Ovaro_Province_of_Udine_Friuli_Venezia_Giulia.html",
+        "rating": null
+      },
+      {
+        "name": "Staipo da Canobio",
+        "city": "Forni Avoltri",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g1720848-d3783348-Reviews-Staipo_da_Canobio-Forni_Avoltri_Province_of_Udine_Friuli_Venezia_Giulia.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "tekvicove-gnocchi",
@@ -340,7 +544,27 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/tekvicove-gnocchi.jpg",
-    "youtubeVideoId": "RURkr6LP9Hk"
+    "youtubeVideoId": "RURkr6LP9Hk",
+    "restaurants": [
+      {
+        "name": "Trattoria Da Gianni",
+        "city": "Gorizia",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g635871-d1006773-Reviews-Trattoria_Da_Gianni-Gorizia_Province_of_Gorizia_Friuli_Venezia_Giulia.html",
+        "rating": "4.0"
+      },
+      {
+        "name": "Hostaria Malcanton",
+        "city": "Trieste",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187813-d2521226-Reviews-Hostaria_Malcanton-Trieste_Province_of_Trieste_Friuli_Venezia_Giulia.html",
+        "rating": "4.1"
+      },
+      {
+        "name": "Ristorante Al Fogolar",
+        "city": "Tavagnacco",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g1972358-d2254711-Reviews-Ristorante_Al_Fogolar-Tavagnacco_Province_of_Udine_Friuli_Venezia_Giulia.html",
+        "rating": "4.2"
+      }
+    ]
   },
   {
     "id": "trofie-al-pesto",
@@ -369,7 +593,27 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/trofie-al-pesto.jpg",
-    "youtubeVideoId": "vd8XYqoKKyA"
+    "youtubeVideoId": "vd8XYqoKKyA",
+    "restaurants": [
+      {
+        "name": "Trattoria dell'Acciughetta",
+        "city": "Genoa",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187823-d7747927-Reviews-Trattoria_dell_Acciughetta-Genoa_Italian_Riviera_Liguria.html",
+        "rating": "4.4"
+      },
+      {
+        "name": "Da Genio",
+        "city": "Genoa",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187823-d1101753-Reviews-Da_Genio-Genoa_Italian_Riviera_Liguria.html",
+        "rating": null
+      },
+      {
+        "name": "Il Genovese",
+        "city": "Genoa",
+        "tripadvisorUrl": "https://www.tripadvisor.com/ShowUserReviews-g187823-d1990448-r164432284-II_Genovese-Genoa_Italian_Riviera_Liguria.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "trenette-al-pesto",
@@ -395,7 +639,21 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/trenette-al-pesto.jpg",
-    "youtubeVideoId": "yM3ejX8NDGI"
+    "youtubeVideoId": "yM3ejX8NDGI",
+    "restaurants": [
+      {
+        "name": "Trattoria Della Raibetta",
+        "city": "Genoa",
+        "tripadvisorUrl": "https://www.tripadvisor.it/ShowUserReviews-g187823-d1641009-r771994107-Trattoria_Della_Raibetta-Genoa_Italian_Riviera_Liguria.html",
+        "rating": null
+      },
+      {
+        "name": "Trattoria da Triglietta",
+        "city": "Genoa",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187823-d4454614-Reviews-or15-Trattoria_da_Triglietta-Genoa_Italian_Riviera_Liguria.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "tagliatelle-alla-bolognese",
@@ -424,7 +682,27 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/tagliatelle-alla-bolognese.jpg",
-    "youtubeVideoId": "KdQrtg4xUJU"
+    "youtubeVideoId": "KdQrtg4xUJU",
+    "restaurants": [
+      {
+        "name": "Trattoria Gianni",
+        "city": "Bologna",
+        "tripadvisorUrl": "https://www.tripadvisor.com/ShowUserReviews-g187801-d1118892-r398791982-Trattoria_Gianni-Bologna_Province_of_Bologna_Emilia_Romagna.html",
+        "rating": null
+      },
+      {
+        "name": "Trattoria Anna Maria",
+        "city": "Bologna",
+        "tripadvisorUrl": "https://www.tripadvisor.com/ShowUserReviews-g187801-d1064728-r560699881-Trattoria_Anna_Maria-Bologna_Province_of_Bologna_Emilia_Romagna.html",
+        "rating": null
+      },
+      {
+        "name": "Trattoria Bolognese",
+        "city": "Bologna",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187801-d3859527-Reviews-Trattoria_Bolognese-Bologna_Province_of_Bologna_Emilia_Romagna.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "tortellini-in-brodo",
@@ -452,7 +730,21 @@
     "servings": 4,
     "difficulty": "narocne",
     "imagePath": "assets/images/dishes/tortellini-in-brodo.jpg",
-    "youtubeVideoId": "aHL0nPOyJKU"
+    "youtubeVideoId": "aHL0nPOyJKU",
+    "restaurants": [
+      {
+        "name": "Ristorante da Nello",
+        "city": "Bologna",
+        "tripadvisorUrl": "https://www.tripadvisor.com/ShowUserReviews-g187801-d1087334-r180025701-Ristorante_da_Nello-Bologna_Province_of_Bologna_Emilia_Romagna.html",
+        "rating": null
+      },
+      {
+        "name": "Ristorante Bolognese",
+        "city": "Bologna",
+        "tripadvisorUrl": "https://www.tripadvisor.com/ShowUserReviews-g187801-d1099746-r129424973-Ristorante_Bolognese-Bologna_Province_of_Bologna_Emilia_Romagna.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "lasagne-al-forno",
@@ -480,7 +772,27 @@
     "servings": 6,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/lasagne-al-forno.jpg",
-    "youtubeVideoId": "R4ikODA8A1s"
+    "youtubeVideoId": "R4ikODA8A1s",
+    "restaurants": [
+      {
+        "name": "Le Moline",
+        "city": "Bologna",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187801-d23640587-Reviews-Le_Moline-Bologna_Province_of_Bologna_Emilia_Romagna.html",
+        "rating": "4.6"
+      },
+      {
+        "name": "Al Sangiovese",
+        "city": "Bologna",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187801-d1550805-Reviews-Al_Sangiovese-Bologna_Province_of_Bologna_Emilia_Romagna.html",
+        "rating": "4.5"
+      },
+      {
+        "name": "Trattoria Del Tempo Buono",
+        "city": "Bologna",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187801-d7807697-Reviews-Trattoria_Del_Tempo_Buono-Bologna_Province_of_Bologna_Emilia_Romagna.html",
+        "rating": "4.5"
+      }
+    ]
   },
   {
     "id": "pici-allaglione",
@@ -505,7 +817,21 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/pici-allaglione.jpg",
-    "youtubeVideoId": "YvaB7DWKBSY"
+    "youtubeVideoId": "YvaB7DWKBSY",
+    "restaurants": [
+      {
+        "name": "Osteria La Porta",
+        "city": "Monticchiello (Pienza)",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g787975-d1176520-Reviews-Osteria_La_Porta-Monticchiello_Pienza_Tuscany.html",
+        "rating": "4.5"
+      },
+      {
+        "name": "Locanda Val d'Orcia",
+        "city": "Campiglia d'Orcia (Castiglione d'Orcia)",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g2357672-d28009364-Reviews-Locanda_Val_d_Orcia-Campiglia_d_Orcia_Castiglione_D_Orcia_Tuscany.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "pappardelle-al-cinghiale",
@@ -530,7 +856,27 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/pappardelle-al-cinghiale.jpg",
-    "youtubeVideoId": "RB6bNNBRe4U"
+    "youtubeVideoId": "RB6bNNBRe4U",
+    "restaurants": [
+      {
+        "name": "Osteria del Cinghiale Bianco",
+        "city": "Florence",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187895-d1058852-Reviews-Osteria_del_Cinghiale_Bianco-Florence_Tuscany.html",
+        "rating": "4.4"
+      },
+      {
+        "name": "Antica Trattoria Papei",
+        "city": "Siena",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187902-d1088332-Reviews-Antica_Trattoria_Papei-Siena_Tuscany.html",
+        "rating": "3.9"
+      },
+      {
+        "name": "Trattoria Il Cinghiale",
+        "city": "Capalbio",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g1015997-d2312369-Reviews-Trattoria_Il_Cinghiale-Capalbio_Province_of_Grosseto_Tuscany.html",
+        "rating": "3.9"
+      }
+    ]
   },
   {
     "id": "strangozzi-alla-norcina",
@@ -556,7 +902,21 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/strangozzi-alla-norcina.jpg",
-    "youtubeVideoId": "Scq6wqRLMys"
+    "youtubeVideoId": "Scq6wqRLMys",
+    "restaurants": [
+      {
+        "name": "Trattoria dei Priori",
+        "city": "Norcia",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g194835-d1822031-Reviews-Trattoria_dei_Priori-Norcia_Province_of_Perugia_Umbria.html",
+        "rating": "4.3"
+      },
+      {
+        "name": "Taverna del Boscaiolo",
+        "city": "Norcia",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g194835-d1457930-Reviews-Taverna_del_Boscaiolo-Norcia_Province_of_Perugia_Umbria.html",
+        "rating": "4.2"
+      }
+    ]
   },
   {
     "id": "umbricelli-allaglione",
@@ -581,7 +941,21 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/umbricelli-allaglione.jpg",
-    "youtubeVideoId": null
+    "youtubeVideoId": null,
+    "restaurants": [
+      {
+        "name": "L'Umbricello del Coccio",
+        "city": "Magione",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g644286-d1729541-Reviews-L_Umbricello_del_Coccio-Magione_Province_of_Perugia_Umbria.html",
+        "rating": "4.3"
+      },
+      {
+        "name": "Adagio Ristorante",
+        "city": "Monte Castello di Vibio",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g1201606-d27965908-Reviews-Adagio_Ristorante-Monte_Castello_di_Vibio_Province_of_Perugia_Umbria.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "vincisgrassi",
@@ -609,7 +983,27 @@
     "servings": 6,
     "difficulty": "narocne",
     "imagePath": "assets/images/dishes/vincisgrassi.jpg",
-    "youtubeVideoId": "Y1nM_TF9vTk"
+    "youtubeVideoId": "Y1nM_TF9vTk",
+    "restaurants": [
+      {
+        "name": "Il Cortile",
+        "city": "Macerata",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g616177-d1315064-Reviews-Il_Cortile-Macerata_Province_of_Macerata_Marche.html",
+        "rating": "4.0"
+      },
+      {
+        "name": "Ristorante Osteria dei Fiori",
+        "city": "Macerata",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g616177-d1484657-Reviews-Ristorante_Osteria_dei_Fiori-Macerata_Province_of_Macerata_Marche.html",
+        "rating": "3.8"
+      },
+      {
+        "name": "Locanda Le Logge",
+        "city": "Urbisaglia",
+        "tripadvisorUrl": "https://www.tripadvisor.it/ShowUserReviews-g1915980-d1822881-r807424292-Locanda_Le_Logge-Urbisaglia_Province_of_Macerata_Marche.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "tagliolini-in-brodo-sladke",
@@ -634,7 +1028,8 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/tagliolini-in-brodo-sladke.jpg",
-    "youtubeVideoId": null
+    "youtubeVideoId": null,
+    "restaurants": []
   },
   {
     "id": "spaghetti-alla-carbonara",
@@ -660,7 +1055,27 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/spaghetti-alla-carbonara.jpg",
-    "youtubeVideoId": "_T6jkRvhlkk"
+    "youtubeVideoId": "_T6jkRvhlkk",
+    "restaurants": [
+      {
+        "name": "Nannarella",
+        "city": "Rome (Trastevere)",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187791-d14173461-Reviews-Nannarella-Rome_Lazio.html",
+        "rating": "4.7"
+      },
+      {
+        "name": "La Carbonara",
+        "city": "Rome (Monti)",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187791-d1016936-Reviews-La_Carbonara-Rome_Lazio.html",
+        "rating": "4.0"
+      },
+      {
+        "name": "Trattoria Perilli",
+        "city": "Rome (Testaccio)",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187791-d785276-Reviews-Trattoria_Perilli-Rome_Lazio.html",
+        "rating": "3.9"
+      }
+    ]
   },
   {
     "id": "bucatini-allamatriciana",
@@ -686,7 +1101,27 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/bucatini-allamatriciana.jpg",
-    "youtubeVideoId": "NLQKrGHlP9o"
+    "youtubeVideoId": "NLQKrGHlP9o",
+    "restaurants": [
+      {
+        "name": "Trattoria Vecchia Roma",
+        "city": "Rome (Esquilino)",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187791-d1584357-Reviews-Trattoria_Vecchia_Roma-Rome_Lazio.html",
+        "rating": "4.4"
+      },
+      {
+        "name": "Trattoria Perilli",
+        "city": "Rome (Testaccio)",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187791-d785276-Reviews-Trattoria_Perilli-Rome_Lazio.html",
+        "rating": "3.9"
+      },
+      {
+        "name": "Trattoria Grotta Amatriciana",
+        "city": "Rome (Esquilino)",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187791-d1233436-Reviews-Trattoria_Grotta_Amatriciana-Rome_Lazio.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "cacio-e-pepe",
@@ -710,7 +1145,27 @@
     "servings": 2,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/cacio-e-pepe.jpg",
-    "youtubeVideoId": "eUpzJs-k0Hg"
+    "youtubeVideoId": "eUpzJs-k0Hg",
+    "restaurants": [
+      {
+        "name": "Ristorante Roma Sparita",
+        "city": "Rome (Trastevere)",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187791-d1191220-Reviews-Ristorante_Roma_Sparita-Rome_Lazio.html",
+        "rating": "4.1"
+      },
+      {
+        "name": "Felice a Testaccio",
+        "city": "Rome (Testaccio)",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187791-d1519608-Reviews-Felice_A_Testacio-Rome_Lazio.html",
+        "rating": "4.0"
+      },
+      {
+        "name": "Trattoria Da Cesare al Casaletto",
+        "city": "Rome (Gianicolense)",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187791-d2298563-Reviews-Trattoria_Da_Cesare_Al_Casaletto-Rome_Lazio.html",
+        "rating": "4.0"
+      }
+    ]
   },
   {
     "id": "spaghetti-alla-chitarra",
@@ -736,7 +1191,15 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/spaghetti-alla-chitarra.jpg",
-    "youtubeVideoId": "ZdZEopWjGXI"
+    "youtubeVideoId": "ZdZEopWjGXI",
+    "restaurants": [
+      {
+        "name": "Locanda Aquilana da Lincosta",
+        "city": "L'Aquila",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g194790-d3454647-Reviews-Locanda_Aquilana_da_Lincosta-L_Aquila_Province_of_L_Aquila_Abruzzo.html",
+        "rating": "4.5"
+      }
+    ]
   },
   {
     "id": "sagne-e-fagioli",
@@ -762,7 +1225,15 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/sagne-e-fagioli.jpg",
-    "youtubeVideoId": "j67RP6FWgRE"
+    "youtubeVideoId": "j67RP6FWgRE",
+    "restaurants": [
+      {
+        "name": "Kitchenetta",
+        "city": "Ortona",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g194842-d5970417-Reviews-KITCHENETTA-Ortona_Province_of_Chieti_Abruzzo.html",
+        "rating": "4.5"
+      }
+    ]
   },
   {
     "id": "cavatelli-al-sugo",
@@ -787,7 +1258,15 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/cavatelli-al-sugo.jpg",
-    "youtubeVideoId": "N3eILU5gZug"
+    "youtubeVideoId": "N3eILU5gZug",
+    "restaurants": [
+      {
+        "name": "Da Mario",
+        "city": "Campobasso",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187799-d3263734-Reviews-Da_Mario-Campobasso_Province_of_Campobasso_Molise.html",
+        "rating": "3.7"
+      }
+    ]
   },
   {
     "id": "spaghetti-alle-vongole",
@@ -814,7 +1293,27 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/spaghetti-alle-vongole.jpg",
-    "youtubeVideoId": "3XZKqVpLBKA"
+    "youtubeVideoId": "3XZKqVpLBKA",
+    "restaurants": [
+      {
+        "name": "Vini e Cucina",
+        "city": "Naples",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d3578683-Reviews-Vini_e_Cucina-Naples_Province_of_Naples_Campania.html",
+        "rating": "4.5"
+      },
+      {
+        "name": "A' Lucianella",
+        "city": "Naples",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d7264967-Reviews-A_Lucianella-Naples_Province_of_Naples_Campania.html",
+        "rating": "4.0"
+      },
+      {
+        "name": "Da Dora",
+        "city": "Naples",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d1091058-Reviews-Da_Dora-Naples_Province_of_Naples_Campania.html",
+        "rating": "3.8"
+      }
+    ]
   },
   {
     "id": "ziti-alla-genovese",
@@ -838,7 +1337,27 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/ziti-alla-genovese.jpg",
-    "youtubeVideoId": "1q5i5C35ISE"
+    "youtubeVideoId": "1q5i5C35ISE",
+    "restaurants": [
+      {
+        "name": "Zito 41",
+        "city": "Naples",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d21338841-Reviews-Zito_41-Naples_Province_of_Naples_Campania.html",
+        "rating": "4.2"
+      },
+      {
+        "name": "Osteria della Mattonella",
+        "city": "Naples",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d1091235-Reviews-Osteria_della_Mattonella-Naples_Province_of_Naples_Campania.html",
+        "rating": "4.1"
+      },
+      {
+        "name": "Mimì alla Ferrovia",
+        "city": "Naples",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d1034511-Reviews-Mimi_Alla_Ferrovia-Naples_Province_of_Naples_Campania.html",
+        "rating": "3.9"
+      }
+    ]
   },
   {
     "id": "spaghetti-alla-puttanesca",
@@ -865,7 +1384,21 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/spaghetti-alla-puttanesca.jpg",
-    "youtubeVideoId": "7lYHs90pq3c"
+    "youtubeVideoId": "7lYHs90pq3c",
+    "restaurants": [
+      {
+        "name": "Antica Trattoria da Ettore",
+        "city": "Naples",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d2236150-Reviews-Antica_Trattoria_da_Ettore-Naples_Province_of_Naples_Campania.html",
+        "rating": "4.4"
+      },
+      {
+        "name": "Osteria della Mattonella",
+        "city": "Naples",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d1091235-Reviews-Osteria_della_Mattonella-Naples_Province_of_Naples_Campania.html",
+        "rating": "4.1"
+      }
+    ]
   },
   {
     "id": "paccheri-ai-frutti-di-mare",
@@ -890,7 +1423,21 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/paccheri-ai-frutti-di-mare.jpg",
-    "youtubeVideoId": "y7ROGdhxkh8"
+    "youtubeVideoId": "y7ROGdhxkh8",
+    "restaurants": [
+      {
+        "name": "A' Lucianella",
+        "city": "Naples",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d7264967-Reviews-A_Lucianella-Naples_Province_of_Naples_Campania.html",
+        "rating": "4.0"
+      },
+      {
+        "name": "Da Dora",
+        "city": "Naples",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d1091058-Reviews-Da_Dora-Naples_Province_of_Naples_Campania.html",
+        "rating": "3.8"
+      }
+    ]
   },
   {
     "id": "orecchiette-alle-cime-di-rapa",
@@ -916,7 +1463,21 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/orecchiette-alle-cime-di-rapa.jpg",
-    "youtubeVideoId": "FGCjgU1JSrs"
+    "youtubeVideoId": "FGCjgU1JSrs",
+    "restaurants": [
+      {
+        "name": "Ristorante Pizzeria Il Pinnacolo",
+        "city": "Alberobello",
+        "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g580227-d1826284-Reviews-Ristorante_Pizzeria_Il_Pinnacolo-Alberobello_Province_of_Bari_Puglia.html",
+        "rating": "4.1"
+      },
+      {
+        "name": "Osteria Le Arpie",
+        "city": "Bari",
+        "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g187874-d897062-Reviews-Osteria_Le_Arpie-Bari_Province_of_Bari_Puglia.html",
+        "rating": "4.0"
+      }
+    ]
   },
   {
     "id": "ciceri-e-tria",
@@ -942,7 +1503,21 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/ciceri-e-tria.jpg",
-    "youtubeVideoId": "-_IOpaGIpxI"
+    "youtubeVideoId": "-_IOpaGIpxI",
+    "restaurants": [
+      {
+        "name": "Cicerietria",
+        "city": "Otranto",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g652004-d10598117-Reviews-Cicerietria-Otranto_Province_of_Lecce_Puglia.html",
+        "rating": "4.2"
+      },
+      {
+        "name": "La Vecchia Osteria",
+        "city": "Lecce",
+        "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g194791-d1746614-Reviews-La_Vecchia_Osteria-Lecce_Province_of_Lecce_Puglia.html",
+        "rating": "4.0"
+      }
+    ]
   },
   {
     "id": "strascinati-con-mollica-e-peperoni-cruschi",
@@ -967,7 +1542,21 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/strascinati-con-mollica-e-peperoni-cruschi.jpg",
-    "youtubeVideoId": "N76SzAJCFD0"
+    "youtubeVideoId": "N76SzAJCFD0",
+    "restaurants": [
+      {
+        "name": "Trattoria Il Peperoncino",
+        "city": "Potenza",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187773-d8835901-Reviews-Il_Peperoncino-Potenza_Province_of_Potenza_Basilicata.html",
+        "rating": "4.3"
+      },
+      {
+        "name": "Trattoria Da Mimmo il Ciclista",
+        "city": "Potenza",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187773-d2316089-Reviews-Trattoria_Da_Mimmo_il_Ciclista-Potenza_Province_of_Potenza_Basilicata.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "ravioli-alla-potentina",
@@ -993,7 +1582,27 @@
     "servings": 4,
     "difficulty": "narocne",
     "imagePath": "assets/images/dishes/ravioli-alla-potentina.jpg",
-    "youtubeVideoId": null
+    "youtubeVideoId": null,
+    "restaurants": [
+      {
+        "name": "Trattoria da Peppe",
+        "city": "Potenza",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187773-d3457562-Reviews-Trattoria_da_Peppe-Potenza_Province_of_Potenza_Basilicata.html",
+        "rating": "4.5"
+      },
+      {
+        "name": "C'era Una Volta",
+        "city": "Potenza",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187773-d2302120-Reviews-C_era_Una_Volta-Potenza_Province_of_Potenza_Basilicata.html",
+        "rating": "4.4"
+      },
+      {
+        "name": "Antica Osteria Marconi",
+        "city": "Potenza",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187773-d743350-Reviews-Antica_Osteria_Marconi-Potenza_Province_of_Potenza_Basilicata.html",
+        "rating": "4.4"
+      }
+    ]
   },
   {
     "id": "fileja-alla-silana",
@@ -1021,7 +1630,15 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/fileja-alla-silana.jpg",
-    "youtubeVideoId": "BDrsOncuhjM"
+    "youtubeVideoId": "BDrsOncuhjM",
+    "restaurants": [
+      {
+        "name": "Antica Filanda ai Giganti della Sila",
+        "city": "Spezzano della Sila",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g1078078-d10686849-Reviews-Antica_Filanda_ai_Giganti_della_Sila-Spezzano_della_Sila_Province_of_Cosenza_Ca.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "rigatoni-alla-silana",
@@ -1046,7 +1663,8 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/rigatoni-alla-silana.jpg",
-    "youtubeVideoId": "t5qWEGcLu8A"
+    "youtubeVideoId": "t5qWEGcLu8A",
+    "restaurants": []
   },
   {
     "id": "pasta-alla-norma",
@@ -1072,7 +1690,27 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/pasta-alla-norma.jpg",
-    "youtubeVideoId": "eRBqVJqAtJE"
+    "youtubeVideoId": "eRBqVJqAtJE",
+    "restaurants": [
+      {
+        "name": "U Fucularu",
+        "city": "Catania",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187888-d1867732-Reviews-U_Fucularu-Catania_Province_of_Catania_Sicily.html",
+        "rating": "4.5"
+      },
+      {
+        "name": "Trattoria Da Peppino",
+        "city": "Catania",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187888-d2342736-Reviews-Trattoria_Da_Peppino-Catania_Province_of_Catania_Sicily.html",
+        "rating": "4.1"
+      },
+      {
+        "name": "Nuova Trattoria del Forestiero",
+        "city": "Catania",
+        "tripadvisorUrl": "https://www.tripadvisor.com/ShowUserReviews-g187888-d2316851-r675158403-Nuova_Trattoria_del_Forestiero-Catania_Province_of_Catania_Sicily.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "busiate-al-pesto-trapanese",
@@ -1097,7 +1735,21 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/busiate-al-pesto-trapanese.jpg",
-    "youtubeVideoId": "wQAjMYoUmDQ"
+    "youtubeVideoId": "wQAjMYoUmDQ",
+    "restaurants": [
+      {
+        "name": "Antichi Sapori Ristorante",
+        "city": "Trapani",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g494955-d1457926-Reviews-Antichi_Sapori_Ristorante-Trapani_Province_of_Trapani_Sicily.html",
+        "rating": "4.5"
+      },
+      {
+        "name": "Trattoria del Corso",
+        "city": "Trapani",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g494955-d798853-Reviews-Trattoria_del_Corso-Trapani_Province_of_Trapani_Sicily.html",
+        "rating": "4.0"
+      }
+    ]
   },
   {
     "id": "pasta-con-le-sarde",
@@ -1124,7 +1776,27 @@
     "servings": 4,
     "difficulty": "stredne",
     "imagePath": "assets/images/dishes/pasta-con-le-sarde.jpg",
-    "youtubeVideoId": "cl1WFuQ_t84"
+    "youtubeVideoId": "cl1WFuQ_t84",
+    "restaurants": [
+      {
+        "name": "Ciccio in Pentola",
+        "city": "Palermo",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187890-d10587450-Reviews-Ciccio_in_Pentola-Palermo_Province_of_Palermo_Sicily.html",
+        "rating": "4.4"
+      },
+      {
+        "name": "Cagliostro Ristorante",
+        "city": "Palermo",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187890-d1088425-Reviews-Cagliostro_Ristorante-Palermo_Province_of_Palermo_Sicily.html",
+        "rating": "4.1"
+      },
+      {
+        "name": "Focacceria Antichi Sapori",
+        "city": "Palermo",
+        "tripadvisorUrl": "https://www.tripadvisor.it/ShowUserReviews-g187890-d10169861-r810223471-Focacceria_Antichi_Sapori-Palermo_Province_of_Palermo_Sicily.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "malloreddus-alla-campidanese",
@@ -1150,7 +1822,21 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/malloreddus-alla-campidanese.jpg",
-    "youtubeVideoId": "e5U-HBKZN7o"
+    "youtubeVideoId": "e5U-HBKZN7o",
+    "restaurants": [
+      {
+        "name": "Pani e Casu",
+        "city": "Cagliari",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187881-d7612593-Reviews-or30-Pani_e_Casu_Cagliari-Cagliari_Province_of_Cagliari_Sardinia.html",
+        "rating": null
+      },
+      {
+        "name": "Su Cumbidu",
+        "city": "Cagliari",
+        "tripadvisorUrl": "https://www.tripadvisor.com.sg/LocationPhotoDirectLink-g187881-d1806890-i43738063-Su_Cumbidu-Cagliari_Province_of_Cagliari_Sardinia.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "fregola-con-la-bottarga",
@@ -1176,7 +1862,27 @@
     "servings": 4,
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/fregola-con-la-bottarga.jpg",
-    "youtubeVideoId": "ol_AMSa0Ofs"
+    "youtubeVideoId": "ol_AMSa0Ofs",
+    "restaurants": [
+      {
+        "name": "Trattoria Portixedda",
+        "city": "Oristano",
+        "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187884-d2475394-Reviews-Trattoria_Portixedda-Oristano_Province_of_Oristano_Sardinia.html",
+        "rating": "4.4"
+      },
+      {
+        "name": "Antica Cagliari Bistrot",
+        "city": "Cagliari",
+        "tripadvisorUrl": "https://www.tripadvisor.it/ShowUserReviews-g187881-d13564491-r971080168-Antica_Cagliari_Bistrot-Cagliari_Province_of_Cagliari_Sardinia.html",
+        "rating": "4.2"
+      },
+      {
+        "name": "Ristorante Il Caminetto",
+        "city": "Cabras",
+        "tripadvisorUrl": "https://www.tripadvisor.it/ShowUserReviews-g1144101-d1144122-r386593576-Ristorante_Il_Caminetto-Cabras_Province_of_Oristano_Sardinia.html",
+        "rating": null
+      }
+    ]
   },
   {
     "id": "culurgiones",
@@ -1202,6 +1908,26 @@
     "servings": 4,
     "difficulty": "narocne",
     "imagePath": "assets/images/dishes/culurgiones.jpg",
-    "youtubeVideoId": "12y5MSZOfpQ"
+    "youtubeVideoId": "12y5MSZOfpQ",
+    "restaurants": [
+      {
+        "name": "Il Rifugio",
+        "city": "Nuoro",
+        "tripadvisorUrl": "https://www.tripadvisor.it/ShowUserReviews-g187882-d1482741-r588383069-Il_Rifugio-Nuoro_Province_of_Nuoro_Sardinia.html",
+        "rating": null
+      },
+      {
+        "name": "Ristorante Sant'Anghelu Di Mesina",
+        "city": "Urzulei",
+        "tripadvisorUrl": "https://www.tripadvisor.it/ShowUserReviews-g1544152-d3717759-r183462790-Ristorante_Sant_Anghelu_Di_Mesina-Urzulei_Province_of_Ogliastra_Sardinia.html",
+        "rating": null
+      },
+      {
+        "name": "Rustico",
+        "city": "Nuoro",
+        "tripadvisorUrl": "https://www.tripadvisor.it/ShowUserReviews-g187882-d3589877-r148301815-Rustico-Nuoro_Province_of_Nuoro_Sardinia.html",
+        "rating": null
+      }
+    ]
   }
 ]

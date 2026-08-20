@@ -1,3 +1,5 @@
+import 'restaurant.dart';
+
 enum Difficulty { lahke, stredne, narocne }
 
 Difficulty? difficultyFromJson(String? value) {
@@ -30,6 +32,7 @@ class Dish {
   final Difficulty? difficulty;
   final String imagePath;
   final String? youtubeVideoId;
+  final List<Restaurant> restaurants;
 
   const Dish({
     required this.id,
@@ -46,6 +49,7 @@ class Dish {
     this.difficulty,
     this.imagePath = '',
     this.youtubeVideoId,
+    this.restaurants = const [],
   });
 
   /// Celkovy cas (priprava + varenie) v minutach, ak su oba/aspon jeden znamy.
@@ -83,5 +87,9 @@ class Dish {
         difficulty: difficultyFromJson(json['difficulty'] as String?),
         imagePath: (json['imagePath'] as String?) ?? '',
         youtubeVideoId: json['youtubeVideoId'] as String?,
+        restaurants: (json['restaurants'] as List?)
+                ?.map((e) => Restaurant.fromJson(e as Map<String, dynamic>))
+                .toList() ??
+            const [],
       );
 }

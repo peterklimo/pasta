@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../../data/models/dish.dart';
+import '../../../data/models/restaurant.dart';
 import '../../../state/providers.dart';
 
 String _difficultyLabel(Difficulty difficulty) {
@@ -68,6 +69,55 @@ class _YoutubeThumbnail extends StatelessWidget {
               ),
             ],
           ),
+        ),
+      ),
+    );
+  }
+}
+
+class _RestaurantTile extends StatelessWidget {
+  const _RestaurantTile({required this.restaurant});
+
+  final Restaurant restaurant;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 4),
+      child: InkWell(
+        onTap: () => launchUrl(
+          Uri.parse(restaurant.tripadvisorUrl),
+          mode: LaunchMode.externalApplication,
+        ),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Padding(
+              padding: EdgeInsets.only(top: 2),
+              child: Icon(Icons.restaurant_menu, size: 18),
+            ),
+            const SizedBox(width: 8),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    restaurant.name,
+                    style: Theme.of(context).textTheme.bodyLarge?.copyWith(
+                          color: Theme.of(context).colorScheme.primary,
+                          decoration: TextDecoration.underline,
+                        ),
+                  ),
+                  Text(
+                    restaurant.rating != null
+                        ? '${restaurant.city} · ${restaurant.rating} ★ (TripAdvisor)'
+                        : '${restaurant.city} · TripAdvisor',
+                    style: Theme.of(context).textTheme.bodySmall,
+                  ),
+                ],
+              ),
+            ),
+          ],
         ),
       ),
     );
@@ -171,6 +221,14 @@ class DishDetailScreen extends ConsumerWidget {
                     padding: const EdgeInsets.only(top: 4),
                     child: Text('${i + 1}. ${dish.recipeSteps[i]}'),
                   ),
+              ],
+              if (dish.restaurants.isNotEmpty) ...[
+                const SizedBox(height: 16),
+                Text('Kde ochutnať',
+                    style: Theme.of(context).textTheme.titleMedium),
+                const SizedBox(height: 4),
+                for (final restaurant in dish.restaurants)
+                  _RestaurantTile(restaurant: restaurant),
               ],
             ],
           ),
