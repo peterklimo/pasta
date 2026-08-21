@@ -3,7 +3,9 @@ import 'package:go_router/go_router.dart';
 import '../../features/dish_detail/screens/dish_detail_screen.dart';
 import '../../features/ingredient_search/screens/ingredient_search_screen.dart';
 import '../../features/map/screens/map_screen.dart';
+import '../../features/price_search/screens/price_search_screen.dart';
 import '../../features/region_detail/screens/region_detail_screen.dart';
+import '../../features/search/screens/search_screen.dart';
 import '../../features/shape_catalog/screens/shape_catalog_screen.dart';
 import '../../features/shape_catalog/screens/shape_detail_screen.dart';
 import '../../features/time_search/screens/time_search_screen.dart';
@@ -43,6 +45,14 @@ final appRouter = GoRouter(
       builder: (context, state) => ShapeDetailScreen(
         shapeId: state.pathParameters['shapeId']!,
       ),
+    ),
+    GoRoute(
+      path: '/search',
+      builder: (context, state) => const SearchScreen(),
+    ),
+    GoRoute(
+      path: '/price',
+      builder: (context, state) => const PriceSearchScreen(),
     ),
   ],
 );

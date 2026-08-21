@@ -111,6 +111,10 @@ PASTA_SHAPES = [
     ("Malloreddus", "cerstve", "Drobne ryhovane 'gnocchetti' zo Sardinie."),
     ("Fregola", "cerstve", "Drobne pripekane guliocky z cesta, sardinska obdoba kuskusu."),
     ("Culurgiones", "plnene", "Plnene cestoviny podobne knedlickam zo Sardinie."),
+    ("Penne", "susene", "Kratke sikmo rezane rurkovite cestoviny."),
+    ("Ditali", "susene", "Velmi kratke rurkovite cestoviny do polievok, typicke pre pasta e ceci/fagioli."),
+    ("Cappellacci", "plnene", "Plnene cestoviny v tvare malych klobucikov, specialita Ferrary (Emilia-Romagna)."),
+    ("Fusilli", "cerstve", "Kratke skrutkovite cestoviny, v juznom Taliansku rucne tocene okolo tenkeho drotu (ferretto)."),
 ]
 
 shapes_out = []
@@ -166,6 +170,9 @@ INGREDIENTS = [
     ("Olivy", "ostatne"), ("Kapary", "ostatne"), ("Hľuzovky (truffles)", "ostatne"),
     ("Olivový olej", "ostatne"), ("Biele víno", "ostatne"), ("Červené víno", "ostatne"),
     ("Cukor", "ostatne"), ("Gaštany", "ostatne"), ("Hrušky", "ostatne"), ("Tvaroh", "mliecne"),
+    ("Cuketa", "zelenina"), ("Provolone", "mliecne"), ("Mozzarella", "mliecne"),
+    ("Rozmarín", "korenie_byliny"), ("Sépia (kalamár)", "ryby_moreplody"),
+    ("Atrament sépie", "ryby_moreplody"),
 ]
 
 ingredients_out = []
@@ -794,6 +801,144 @@ DISHES = [
         ],
         "prepTimeMinutes": 60, "cookTimeMinutes": 15, "servings": 4, "difficulty": "narocne",
     },
+    {
+        "nameIt": "Spaghetti aglio, olio e peperoncino", "region": "Campania", "shape": "Spaghetti",
+        "youtubeVideoId": "ckAbKgZkDQk",
+        "ingredients": ["Cesnak", "Olivový olej", "Čili", "Petržlen"],
+        "description": "Najjednoduchsie talianske spagety - cesnak, olivovy olej a chilli, klasika neapolskych noci.",
+        "recipeSteps": [
+            "Cesnak nakrájajte na tenké plátky.",
+            "Na väčšom množstve olivového oleja pomaly opražte cesnak a čili, kým cesnak nezožltne (nesmie zhorknúť).",
+            "Spaghetti uvarte v osolenej vode al dente, vodu z varenia si odložte.",
+            "Scedené spaghetti premiešajte s cesnakovo-čili olejom, podľa potreby zrieďte vodou z varenia.",
+            "Podávajte posypané petržlenom.",
+        ],
+        "prepTimeMinutes": 5, "cookTimeMinutes": 15, "servings": 4, "difficulty": "lahke",
+    },
+    {
+        "nameIt": "Spaghetti alla Nerano", "region": "Campania", "shape": "Spaghetti",
+        "youtubeVideoId": "2fL9RVrO0p0",
+        "ingredients": ["Cuketa", "Provolone", "Bazalka", "Olivový olej"],
+        "description": "Cukinove spagety s roztopenym provolone, specialita pobrezia Amalfi z obce Nerano.",
+        "recipeSteps": [
+            "Cuketu nakrájajte na tenké plátky a osmažte na oleji dozlata.",
+            "Časť vysmážanej cukety rozmixujte s trochou vody na krémovú základňu.",
+            "Spaghetti uvarte v osolenej vode al dente.",
+            "Scedené spaghetti premiešajte s cuketovým krémom, zvyšnou cuketou a nastrúhaným provolone, kým nevznikne krémová omáčka.",
+            "Podávajte ihneď s čerstvou bazalkou.",
+        ],
+        "prepTimeMinutes": 20, "cookTimeMinutes": 20, "servings": 4, "difficulty": "stredne",
+    },
+    {
+        "nameIt": "Gnocchi alla sorrentina", "region": "Campania", "shape": "Gnocchi",
+        "youtubeVideoId": "nBOcgkMTCtE",
+        "ingredients": ["Zemiaky", "Paradajky", "Mozzarella", "Bazalka"],
+        "description": "Zemiakove halusky zapekane s paradajkovou omackou a mozzarellou, specialita Sorrenta.",
+        "recipeSteps": [
+            "Zemiaky uvarte, rozpučte a zmiešajte s múkou na hladké cesto na halušky.",
+            "Cesto vyvaľkajte na valčeky a nakrájajte na gnocchi.",
+            "Gnocchi uvarte v osolenej vode, kým nevyplávajú na povrch.",
+            "Premiešajte s paradajkovou omáčkou a poukladajte do zapekacej misy s mozzarellou.",
+            "Zapekajte v rúre, kým sa syr nerozpustí a nezozlatne.",
+        ],
+        "prepTimeMinutes": 30, "cookTimeMinutes": 20, "servings": 4, "difficulty": "stredne",
+    },
+    {
+        "nameIt": "Rigatoni alla gricia", "region": "Lazio", "shape": "Rigatoni",
+        "youtubeVideoId": "KBuDXwLPUpc",
+        "ingredients": ["Guanciale", "Pecorino", "Čierne korenie"],
+        "description": "Predchodca amatriciany bez paradajok - iba guanciale a pecorino, rimska klasika.",
+        "recipeSteps": [
+            "Guanciale nakrájajte na kocky a opečte dochrumkava na vlastnom tuku.",
+            "Rigatoni uvarte v osolenej vode, vodu z varenia si odložte.",
+            "Scedené rigatoni premiešajte s guanciale mimo ohňa.",
+            "Pridajte strúhaný pecorino a trochu vody z varenia, kým nevznikne krémová omáčka.",
+            "Podávajte posypané hrubo mletým čiernym korením.",
+        ],
+        "prepTimeMinutes": 10, "cookTimeMinutes": 15, "servings": 4, "difficulty": "lahke",
+    },
+    {
+        "nameIt": "Penne all'arrabbiata", "region": "Lazio", "shape": "Penne",
+        "youtubeVideoId": "eyYeoQT4OX8",
+        "ingredients": ["Paradajky", "Cesnak", "Čili", "Olivový olej"],
+        "description": "Pikantne penne s paradajkovou omackou, cesnakom a chilli.",
+        "recipeSteps": [
+            "Cesnak a čili opražte na olivovom oleji, kým cesnak nezožltne.",
+            "Pridajte paradajky a duste, kým omáčka nezhustne.",
+            "Penne uvarte v osolenej vode al dente.",
+            "Premiešajte s pikantnou omáčkou a podávajte posypané petržlenom.",
+        ],
+        "prepTimeMinutes": 10, "cookTimeMinutes": 20, "servings": 4, "difficulty": "lahke",
+    },
+    {
+        "nameIt": "Pasta e ceci", "region": "Lazio", "shape": "Ditali",
+        "youtubeVideoId": "W79gT1j91d8",
+        "ingredients": ["Cícer", "Paradajky", "Cesnak", "Rozmarín", "Olivový olej"],
+        "description": "Husta rimska polievka z cesnaku, cíceru a drobných cestovín.",
+        "recipeSteps": [
+            "Cesnak a rozmarín opražte na olivovom oleji.",
+            "Pridajte cícer a paradajky, podlejte vodou a duste do zmäknutia.",
+            "Časť cíceru rozmixujte, aby polievka zhustla.",
+            "Pridajte ditali a uvarte priamo v polievke do mäkka.",
+            "Podávajte horúce, pokvapkané olivovým olejom.",
+        ],
+        "prepTimeMinutes": 15, "cookTimeMinutes": 40, "servings": 4, "difficulty": "lahke",
+    },
+    {
+        "nameIt": "Cappellacci di zucca", "region": "Emilia-Romagna", "shape": "Cappellacci",
+        "youtubeVideoId": "gXpAasKXcpY",
+        "ingredients": ["Tekvica", "Parmezán", "Maslo", "Šalvia", "Muškátový oriešok"],
+        "description": "Plnene cestoviny v tvare klobúčikov s tekvicovou plnkou, specialita Ferrary.",
+        "recipeSteps": [
+            "Tekvicu upečte, rozmixujte na pyré a zmiešajte s parmezánom a muškátovým orieškom na plnku.",
+            "Z múky a vajec pripravte cesto, tenko vyvaľkajte a vykrajujte štvorčeky.",
+            "Naplňte plnkou a preložte do tvaru malých klobúčikov.",
+            "Uvarte v osolenej vode do mäkka.",
+            "Podávajte poliate rozpusteným maslom so šalviou a strúhaným parmezánom.",
+        ],
+        "prepTimeMinutes": 60, "cookTimeMinutes": 8, "servings": 4, "difficulty": "narocne",
+    },
+    {
+        "nameIt": "Spaghetti al nero di seppia", "region": "Veneto", "shape": "Spaghetti",
+        "youtubeVideoId": "Uj2mV7qkH6Y",
+        "ingredients": ["Sépia (kalamár)", "Atrament sépie", "Cesnak", "Biele víno", "Petržlen"],
+        "description": "Cierne spagety farbene atramentom sepie, typicke pre benatske pobrezie.",
+        "recipeSteps": [
+            "Sépiu očistite, telo nakrájajte na prúžky, atrament si odložte.",
+            "Cesnak opražte na oleji, pridajte sépiu a krátko opečte.",
+            "Podlejte bielym vínom a atramentom sépie, nechajte prevariť.",
+            "Spaghetti uvarte v osolenej vode al dente.",
+            "Premiešajte s čiernou omáčkou a podávajte posypané petržlenom.",
+        ],
+        "prepTimeMinutes": 25, "cookTimeMinutes": 20, "servings": 4, "difficulty": "stredne",
+    },
+    {
+        "nameIt": "Maccheroni al ferretto", "region": "Calabria", "shape": "Fileja",
+        "youtubeVideoId": "Lj6511s3KD8",
+        "ingredients": ["Paradajky", "Bravčové mäso", "Pecorino", "Cesnak"],
+        "description": "Rucne tocene cestoviny okolo tenkeho drotu (ferretto), kalabrijska klasika s masovou omackou.",
+        "recipeSteps": [
+            "Cesto rukou zatočte okolo tenkej ihlice (ferretto) na dlhé duté cestoviny.",
+            "Bravčové mäso opečte a pomaly duste s paradajkami a cesnakom do mäkka.",
+            "Cestoviny uvarte v osolenej vode.",
+            "Premiešajte s mäsovou omáčkou a posypte strúhaným pecorinom.",
+        ],
+        "prepTimeMinutes": 45, "cookTimeMinutes": 60, "servings": 4, "difficulty": "narocne",
+    },
+    {
+        "nameIt": "Fusilli al ferretto", "region": "Basilicata", "shape": "Fusilli",
+        "youtubeVideoId": "pq1onPKU1hM",
+        "ingredients": ["Paradajky", "Strúhanka", "Pecorino", "Cesnak"],
+        "description": "Rucne tocene skrutkovite cestoviny s paradajkovou omackou a chrumkavou strúhankou, typicke pre Basilicatu.",
+        "recipeSteps": [
+            "Cesto rukou natočte okolo tenkého drôtu (ferretto) na skrutkovité fusilli.",
+            "Strúhanku opražte na oleji do zlatista a chrumkava.",
+            "Cesnak opražte na oleji, pridajte paradajky a duste do zhustnutia.",
+            "Fusilli uvarte v osolenej vode.",
+            "Premiešajte s paradajkovou omáčkou a posypte chrumkavou strúhankou a pecorinom.",
+        ],
+        "prepTimeMinutes": 45, "cookTimeMinutes": 20, "servings": 4, "difficulty": "narocne",
+    },
 ]
 
 # ---------------------------------------------------------------------------
@@ -999,6 +1144,69 @@ RESTAURANTS_BY_ID = {
     ],
 }
 
+# ---------------------------------------------------------------------------
+# 6. FINANCNA NAROCNOST (1 = najlacnejsie, 5 = najdrahsie) - odhad podla ceny
+# klucovych surovin (hluzovky/morske plody/zverina/bottarga/safran = drahsie,
+# zakladne cesto/zelenina/strukoviny = lacnejsie).
+PRICE_LEVEL_BY_ID = {
+    "tajarin-al-tartufo": 5,
+    "agnolotti-del-plin": 4,
+    "fettuccine-di-castagne-con-verze-e-costine": 3,
+    "chnefflene": 2,
+    "favo": 2,
+    "pizzoccheri": 2,
+    "casoncelli": 3,
+    "canederli": 2,
+    "spatzle": 1,
+    "bigoli-in-salsa": 2,
+    "bigoli-s-kacacim-ragu": 4,
+    "cjarsons": 2,
+    "tekvicove-gnocchi": 2,
+    "trofie-al-pesto": 3,
+    "trenette-al-pesto": 3,
+    "tagliatelle-alla-bolognese": 3,
+    "tortellini-in-brodo": 4,
+    "lasagne-al-forno": 3,
+    "pici-allaglione": 1,
+    "pappardelle-al-cinghiale": 5,
+    "strangozzi-alla-norcina": 5,
+    "umbricelli-allaglione": 1,
+    "vincisgrassi": 5,
+    "tagliolini-in-brodo-sladke": 1,
+    "spaghetti-alla-carbonara": 2,
+    "bucatini-allamatriciana": 2,
+    "cacio-e-pepe": 1,
+    "spaghetti-alla-chitarra": 4,
+    "sagne-e-fagioli": 1,
+    "cavatelli-al-sugo": 2,
+    "spaghetti-alle-vongole": 4,
+    "ziti-alla-genovese": 3,
+    "spaghetti-alla-puttanesca": 2,
+    "paccheri-ai-frutti-di-mare": 5,
+    "orecchiette-alle-cime-di-rapa": 2,
+    "ciceri-e-tria": 1,
+    "strascinati-con-mollica-e-peperoni-cruschi": 1,
+    "ravioli-alla-potentina": 4,
+    "fileja-alla-silana": 3,
+    "rigatoni-alla-silana": 2,
+    "pasta-alla-norma": 2,
+    "busiate-al-pesto-trapanese": 2,
+    "pasta-con-le-sarde": 4,
+    "malloreddus-alla-campidanese": 3,
+    "fregola-con-la-bottarga": 5,
+    "culurgiones": 2,
+    "spaghetti-aglio-olio-e-peperoncino": 1,
+    "spaghetti-alla-nerano": 3,
+    "gnocchi-alla-sorrentina": 2,
+    "rigatoni-alla-gricia": 2,
+    "penne-allarrabbiata": 1,
+    "pasta-e-ceci": 1,
+    "cappellacci-di-zucca": 3,
+    "spaghetti-al-nero-di-seppia": 4,
+    "maccheroni-al-ferretto": 3,
+    "fusilli-al-ferretto": 1,
+}
+
 dishes_out = []
 seen_ids = set()
 for dish in DISHES:
@@ -1039,6 +1247,7 @@ for dish in DISHES:
         "imagePath": f"assets/images/dishes/{did}.jpg",
         "youtubeVideoId": dish.get("youtubeVideoId"),
         "restaurants": RESTAURANTS_BY_ID.get(did, []),
+        "priceLevel": PRICE_LEVEL_BY_ID.get(did),
     })
 
 # ---------------------------------------------------------------------------

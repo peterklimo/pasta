@@ -466,5 +466,41 @@
     "nameSk": "Tvaroh",
     "category": "mliecne",
     "iconPath": "assets/images/ingredients/tvaroh.png"
+  },
+  {
+    "id": "cuketa",
+    "nameSk": "Cuketa",
+    "category": "zelenina",
+    "iconPath": "assets/images/ingredients/cuketa.png"
+  },
+  {
+    "id": "provolone",
+    "nameSk": "Provolone",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/provolone.png"
+  },
+  {
+    "id": "mozzarella",
+    "nameSk": "Mozzarella",
+    "category": "mliecne",
+    "iconPath": "assets/images/ingredients/mozzarella.png"
+  },
+  {
+    "id": "rozmarin",
+    "nameSk": "Rozmarín",
+    "category": "korenie_byliny",
+    "iconPath": "assets/images/ingredients/rozmarin.png"
+  },
+  {
+    "id": "sepia-kalamar",
+    "nameSk": "Sépia (kalamár)",
+    "category": "ryby_moreplody",
+    "iconPath": "assets/images/ingredients/sepia-kalamar.png"
+  },
+  {
+    "id": "atrament-sepie",
+    "nameSk": "Atrament sépie",
+    "category": "ryby_moreplody",
+    "iconPath": "assets/images/ingredients/atrament-sepie.png"
   }
 ]

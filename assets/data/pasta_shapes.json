@@ -285,5 +285,33 @@
     "category": "plnene",
     "description": "Plnene cestoviny podobne knedlickam zo Sardinie.",
     "imagePath": "assets/images/shapes/culurgiones.jpg"
+  },
+  {
+    "id": "penne",
+    "name": "Penne",
+    "category": "susene",
+    "description": "Kratke sikmo rezane rurkovite cestoviny.",
+    "imagePath": "assets/images/shapes/penne.jpg"
+  },
+  {
+    "id": "ditali",
+    "name": "Ditali",
+    "category": "susene",
+    "description": "Velmi kratke rurkovite cestoviny do polievok, typicke pre pasta e ceci/fagioli.",
+    "imagePath": "assets/images/shapes/ditali.jpg"
+  },
+  {
+    "id": "cappellacci",
+    "name": "Cappellacci",
+    "category": "plnene",
+    "description": "Plnene cestoviny v tvare malych klobucikov, specialita Ferrary (Emilia-Romagna).",
+    "imagePath": "assets/images/shapes/cappellacci.jpg"
+  },
+  {
+    "id": "fusilli",
+    "name": "Fusilli",
+    "category": "cerstve",
+    "description": "Kratke skrutkovite cestoviny, v juznom Taliansku rucne tocene okolo tenkeho drotu (ferretto).",
+    "imagePath": "assets/images/shapes/fusilli.jpg"
   }
 ]

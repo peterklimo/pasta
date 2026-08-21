@@ -186,6 +186,11 @@ class DishDetailScreen extends ConsumerWidget {
                       avatar: const Icon(Icons.bar_chart, size: 18),
                       label: Text(_difficultyLabel(dish.difficulty!)),
                     ),
+                  if (dish.priceLevel != null)
+                    Chip(
+                      avatar: const Icon(Icons.euro_outlined, size: 18),
+                      label: Text('★' * dish.priceLevel!),
+                    ),
                 ],
               ),
               const SizedBox(height: 12),

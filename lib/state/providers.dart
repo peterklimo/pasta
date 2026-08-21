@@ -74,3 +74,38 @@ final timeFilteredDishesProvider = Provider<AsyncValue<List<Dish>>>((ref) {
         .toList();
   });
 });
+
+/// Fulltextovy hladany vyraz podla nazvu jedla.
+final nameSearchQueryProvider = StateProvider<String>((ref) => '');
+
+/// Jedla, ktorych nazov (SK aj IT) obsahuje hladany vyraz (bez ohladu na velkost pismen).
+/// Prazdny vyraz = prazdny zoznam (nezobrazujeme vsetko, kym pouzivatel nic nezada).
+final searchedDishesProvider = Provider<AsyncValue<List<Dish>>>((ref) {
+  final repoAsync = ref.watch(contentRepositoryProvider);
+  final query = ref.watch(nameSearchQueryProvider).trim().toLowerCase();
+
+  return repoAsync.whenData((repo) {
+    if (query.isEmpty) return const <Dish>[];
+    return repo.dishes
+        .where((d) =>
+            d.displayName.toLowerCase().contains(query) ||
+            d.nameIt.toLowerCase().contains(query))
+        .toList();
+  });
+});
+
+/// Maximalna financna narocnost (1-5 hviezdiciek), pouzita pri filtrovani "podla ceny".
+final priceLevelFilterProvider = StateProvider<int?>((ref) => null);
+
+/// Jedla filtrovane podla financnej narocnosti (ak je priceLevelFilterProvider nastaveny).
+final priceFilteredDishesProvider = Provider<AsyncValue<List<Dish>>>((ref) {
+  final repoAsync = ref.watch(contentRepositoryProvider);
+  final maxLevel = ref.watch(priceLevelFilterProvider);
+
+  return repoAsync.whenData((repo) {
+    if (maxLevel == null) return repo.dishes;
+    return repo.dishes
+        .where((d) => d.priceLevel != null && d.priceLevel! <= maxLevel)
+        .toList();
+  });
+});

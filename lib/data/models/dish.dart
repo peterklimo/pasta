@@ -33,6 +33,7 @@ class Dish {
   final String imagePath;
   final String? youtubeVideoId;
   final List<Restaurant> restaurants;
+  final int? priceLevel;
 
   const Dish({
     required this.id,
@@ -50,6 +51,7 @@ class Dish {
     this.imagePath = '',
     this.youtubeVideoId,
     this.restaurants = const [],
+    this.priceLevel,
   });
 
   /// Celkovy cas (priprava + varenie) v minutach, ak su oba/aspon jeden znamy.
@@ -91,5 +93,6 @@ class Dish {
                 ?.map((e) => Restaurant.fromJson(e as Map<String, dynamic>))
                 .toList() ??
             const [],
+        priceLevel: json['priceLevel'] as int?,
       );
 }

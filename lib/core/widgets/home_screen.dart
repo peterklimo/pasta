@@ -35,6 +35,16 @@ class HomeScreen extends StatelessWidget {
             label: 'Katalóg tvarov cestovín',
             onTap: () => context.push('/shapes'),
           ),
+          _HomeTile(
+            icon: Icons.search,
+            label: 'Hľadať podľa názvu',
+            onTap: () => context.push('/search'),
+          ),
+          _HomeTile(
+            icon: Icons.euro_outlined,
+            label: 'Podľa finančnej náročnosti',
+            onTap: () => context.push('/price'),
+          ),
         ],
       ),
     );

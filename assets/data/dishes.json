@@ -43,7 +43,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g1410632-d3322865-Reviews-Albergo_Ristorante_Italia-Serralunga_d_Alba_Province_of_Cuneo_Piedmont.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 5
   },
   {
     "id": "agnolotti-del-plin",
@@ -85,7 +86,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187855-d779019-Reviews-Tre_Galline-Turin_Province_of_Turin_Piedmont.html",
         "rating": "4.2"
       }
-    ]
+    ],
+    "priceLevel": 4
   },
   {
     "id": "fettuccine-di-castagne-con-verze-e-costine",
@@ -126,7 +128,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187863-d2020574-Reviews-Osteria_da_Nando-Aosta_Valle_d_Aosta.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 3
   },
   {
     "id": "chnefflene",
@@ -166,7 +169,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187863-d2020574-Reviews-Osteria_da_Nando-Aosta_Valle_d_Aosta.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "favo",
@@ -208,7 +212,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187863-d2020574-Reviews-Osteria_da_Nando-Aosta_Valle_d_Aosta.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "pizzoccheri",
@@ -256,7 +261,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g194697-d2064977-Reviews-Ristorante_La_Rasiga-Bormio_Province_of_Sondrio_Lombardy.html",
         "rating": "4.1"
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "casoncelli",
@@ -303,7 +309,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g187830-d1157303-Reviews-Trattoria_La_Colombina-Bergamo_Province_of_Bergamo_Lombardy.html",
         "rating": "4.0"
       }
-    ]
+    ],
+    "priceLevel": 3
   },
   {
     "id": "canederli",
@@ -350,7 +357,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g187857-d806076-Reviews-or30-Ristorante_Cavallino_Bianco-Bolzano_Province_of_South_Tyrol_Trentino_Alto_Adi.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "spatzle",
@@ -388,7 +396,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g187857-d806076-Reviews-or30-Ristorante_Cavallino_Bianco-Bolzano_Province_of_South_Tyrol_Trentino_Alto_Adi.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 1
   },
   {
     "id": "bigoli-in-salsa",
@@ -427,7 +436,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/LocationPhotoDirectLink-g187870-d2489959-i108942749-Trattoria_da_Rino-Venice_Veneto.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "bigoli-s-kacacim-ragu",
@@ -471,7 +481,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/LocationPhotoDirectLink-g187870-d1034685-i45425522-Osteria_al_Portego-Venice_Veneto.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 4
   },
   {
     "id": "cjarsons",
@@ -519,7 +530,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g1720848-d3783348-Reviews-Staipo_da_Canobio-Forni_Avoltri_Province_of_Udine_Friuli_Venezia_Giulia.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "tekvicove-gnocchi",
@@ -564,7 +576,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g1972358-d2254711-Reviews-Ristorante_Al_Fogolar-Tavagnacco_Province_of_Udine_Friuli_Venezia_Giulia.html",
         "rating": "4.2"
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "trofie-al-pesto",
@@ -613,7 +626,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/ShowUserReviews-g187823-d1990448-r164432284-II_Genovese-Genoa_Italian_Riviera_Liguria.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 3
   },
   {
     "id": "trenette-al-pesto",
@@ -653,7 +667,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187823-d4454614-Reviews-or15-Trattoria_da_Triglietta-Genoa_Italian_Riviera_Liguria.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 3
   },
   {
     "id": "tagliatelle-alla-bolognese",
@@ -702,7 +717,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187801-d3859527-Reviews-Trattoria_Bolognese-Bologna_Province_of_Bologna_Emilia_Romagna.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 3
   },
   {
     "id": "tortellini-in-brodo",
@@ -744,7 +760,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/ShowUserReviews-g187801-d1099746-r129424973-Ristorante_Bolognese-Bologna_Province_of_Bologna_Emilia_Romagna.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 4
   },
   {
     "id": "lasagne-al-forno",
@@ -792,7 +809,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187801-d7807697-Reviews-Trattoria_Del_Tempo_Buono-Bologna_Province_of_Bologna_Emilia_Romagna.html",
         "rating": "4.5"
       }
-    ]
+    ],
+    "priceLevel": 3
   },
   {
     "id": "pici-allaglione",
@@ -831,7 +849,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g2357672-d28009364-Reviews-Locanda_Val_d_Orcia-Campiglia_d_Orcia_Castiglione_D_Orcia_Tuscany.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 1
   },
   {
     "id": "pappardelle-al-cinghiale",
@@ -876,7 +895,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g1015997-d2312369-Reviews-Trattoria_Il_Cinghiale-Capalbio_Province_of_Grosseto_Tuscany.html",
         "rating": "3.9"
       }
-    ]
+    ],
+    "priceLevel": 5
   },
   {
     "id": "strangozzi-alla-norcina",
@@ -916,7 +936,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g194835-d1457930-Reviews-Taverna_del_Boscaiolo-Norcia_Province_of_Perugia_Umbria.html",
         "rating": "4.2"
       }
-    ]
+    ],
+    "priceLevel": 5
   },
   {
     "id": "umbricelli-allaglione",
@@ -955,7 +976,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g1201606-d27965908-Reviews-Adagio_Ristorante-Monte_Castello_di_Vibio_Province_of_Perugia_Umbria.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 1
   },
   {
     "id": "vincisgrassi",
@@ -1003,7 +1025,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.it/ShowUserReviews-g1915980-d1822881-r807424292-Locanda_Le_Logge-Urbisaglia_Province_of_Macerata_Marche.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 5
   },
   {
     "id": "tagliolini-in-brodo-sladke",
@@ -1029,7 +1052,8 @@
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/tagliolini-in-brodo-sladke.jpg",
     "youtubeVideoId": null,
-    "restaurants": []
+    "restaurants": [],
+    "priceLevel": 1
   },
   {
     "id": "spaghetti-alla-carbonara",
@@ -1075,7 +1099,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187791-d785276-Reviews-Trattoria_Perilli-Rome_Lazio.html",
         "rating": "3.9"
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "bucatini-allamatriciana",
@@ -1121,7 +1146,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187791-d1233436-Reviews-Trattoria_Grotta_Amatriciana-Rome_Lazio.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "cacio-e-pepe",
@@ -1165,7 +1191,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187791-d2298563-Reviews-Trattoria_Da_Cesare_Al_Casaletto-Rome_Lazio.html",
         "rating": "4.0"
       }
-    ]
+    ],
+    "priceLevel": 1
   },
   {
     "id": "spaghetti-alla-chitarra",
@@ -1199,7 +1226,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g194790-d3454647-Reviews-Locanda_Aquilana_da_Lincosta-L_Aquila_Province_of_L_Aquila_Abruzzo.html",
         "rating": "4.5"
       }
-    ]
+    ],
+    "priceLevel": 4
   },
   {
     "id": "sagne-e-fagioli",
@@ -1233,7 +1261,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g194842-d5970417-Reviews-KITCHENETTA-Ortona_Province_of_Chieti_Abruzzo.html",
         "rating": "4.5"
       }
-    ]
+    ],
+    "priceLevel": 1
   },
   {
     "id": "cavatelli-al-sugo",
@@ -1266,7 +1295,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187799-d3263734-Reviews-Da_Mario-Campobasso_Province_of_Campobasso_Molise.html",
         "rating": "3.7"
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "spaghetti-alle-vongole",
@@ -1313,7 +1343,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d1091058-Reviews-Da_Dora-Naples_Province_of_Naples_Campania.html",
         "rating": "3.8"
       }
-    ]
+    ],
+    "priceLevel": 4
   },
   {
     "id": "ziti-alla-genovese",
@@ -1357,7 +1388,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d1034511-Reviews-Mimi_Alla_Ferrovia-Naples_Province_of_Naples_Campania.html",
         "rating": "3.9"
       }
-    ]
+    ],
+    "priceLevel": 3
   },
   {
     "id": "spaghetti-alla-puttanesca",
@@ -1398,7 +1430,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d1091235-Reviews-Osteria_della_Mattonella-Naples_Province_of_Naples_Campania.html",
         "rating": "4.1"
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "paccheri-ai-frutti-di-mare",
@@ -1437,7 +1470,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187785-d1091058-Reviews-Da_Dora-Naples_Province_of_Naples_Campania.html",
         "rating": "3.8"
       }
-    ]
+    ],
+    "priceLevel": 5
   },
   {
     "id": "orecchiette-alle-cime-di-rapa",
@@ -1477,7 +1511,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g187874-d897062-Reviews-Osteria_Le_Arpie-Bari_Province_of_Bari_Puglia.html",
         "rating": "4.0"
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "ciceri-e-tria",
@@ -1517,7 +1552,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.it/Restaurant_Review-g194791-d1746614-Reviews-La_Vecchia_Osteria-Lecce_Province_of_Lecce_Puglia.html",
         "rating": "4.0"
       }
-    ]
+    ],
+    "priceLevel": 1
   },
   {
     "id": "strascinati-con-mollica-e-peperoni-cruschi",
@@ -1556,7 +1592,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187773-d2316089-Reviews-Trattoria_Da_Mimmo_il_Ciclista-Potenza_Province_of_Potenza_Basilicata.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 1
   },
   {
     "id": "ravioli-alla-potentina",
@@ -1602,7 +1639,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g187773-d743350-Reviews-Antica_Osteria_Marconi-Potenza_Province_of_Potenza_Basilicata.html",
         "rating": "4.4"
       }
-    ]
+    ],
+    "priceLevel": 4
   },
   {
     "id": "fileja-alla-silana",
@@ -1638,7 +1676,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g1078078-d10686849-Reviews-Antica_Filanda_ai_Giganti_della_Sila-Spezzano_della_Sila_Province_of_Cosenza_Ca.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 3
   },
   {
     "id": "rigatoni-alla-silana",
@@ -1664,7 +1703,8 @@
     "difficulty": "lahke",
     "imagePath": "assets/images/dishes/rigatoni-alla-silana.jpg",
     "youtubeVideoId": "t5qWEGcLu8A",
-    "restaurants": []
+    "restaurants": [],
+    "priceLevel": 2
   },
   {
     "id": "pasta-alla-norma",
@@ -1710,7 +1750,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/ShowUserReviews-g187888-d2316851-r675158403-Nuova_Trattoria_del_Forestiero-Catania_Province_of_Catania_Sicily.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "busiate-al-pesto-trapanese",
@@ -1749,7 +1790,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com/Restaurant_Review-g494955-d798853-Reviews-Trattoria_del_Corso-Trapani_Province_of_Trapani_Sicily.html",
         "rating": "4.0"
       }
-    ]
+    ],
+    "priceLevel": 2
   },
   {
     "id": "pasta-con-le-sarde",
@@ -1796,7 +1838,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.it/ShowUserReviews-g187890-d10169861-r810223471-Focacceria_Antichi_Sapori-Palermo_Province_of_Palermo_Sicily.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 4
   },
   {
     "id": "malloreddus-alla-campidanese",
@@ -1836,7 +1879,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.com.sg/LocationPhotoDirectLink-g187881-d1806890-i43738063-Su_Cumbidu-Cagliari_Province_of_Cagliari_Sardinia.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 3
   },
   {
     "id": "fregola-con-la-bottarga",
@@ -1882,7 +1926,8 @@
         "tripadvisorUrl": "https://www.tripadvisor.it/ShowUserReviews-g1144101-d1144122-r386593576-Ristorante_Il_Caminetto-Cabras_Province_of_Oristano_Sardinia.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 5
   },
   {
     "id": "culurgiones",
@@ -1928,6 +1973,297 @@
         "tripadvisorUrl": "https://www.tripadvisor.it/ShowUserReviews-g187882-d3589877-r148301815-Rustico-Nuoro_Province_of_Nuoro_Sardinia.html",
         "rating": null
       }
-    ]
+    ],
+    "priceLevel": 2
+  },
+  {
+    "id": "spaghetti-aglio-olio-e-peperoncino",
+    "nameIt": "Spaghetti aglio, olio e peperoncino",
+    "nameSk": null,
+    "regionId": "campania",
+    "pastaShapeId": "spaghetti",
+    "keyIngredientIds": [
+      "cesnak",
+      "olivovy-olej",
+      "cili",
+      "petrzlen"
+    ],
+    "description": "Najjednoduchsie talianske spagety - cesnak, olivovy olej a chilli, klasika neapolskych noci.",
+    "recipeSteps": [
+      "Cesnak nakrájajte na tenké plátky.",
+      "Na väčšom množstve olivového oleja pomaly opražte cesnak a čili, kým cesnak nezožltne (nesmie zhorknúť).",
+      "Spaghetti uvarte v osolenej vode al dente, vodu z varenia si odložte.",
+      "Scedené spaghetti premiešajte s cesnakovo-čili olejom, podľa potreby zrieďte vodou z varenia.",
+      "Podávajte posypané petržlenom."
+    ],
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "lahke",
+    "imagePath": "assets/images/dishes/spaghetti-aglio-olio-e-peperoncino.jpg",
+    "youtubeVideoId": "ckAbKgZkDQk",
+    "restaurants": [],
+    "priceLevel": 1
+  },
+  {
+    "id": "spaghetti-alla-nerano",
+    "nameIt": "Spaghetti alla Nerano",
+    "nameSk": null,
+    "regionId": "campania",
+    "pastaShapeId": "spaghetti",
+    "keyIngredientIds": [
+      "cuketa",
+      "provolone",
+      "bazalka",
+      "olivovy-olej"
+    ],
+    "description": "Cukinove spagety s roztopenym provolone, specialita pobrezia Amalfi z obce Nerano.",
+    "recipeSteps": [
+      "Cuketu nakrájajte na tenké plátky a osmažte na oleji dozlata.",
+      "Časť vysmážanej cukety rozmixujte s trochou vody na krémovú základňu.",
+      "Spaghetti uvarte v osolenej vode al dente.",
+      "Scedené spaghetti premiešajte s cuketovým krémom, zvyšnou cuketou a nastrúhaným provolone, kým nevznikne krémová omáčka.",
+      "Podávajte ihneď s čerstvou bazalkou."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "stredne",
+    "imagePath": "assets/images/dishes/spaghetti-alla-nerano.jpg",
+    "youtubeVideoId": "2fL9RVrO0p0",
+    "restaurants": [],
+    "priceLevel": 3
+  },
+  {
+    "id": "gnocchi-alla-sorrentina",
+    "nameIt": "Gnocchi alla sorrentina",
+    "nameSk": null,
+    "regionId": "campania",
+    "pastaShapeId": "gnocchi",
+    "keyIngredientIds": [
+      "zemiaky",
+      "paradajky",
+      "mozzarella",
+      "bazalka"
+    ],
+    "description": "Zemiakove halusky zapekane s paradajkovou omackou a mozzarellou, specialita Sorrenta.",
+    "recipeSteps": [
+      "Zemiaky uvarte, rozpučte a zmiešajte s múkou na hladké cesto na halušky.",
+      "Cesto vyvaľkajte na valčeky a nakrájajte na gnocchi.",
+      "Gnocchi uvarte v osolenej vode, kým nevyplávajú na povrch.",
+      "Premiešajte s paradajkovou omáčkou a poukladajte do zapekacej misy s mozzarellou.",
+      "Zapekajte v rúre, kým sa syr nerozpustí a nezozlatne."
+    ],
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "stredne",
+    "imagePath": "assets/images/dishes/gnocchi-alla-sorrentina.jpg",
+    "youtubeVideoId": "nBOcgkMTCtE",
+    "restaurants": [],
+    "priceLevel": 2
+  },
+  {
+    "id": "rigatoni-alla-gricia",
+    "nameIt": "Rigatoni alla gricia",
+    "nameSk": null,
+    "regionId": "lazio",
+    "pastaShapeId": "rigatoni",
+    "keyIngredientIds": [
+      "guanciale",
+      "pecorino",
+      "cierne-korenie"
+    ],
+    "description": "Predchodca amatriciany bez paradajok - iba guanciale a pecorino, rimska klasika.",
+    "recipeSteps": [
+      "Guanciale nakrájajte na kocky a opečte dochrumkava na vlastnom tuku.",
+      "Rigatoni uvarte v osolenej vode, vodu z varenia si odložte.",
+      "Scedené rigatoni premiešajte s guanciale mimo ohňa.",
+      "Pridajte strúhaný pecorino a trochu vody z varenia, kým nevznikne krémová omáčka.",
+      "Podávajte posypané hrubo mletým čiernym korením."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "lahke",
+    "imagePath": "assets/images/dishes/rigatoni-alla-gricia.jpg",
+    "youtubeVideoId": "KBuDXwLPUpc",
+    "restaurants": [],
+    "priceLevel": 2
+  },
+  {
+    "id": "penne-allarrabbiata",
+    "nameIt": "Penne all'arrabbiata",
+    "nameSk": null,
+    "regionId": "lazio",
+    "pastaShapeId": "penne",
+    "keyIngredientIds": [
+      "paradajky",
+      "cesnak",
+      "cili",
+      "olivovy-olej"
+    ],
+    "description": "Pikantne penne s paradajkovou omackou, cesnakom a chilli.",
+    "recipeSteps": [
+      "Cesnak a čili opražte na olivovom oleji, kým cesnak nezožltne.",
+      "Pridajte paradajky a duste, kým omáčka nezhustne.",
+      "Penne uvarte v osolenej vode al dente.",
+      "Premiešajte s pikantnou omáčkou a podávajte posypané petržlenom."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "lahke",
+    "imagePath": "assets/images/dishes/penne-allarrabbiata.jpg",
+    "youtubeVideoId": "eyYeoQT4OX8",
+    "restaurants": [],
+    "priceLevel": 1
+  },
+  {
+    "id": "pasta-e-ceci",
+    "nameIt": "Pasta e ceci",
+    "nameSk": null,
+    "regionId": "lazio",
+    "pastaShapeId": "ditali",
+    "keyIngredientIds": [
+      "cicer",
+      "paradajky",
+      "cesnak",
+      "rozmarin",
+      "olivovy-olej"
+    ],
+    "description": "Husta rimska polievka z cesnaku, cíceru a drobných cestovín.",
+    "recipeSteps": [
+      "Cesnak a rozmarín opražte na olivovom oleji.",
+      "Pridajte cícer a paradajky, podlejte vodou a duste do zmäknutia.",
+      "Časť cíceru rozmixujte, aby polievka zhustla.",
+      "Pridajte ditali a uvarte priamo v polievke do mäkka.",
+      "Podávajte horúce, pokvapkané olivovým olejom."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 40,
+    "servings": 4,
+    "difficulty": "lahke",
+    "imagePath": "assets/images/dishes/pasta-e-ceci.jpg",
+    "youtubeVideoId": "W79gT1j91d8",
+    "restaurants": [],
+    "priceLevel": 1
+  },
+  {
+    "id": "cappellacci-di-zucca",
+    "nameIt": "Cappellacci di zucca",
+    "nameSk": null,
+    "regionId": "emilia-romagna",
+    "pastaShapeId": "cappellacci",
+    "keyIngredientIds": [
+      "tekvica",
+      "parmezan",
+      "maslo",
+      "salvia",
+      "muskatovy-oriesok"
+    ],
+    "description": "Plnene cestoviny v tvare klobúčikov s tekvicovou plnkou, specialita Ferrary.",
+    "recipeSteps": [
+      "Tekvicu upečte, rozmixujte na pyré a zmiešajte s parmezánom a muškátovým orieškom na plnku.",
+      "Z múky a vajec pripravte cesto, tenko vyvaľkajte a vykrajujte štvorčeky.",
+      "Naplňte plnkou a preložte do tvaru malých klobúčikov.",
+      "Uvarte v osolenej vode do mäkka.",
+      "Podávajte poliate rozpusteným maslom so šalviou a strúhaným parmezánom."
+    ],
+    "prepTimeMinutes": 60,
+    "cookTimeMinutes": 8,
+    "servings": 4,
+    "difficulty": "narocne",
+    "imagePath": "assets/images/dishes/cappellacci-di-zucca.jpg",
+    "youtubeVideoId": "gXpAasKXcpY",
+    "restaurants": [],
+    "priceLevel": 3
+  },
+  {
+    "id": "spaghetti-al-nero-di-seppia",
+    "nameIt": "Spaghetti al nero di seppia",
+    "nameSk": null,
+    "regionId": "veneto",
+    "pastaShapeId": "spaghetti",
+    "keyIngredientIds": [
+      "sepia-kalamar",
+      "atrament-sepie",
+      "cesnak",
+      "biele-vino",
+      "petrzlen"
+    ],
+    "description": "Cierne spagety farbene atramentom sepie, typicke pre benatske pobrezie.",
+    "recipeSteps": [
+      "Sépiu očistite, telo nakrájajte na prúžky, atrament si odložte.",
+      "Cesnak opražte na oleji, pridajte sépiu a krátko opečte.",
+      "Podlejte bielym vínom a atramentom sépie, nechajte prevariť.",
+      "Spaghetti uvarte v osolenej vode al dente.",
+      "Premiešajte s čiernou omáčkou a podávajte posypané petržlenom."
+    ],
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "stredne",
+    "imagePath": "assets/images/dishes/spaghetti-al-nero-di-seppia.jpg",
+    "youtubeVideoId": "Uj2mV7qkH6Y",
+    "restaurants": [],
+    "priceLevel": 4
+  },
+  {
+    "id": "maccheroni-al-ferretto",
+    "nameIt": "Maccheroni al ferretto",
+    "nameSk": null,
+    "regionId": "calabria",
+    "pastaShapeId": "fileja",
+    "keyIngredientIds": [
+      "paradajky",
+      "bravcove-maso",
+      "pecorino",
+      "cesnak"
+    ],
+    "description": "Rucne tocene cestoviny okolo tenkeho drotu (ferretto), kalabrijska klasika s masovou omackou.",
+    "recipeSteps": [
+      "Cesto rukou zatočte okolo tenkej ihlice (ferretto) na dlhé duté cestoviny.",
+      "Bravčové mäso opečte a pomaly duste s paradajkami a cesnakom do mäkka.",
+      "Cestoviny uvarte v osolenej vode.",
+      "Premiešajte s mäsovou omáčkou a posypte strúhaným pecorinom."
+    ],
+    "prepTimeMinutes": 45,
+    "cookTimeMinutes": 60,
+    "servings": 4,
+    "difficulty": "narocne",
+    "imagePath": "assets/images/dishes/maccheroni-al-ferretto.jpg",
+    "youtubeVideoId": "Lj6511s3KD8",
+    "restaurants": [],
+    "priceLevel": 3
+  },
+  {
+    "id": "fusilli-al-ferretto",
+    "nameIt": "Fusilli al ferretto",
+    "nameSk": null,
+    "regionId": "basilicata",
+    "pastaShapeId": "fusilli",
+    "keyIngredientIds": [
+      "paradajky",
+      "struhanka",
+      "pecorino",
+      "cesnak"
+    ],
+    "description": "Rucne tocene skrutkovite cestoviny s paradajkovou omackou a chrumkavou strúhankou, typicke pre Basilicatu.",
+    "recipeSteps": [
+      "Cesto rukou natočte okolo tenkého drôtu (ferretto) na skrutkovité fusilli.",
+      "Strúhanku opražte na oleji do zlatista a chrumkava.",
+      "Cesnak opražte na oleji, pridajte paradajky a duste do zhustnutia.",
+      "Fusilli uvarte v osolenej vode.",
+      "Premiešajte s paradajkovou omáčkou a posypte chrumkavou strúhankou a pecorinom."
+    ],
+    "prepTimeMinutes": 45,
+    "cookTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "narocne",
+    "imagePath": "assets/images/dishes/fusilli-al-ferretto.jpg",
+    "youtubeVideoId": "pq1onPKU1hM",
+    "restaurants": [],
+    "priceLevel": 1
   }
 ]
