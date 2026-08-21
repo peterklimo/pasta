@@ -14,6 +14,13 @@ class PastaApp extends StatelessWidget {
       theme: AppTheme.light(),
       darkTheme: AppTheme.dark(),
       routerConfig: appRouter,
+      // Bez tohto obsah zasahuje pod systemovy navigacny pruh (3-tlacidlovy
+      // aj gestovy) na Androide - Scaffold.body sa sam o bezpecnu oblast
+      // nestara, iba bottomNavigationBar/bottomSheet.
+      builder: (context, child) => SafeArea(
+        top: false,
+        child: child ?? const SizedBox.shrink(),
+      ),
     );
   }
 }

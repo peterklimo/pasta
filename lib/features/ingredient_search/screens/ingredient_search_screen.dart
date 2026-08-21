@@ -5,6 +5,11 @@ import 'package:go_router/go_router.dart';
 import '../../../state/providers.dart';
 import '../widgets/ingredient_picker.dart';
 
+/// Vyhladavanie podla dostupnych surovin.
+///
+/// Na mobile nema zmysel deliť obrazovku na dva uzke stlpce (vyber surovin
+/// + vysledky vedla seba) - obe casti potrebuju plnu sirku. Namiesto toho su
+/// oddelene ako dve zalozky.
 class IngredientSearchScreen extends ConsumerWidget {
   const IngredientSearchScreen({super.key});
 
@@ -14,27 +19,36 @@ class IngredientSearchScreen extends ConsumerWidget {
     final selected = ref.watch(availableIngredientIdsProvider);
     final matchesAsync = ref.watch(ingredientMatchesProvider);
 
-    return Scaffold(
-      appBar: AppBar(title: const Text('Čo mám doma?')),
-      body: repoAsync.when(
-        loading: () => const Center(child: CircularProgressIndicator()),
-        error: (err, stack) => Center(child: Text('Chyba: $err')),
-        data: (repo) => Row(
-          children: [
-            Expanded(
-              flex: 3,
-              child: IngredientPicker(
+    return DefaultTabController(
+      length: 2,
+      child: Scaffold(
+        appBar: AppBar(
+          title: const Text('Čo mám doma?'),
+          bottom: TabBar(
+            tabs: [
+              Tab(text: 'Suroviny (${selected.length})'),
+              Tab(
+                text: matchesAsync.maybeWhen(
+                  data: (matches) => 'Recepty (${matches.length})',
+                  orElse: () => 'Recepty',
+                ),
+              ),
+            ],
+          ),
+        ),
+        body: repoAsync.when(
+          loading: () => const Center(child: CircularProgressIndicator()),
+          error: (err, stack) => Center(child: Text('Chyba: $err')),
+          data: (repo) => TabBarView(
+            children: [
+              IngredientPicker(
                 ingredients: repo.ingredients,
                 selectedIds: selected,
                 onChanged: (next) => ref
                     .read(availableIngredientIdsProvider.notifier)
                     .state = next,
               ),
-            ),
-            const VerticalDivider(width: 1),
-            Expanded(
-              flex: 2,
-              child: matchesAsync.when(
+              matchesAsync.when(
                 loading: () => const Center(child: CircularProgressIndicator()),
                 error: (err, stack) => Center(child: Text('Chyba: $err')),
                 data: (matches) {
@@ -42,7 +56,10 @@ class IngredientSearchScreen extends ConsumerWidget {
                     return const Center(
                       child: Padding(
                         padding: EdgeInsets.all(16),
-                        child: Text('Vyber si suroviny vľavo a uvidíš najbližšie recepty.'),
+                        child: Text(
+                          'Vyber si suroviny v záložke "Suroviny" a uvidíš najbližšie recepty.',
+                          textAlign: TextAlign.center,
+                        ),
                       ),
                     );
                   }
@@ -72,8 +89,8 @@ class IngredientSearchScreen extends ConsumerWidget {
                   );
                 },
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );
