@@ -2,7 +2,7 @@
   {
     "id": "tajarin-al-tartufo",
     "nameIt": "Tajarin al tartufo",
-    "nameSk": null,
+    "nameSk": "Tajarin s hľuzovkami",
     "regionId": "piemonte",
     "pastaShapeId": "tajarin",
     "keyIngredientIds": [
@@ -49,7 +49,7 @@
   {
     "id": "agnolotti-del-plin",
     "nameIt": "Agnolotti del plin",
-    "nameSk": null,
+    "nameSk": "Agnolotti del plin (mäsové vrecúška)",
     "regionId": "piemonte",
     "pastaShapeId": "agnolotti-del-plin",
     "keyIngredientIds": [
@@ -92,7 +92,7 @@
   {
     "id": "fettuccine-di-castagne-con-verze-e-costine",
     "nameIt": "Fettuccine di castagne con verze e costine",
-    "nameSk": null,
+    "nameSk": "Gaštanové rezance s kapustou a rebierkami",
     "regionId": "valle-daosta",
     "pastaShapeId": "fettuccine-di-castagne",
     "keyIngredientIds": [
@@ -134,7 +134,7 @@
   {
     "id": "chnefflene",
     "nameIt": "Chnéffléne",
-    "nameSk": null,
+    "nameSk": "Alpské haluštičky s cibuľou",
     "regionId": "valle-daosta",
     "pastaShapeId": "chnefflene",
     "keyIngredientIds": [
@@ -175,7 +175,7 @@
   {
     "id": "favo",
     "nameIt": "Favò",
-    "nameSk": null,
+    "nameSk": "Bôbová polievka Favò",
     "regionId": "valle-daosta",
     "pastaShapeId": "maltagliati",
     "keyIngredientIds": [
@@ -218,7 +218,7 @@
   {
     "id": "pizzoccheri",
     "nameIt": "Pizzoccheri",
-    "nameSk": null,
+    "nameSk": "Pohánkové rezance so zemiakmi a kapustou",
     "regionId": "lombardia",
     "pastaShapeId": "pizzoccheri",
     "keyIngredientIds": [
@@ -267,7 +267,7 @@
   {
     "id": "casoncelli",
     "nameIt": "Casoncelli",
-    "nameSk": null,
+    "nameSk": "Casoncelli (plnené cestoviny so zvyškami pečeného mäsa)",
     "regionId": "lombardia",
     "pastaShapeId": "casoncelli",
     "keyIngredientIds": [
@@ -315,7 +315,7 @@
   {
     "id": "canederli",
     "nameIt": "Canederli",
-    "nameSk": null,
+    "nameSk": "Chlebové knedličky Canederli",
     "regionId": "trentino-alto-adige",
     "pastaShapeId": "canederli",
     "keyIngredientIds": [
@@ -363,7 +363,7 @@
   {
     "id": "spatzle",
     "nameIt": "Spätzle",
-    "nameSk": null,
+    "nameSk": "Alpské haluštičky Spätzle",
     "regionId": "trentino-alto-adige",
     "pastaShapeId": "spatzle",
     "keyIngredientIds": [
@@ -402,7 +402,7 @@
   {
     "id": "bigoli-in-salsa",
     "nameIt": "Bigoli in salsa",
-    "nameSk": null,
+    "nameSk": "Bigoli s cibuľovo-sardelovou omáčkou",
     "regionId": "veneto",
     "pastaShapeId": "bigoli",
     "keyIngredientIds": [
@@ -442,7 +442,7 @@
   {
     "id": "bigoli-s-kacacim-ragu",
     "nameIt": "Bigoli s kačacím ragú",
-    "nameSk": null,
+    "nameSk": "Bigoli s kačacím ragú",
     "regionId": "veneto",
     "pastaShapeId": "bigoli",
     "keyIngredientIds": [
@@ -487,7 +487,7 @@
   {
     "id": "cjarsons",
     "nameIt": "Cjarsons",
-    "nameSk": null,
+    "nameSk": "Cjarsons (sladko-slané ravioli)",
     "regionId": "friuli-venezia-giulia",
     "pastaShapeId": "cjarsons",
     "keyIngredientIds": [
@@ -536,7 +536,7 @@
   {
     "id": "tekvicove-gnocchi",
     "nameIt": "Tekvicové gnocchi",
-    "nameSk": null,
+    "nameSk": "Tekvicové gnocchi",
     "regionId": "friuli-venezia-giulia",
     "pastaShapeId": "gnocchi",
     "keyIngredientIds": [
@@ -582,7 +582,7 @@
   {
     "id": "trofie-al-pesto",
     "nameIt": "Trofie al pesto",
-    "nameSk": null,
+    "nameSk": "Trofie s bazalkovým pestom",
     "regionId": "liguria",
     "pastaShapeId": "trofie",
     "keyIngredientIds": [
@@ -632,7 +632,7 @@
   {
     "id": "trenette-al-pesto",
     "nameIt": "Trenette al pesto",
-    "nameSk": null,
+    "nameSk": "Trenette s bazalkovým pestom",
     "regionId": "liguria",
     "pastaShapeId": "trenette",
     "keyIngredientIds": [
@@ -673,7 +673,7 @@
   {
     "id": "tagliatelle-alla-bolognese",
     "nameIt": "Tagliatelle alla Bolognese",
-    "nameSk": null,
+    "nameSk": "Tagliatelle s bolonským ragú",
     "regionId": "emilia-romagna",
     "pastaShapeId": "tagliatelle",
     "keyIngredientIds": [
@@ -723,7 +723,7 @@
   {
     "id": "tortellini-in-brodo",
     "nameIt": "Tortellini in brodo",
-    "nameSk": null,
+    "nameSk": "Tortellini vo vývare",
     "regionId": "emilia-romagna",
     "pastaShapeId": "tortellini",
     "keyIngredientIds": [
@@ -766,7 +766,7 @@
   {
     "id": "lasagne-al-forno",
     "nameIt": "Lasagne al forno",
-    "nameSk": null,
+    "nameSk": "Zapekané lazane",
     "regionId": "emilia-romagna",
     "pastaShapeId": "lasagne",
     "keyIngredientIds": [
@@ -815,7 +815,7 @@
   {
     "id": "pici-allaglione",
     "nameIt": "Pici all'aglione",
-    "nameSk": null,
+    "nameSk": "Pici s cesnakovo-paradajkovou omáčkou",
     "regionId": "toscana",
     "pastaShapeId": "pici",
     "keyIngredientIds": [
@@ -855,7 +855,7 @@
   {
     "id": "pappardelle-al-cinghiale",
     "nameIt": "Pappardelle al cinghiale",
-    "nameSk": null,
+    "nameSk": "Pappardelle s diviačím ragú",
     "regionId": "toscana",
     "pastaShapeId": "pappardelle",
     "keyIngredientIds": [
@@ -901,7 +901,7 @@
   {
     "id": "strangozzi-alla-norcina",
     "nameIt": "Strangozzi alla Norcina",
-    "nameSk": null,
+    "nameSk": "Strangozzi po norcijsky (s klobásou a hľuzovkami)",
     "regionId": "umbria",
     "pastaShapeId": "strangozzi",
     "keyIngredientIds": [
@@ -942,7 +942,7 @@
   {
     "id": "umbricelli-allaglione",
     "nameIt": "Umbricelli all'aglione",
-    "nameSk": null,
+    "nameSk": "Umbricelli s pikantnou cesnakovou omáčkou",
     "regionId": "umbria",
     "pastaShapeId": "umbricelli",
     "keyIngredientIds": [
@@ -982,7 +982,7 @@
   {
     "id": "vincisgrassi",
     "nameIt": "Vincisgrassi",
-    "nameSk": null,
+    "nameSk": "Vincisgrassi (vrstvené cestoviny s mäsovým ragú)",
     "regionId": "marche",
     "pastaShapeId": "vincisgrassi",
     "keyIngredientIds": [
@@ -1031,7 +1031,7 @@
   {
     "id": "tagliolini-in-brodo-sladke",
     "nameIt": "Tagliolini in brodo (sladké)",
-    "nameSk": null,
+    "nameSk": "Sladké tagliolini vo vývare",
     "regionId": "marche",
     "pastaShapeId": "tagliolini",
     "keyIngredientIds": [
@@ -1058,7 +1058,7 @@
   {
     "id": "spaghetti-alla-carbonara",
     "nameIt": "Spaghetti alla Carbonara",
-    "nameSk": null,
+    "nameSk": "Špagety carbonara",
     "regionId": "lazio",
     "pastaShapeId": "spaghetti",
     "keyIngredientIds": [
@@ -1105,7 +1105,7 @@
   {
     "id": "bucatini-allamatriciana",
     "nameIt": "Bucatini all'Amatriciana",
-    "nameSk": null,
+    "nameSk": "Bucatini po amatricansky",
     "regionId": "lazio",
     "pastaShapeId": "bucatini",
     "keyIngredientIds": [
@@ -1152,7 +1152,7 @@
   {
     "id": "cacio-e-pepe",
     "nameIt": "Cacio e pepe",
-    "nameSk": null,
+    "nameSk": "Cestoviny so syrom a čiernym korením",
     "regionId": "lazio",
     "pastaShapeId": "tonnarelli",
     "keyIngredientIds": [
@@ -1197,7 +1197,7 @@
   {
     "id": "spaghetti-alla-chitarra",
     "nameIt": "Spaghetti alla chitarra",
-    "nameSk": null,
+    "nameSk": "Hranaté špagety s mäsovým ragú",
     "regionId": "abruzzo",
     "pastaShapeId": "spaghetti-alla-chitarra",
     "keyIngredientIds": [
@@ -1232,7 +1232,7 @@
   {
     "id": "sagne-e-fagioli",
     "nameIt": "Sagne e fagioli",
-    "nameSk": null,
+    "nameSk": "Cestoviny s fazuľou",
     "regionId": "abruzzo",
     "pastaShapeId": "sagne",
     "keyIngredientIds": [
@@ -1267,7 +1267,7 @@
   {
     "id": "cavatelli-al-sugo",
     "nameIt": "Cavatelli al sugo",
-    "nameSk": null,
+    "nameSk": "Cavatelli s klobásou a brokolicou",
     "regionId": "molise",
     "pastaShapeId": "cavatelli",
     "keyIngredientIds": [
@@ -1301,7 +1301,7 @@
   {
     "id": "spaghetti-alle-vongole",
     "nameIt": "Spaghetti alle vongole",
-    "nameSk": null,
+    "nameSk": "Špagety s mušľami vongole",
     "regionId": "campania",
     "pastaShapeId": "spaghetti",
     "keyIngredientIds": [
@@ -1349,7 +1349,7 @@
   {
     "id": "ziti-alla-genovese",
     "nameIt": "Ziti alla genovese",
-    "nameSk": null,
+    "nameSk": "Ziti s hovädzo-cibuľovou omáčkou",
     "regionId": "campania",
     "pastaShapeId": "ziti",
     "keyIngredientIds": [
@@ -1394,7 +1394,7 @@
   {
     "id": "spaghetti-alla-puttanesca",
     "nameIt": "Spaghetti alla puttanesca",
-    "nameSk": null,
+    "nameSk": "Špagety puttanesca",
     "regionId": "campania",
     "pastaShapeId": "spaghetti",
     "keyIngredientIds": [
@@ -1436,7 +1436,7 @@
   {
     "id": "paccheri-ai-frutti-di-mare",
     "nameIt": "Paccheri ai frutti di mare",
-    "nameSk": null,
+    "nameSk": "Paccheri s morskými plodmi",
     "regionId": "campania",
     "pastaShapeId": "paccheri",
     "keyIngredientIds": [
@@ -1476,7 +1476,7 @@
   {
     "id": "orecchiette-alle-cime-di-rapa",
     "nameIt": "Orecchiette alle cime di rapa",
-    "nameSk": null,
+    "nameSk": "Orecchiette s kelom siatym",
     "regionId": "puglia",
     "pastaShapeId": "orecchiette",
     "keyIngredientIds": [
@@ -1517,7 +1517,7 @@
   {
     "id": "ciceri-e-tria",
     "nameIt": "Ciceri e tria",
-    "nameSk": null,
+    "nameSk": "Cestoviny s cícerom",
     "regionId": "puglia",
     "pastaShapeId": "tria",
     "keyIngredientIds": [
@@ -1558,7 +1558,7 @@
   {
     "id": "strascinati-con-mollica-e-peperoni-cruschi",
     "nameIt": "Strascinati con mollica e peperoni cruschi",
-    "nameSk": null,
+    "nameSk": "Strascinati so strúhankou a chrumkavými paprikami",
     "regionId": "basilicata",
     "pastaShapeId": "strascinati",
     "keyIngredientIds": [
@@ -1598,7 +1598,7 @@
   {
     "id": "ravioli-alla-potentina",
     "nameIt": "Ravioli alla potentina",
-    "nameSk": null,
+    "nameSk": "Ravioli po potenzsky (s jahňacím ragú)",
     "regionId": "basilicata",
     "pastaShapeId": "ravioli",
     "keyIngredientIds": [
@@ -1645,7 +1645,7 @@
   {
     "id": "fileja-alla-silana",
     "nameIt": "Fileja alla Silana",
-    "nameSk": null,
+    "nameSk": "Fileja po silansky (s hríbmi a klobásou)",
     "regionId": "calabria",
     "pastaShapeId": "fileja",
     "keyIngredientIds": [
@@ -1682,7 +1682,7 @@
   {
     "id": "rigatoni-alla-silana",
     "nameIt": "Rigatoni alla Silana",
-    "nameSk": null,
+    "nameSk": "Rigatoni po silansky",
     "regionId": "calabria",
     "pastaShapeId": "rigatoni",
     "keyIngredientIds": [
@@ -1709,7 +1709,7 @@
   {
     "id": "pasta-alla-norma",
     "nameIt": "Pasta alla Norma",
-    "nameSk": null,
+    "nameSk": "Cestoviny alla Norma (s baklažánom)",
     "regionId": "sicilia",
     "pastaShapeId": "rigatoni",
     "keyIngredientIds": [
@@ -1756,7 +1756,7 @@
   {
     "id": "busiate-al-pesto-trapanese",
     "nameIt": "Busiate al pesto trapanese",
-    "nameSk": null,
+    "nameSk": "Busiate s trapanským pestom",
     "regionId": "sicilia",
     "pastaShapeId": "busiate",
     "keyIngredientIds": [
@@ -1796,7 +1796,7 @@
   {
     "id": "pasta-con-le-sarde",
     "nameIt": "Pasta con le sarde",
-    "nameSk": null,
+    "nameSk": "Cestoviny so sardinkami",
     "regionId": "sicilia",
     "pastaShapeId": "bucatini",
     "keyIngredientIds": [
@@ -1844,7 +1844,7 @@
   {
     "id": "malloreddus-alla-campidanese",
     "nameIt": "Malloreddus alla Campidanese",
-    "nameSk": null,
+    "nameSk": "Malloreddus po campidansky",
     "regionId": "sardegna",
     "pastaShapeId": "malloreddus",
     "keyIngredientIds": [
@@ -1885,7 +1885,7 @@
   {
     "id": "fregola-con-la-bottarga",
     "nameIt": "Fregola con la bottarga",
-    "nameSk": null,
+    "nameSk": "Fregola so sušenou rybacou ikrou",
     "regionId": "sardegna",
     "pastaShapeId": "fregola",
     "keyIngredientIds": [
@@ -1932,7 +1932,7 @@
   {
     "id": "culurgiones",
     "nameIt": "Culurgiones",
-    "nameSk": null,
+    "nameSk": "Culurgiones (plnené knedličky)",
     "regionId": "sardegna",
     "pastaShapeId": "culurgiones",
     "keyIngredientIds": [
@@ -1979,7 +1979,7 @@
   {
     "id": "spaghetti-aglio-olio-e-peperoncino",
     "nameIt": "Spaghetti aglio, olio e peperoncino",
-    "nameSk": null,
+    "nameSk": "Špagety s cesnakom, olejom a čili",
     "regionId": "campania",
     "pastaShapeId": "spaghetti",
     "keyIngredientIds": [
@@ -2008,7 +2008,7 @@
   {
     "id": "spaghetti-alla-nerano",
     "nameIt": "Spaghetti alla Nerano",
-    "nameSk": null,
+    "nameSk": "Špagety alla Nerano (s cuketou)",
     "regionId": "campania",
     "pastaShapeId": "spaghetti",
     "keyIngredientIds": [
@@ -2037,7 +2037,7 @@
   {
     "id": "gnocchi-alla-sorrentina",
     "nameIt": "Gnocchi alla sorrentina",
-    "nameSk": null,
+    "nameSk": "Zapekané halušky po sorrentsky",
     "regionId": "campania",
     "pastaShapeId": "gnocchi",
     "keyIngredientIds": [
@@ -2066,7 +2066,7 @@
   {
     "id": "rigatoni-alla-gricia",
     "nameIt": "Rigatoni alla gricia",
-    "nameSk": null,
+    "nameSk": "Rigatoni alla gricia (s bravčovým bôčikom)",
     "regionId": "lazio",
     "pastaShapeId": "rigatoni",
     "keyIngredientIds": [
@@ -2094,7 +2094,7 @@
   {
     "id": "penne-allarrabbiata",
     "nameIt": "Penne all'arrabbiata",
-    "nameSk": null,
+    "nameSk": "Pikantné penne s paradajkovou omáčkou",
     "regionId": "lazio",
     "pastaShapeId": "penne",
     "keyIngredientIds": [
@@ -2122,7 +2122,7 @@
   {
     "id": "pasta-e-ceci",
     "nameIt": "Pasta e ceci",
-    "nameSk": null,
+    "nameSk": "Cestovinová polievka s cícerom",
     "regionId": "lazio",
     "pastaShapeId": "ditali",
     "keyIngredientIds": [
@@ -2152,7 +2152,7 @@
   {
     "id": "cappellacci-di-zucca",
     "nameIt": "Cappellacci di zucca",
-    "nameSk": null,
+    "nameSk": "Klobúčiky s tekvicovou plnkou",
     "regionId": "emilia-romagna",
     "pastaShapeId": "cappellacci",
     "keyIngredientIds": [
@@ -2182,7 +2182,7 @@
   {
     "id": "spaghetti-al-nero-di-seppia",
     "nameIt": "Spaghetti al nero di seppia",
-    "nameSk": null,
+    "nameSk": "Čierne špagety so sépiovým atramentom",
     "regionId": "veneto",
     "pastaShapeId": "spaghetti",
     "keyIngredientIds": [
@@ -2212,7 +2212,7 @@
   {
     "id": "maccheroni-al-ferretto",
     "nameIt": "Maccheroni al ferretto",
-    "nameSk": null,
+    "nameSk": "Ručne točené makaróny s mäsovou omáčkou",
     "regionId": "calabria",
     "pastaShapeId": "fileja",
     "keyIngredientIds": [
@@ -2240,7 +2240,7 @@
   {
     "id": "fusilli-al-ferretto",
     "nameIt": "Fusilli al ferretto",
-    "nameSk": null,
+    "nameSk": "Ručne točené fusilli s paradajkovou omáčkou",
     "regionId": "basilicata",
     "pastaShapeId": "fusilli",
     "keyIngredientIds": [

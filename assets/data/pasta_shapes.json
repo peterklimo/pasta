@@ -4,6 +4,7 @@
     "name": "Tajarin",
     "category": "cerstve",
     "description": "Tenke vajecne rezance z Piemontu, bohate na zltka.",
+    "composition": "Hladká pšeničná múka a veľký podiel vaječných žĺtkov.",
     "imagePath": "assets/images/shapes/tajarin.jpg"
   },
   {
@@ -11,6 +12,7 @@
     "name": "Agnolotti del plin",
     "category": "plnene",
     "description": "Male stipnute plnene vrecuska z juzneho Piemontu.",
+    "composition": "Vaječné cesto (múka a vajcia) plnené zvyškami pečeného mäsa.",
     "imagePath": "assets/images/shapes/agnolotti-del-plin.jpg"
   },
   {
@@ -18,6 +20,7 @@
     "name": "Fettuccine di castagne",
     "category": "cerstve",
     "description": "Rezance z gastanoveho cesta, typicke pre Valle d'Aosta.",
+    "composition": "Gaštanová múka, pšeničná múka a vajcia.",
     "imagePath": "assets/images/shapes/fettuccine-di-castagne.jpg"
   },
   {
@@ -25,6 +28,7 @@
     "name": "Chnefflene",
     "category": "halusky_knedle",
     "description": "Drobne haluskovite cestoviny alpskeho typu.",
+    "composition": "Hladká múka, vajcia a mlieko - riedke haluškové cesto.",
     "imagePath": "assets/images/shapes/chnefflene.jpg"
   },
   {
@@ -32,6 +36,7 @@
     "name": "Maltagliati",
     "category": "cerstve",
     "description": "Nepravidelne narezane kusky plocheho cesta do polievok.",
+    "composition": "Vaječné cesto (múka a vajcia), nepravidelne narezané.",
     "imagePath": "assets/images/shapes/maltagliati.jpg"
   },
   {
@@ -39,6 +44,7 @@
     "name": "Pizzoccheri",
     "category": "cerstve",
     "description": "Pohankove rezance z oblasti Valtelliny (Lombardsko).",
+    "composition": "Pohánková múka, pšeničná múka a voda.",
     "imagePath": "assets/images/shapes/pizzoccheri.jpg"
   },
   {
@@ -46,6 +52,7 @@
     "name": "Casoncelli",
     "category": "plnene",
     "description": "Plnene cestoviny typu ravioli z Lombardska.",
+    "composition": "Vaječné cesto plnené zvyškami pečeného mäsa a strúhankou.",
     "imagePath": "assets/images/shapes/casoncelli.jpg"
   },
   {
@@ -53,6 +60,7 @@
     "name": "Canederli",
     "category": "halusky_knedle",
     "description": "Chlebove knedlicky z Trentino-Alto Adige.",
+    "composition": "Starý chlieb, mlieko, vajcia a múka.",
     "imagePath": "assets/images/shapes/canederli.jpg"
   },
   {
@@ -60,6 +68,7 @@
     "name": "Spatzle",
     "category": "halusky_knedle",
     "description": "Drobne haluskovite cestoviny z alpskych oblasti.",
+    "composition": "Hladká múka, vajcia a voda alebo mlieko.",
     "imagePath": "assets/images/shapes/spatzle.jpg"
   },
   {
@@ -67,6 +76,7 @@
     "name": "Bigoli",
     "category": "susene",
     "description": "Hrube celozrnne cestoviny z Benatska, pretlacane cez bigolaro.",
+    "composition": "Celozrnná alebo pšeničná múka a vajcia (niekedy kačacie).",
     "imagePath": "assets/images/shapes/bigoli.jpg"
   },
   {
@@ -74,6 +84,7 @@
     "name": "Cjarsons",
     "category": "plnene",
     "description": "Polmesiacikove plnene ravioli z Friuli-Venezia Giulia.",
+    "composition": "Vaječné cesto plnené zemiakmi, tvarohom, bylinkami a ovocím.",
     "imagePath": "assets/images/shapes/cjarsons.jpg"
   },
   {
@@ -81,6 +92,7 @@
     "name": "Gnocchi",
     "category": "cerstve",
     "description": "Halusky zo zemiakov alebo tekvice.",
+    "composition": "Varené zemiaky (prípadne tekvica) a múka.",
     "imagePath": "assets/images/shapes/gnocchi.jpg"
   },
   {
@@ -88,6 +100,7 @@
     "name": "Trofie",
     "category": "cerstve",
     "description": "Kratke krutene cestoviny z Ligurie, typicke k pestu.",
+    "composition": "Pšeničná múka a voda, ručne krútené.",
     "imagePath": "assets/images/shapes/trofie.jpg"
   },
   {
@@ -95,6 +108,7 @@
     "name": "Trenette",
     "category": "susene",
     "description": "Ploche uzke rezance z Ligurie.",
+    "composition": "Pšeničná múka a voda, bez vajec.",
     "imagePath": "assets/images/shapes/trenette.jpg"
   },
   {
@@ -102,6 +116,7 @@
     "name": "Tagliatelle",
     "category": "cerstve",
     "description": "Ploche vajecne rezance typicke pre Emilia-Romagna.",
+    "composition": "Hladká pšeničná múka a vajcia.",
     "imagePath": "assets/images/shapes/tagliatelle.jpg"
   },
   {
@@ -109,6 +124,7 @@
     "name": "Tortellini",
     "category": "plnene",
     "description": "Male prstencove plnene cestoviny z Emilia-Romagna.",
+    "composition": "Vaječné cesto plnené bravčovým mäsom, prosciuttom, mortadelou a parmezánom.",
     "imagePath": "assets/images/shapes/tortellini.jpg"
   },
   {
@@ -116,6 +132,7 @@
     "name": "Lasagne",
     "category": "cerstve",
     "description": "Ploche vrstvene platy cesta na zapekanie.",
+    "composition": "Hladká pšeničná múka a vajcia.",
     "imagePath": "assets/images/shapes/lasagne.jpg"
   },
   {
@@ -123,6 +140,7 @@
     "name": "Pici",
     "category": "cerstve",
     "description": "Hrube rucne valcovane spagety z Toskanska.",
+    "composition": "Pšeničná múka, voda a trocha oleja, bez vajec.",
     "imagePath": "assets/images/shapes/pici.jpg"
   },
   {
@@ -130,6 +148,7 @@
     "name": "Pappardelle",
     "category": "cerstve",
     "description": "Siroke vajecne rezance z Toskanska.",
+    "composition": "Hladká pšeničná múka a vajcia.",
     "imagePath": "assets/images/shapes/pappardelle.jpg"
   },
   {
@@ -137,6 +156,7 @@
     "name": "Strangozzi",
     "category": "cerstve",
     "description": "Rucne robene rezance z Umbrie, podobne tagliatelle.",
+    "composition": "Pšeničná múka a voda, bez vajec.",
     "imagePath": "assets/images/shapes/strangozzi.jpg"
   },
   {
@@ -144,6 +164,7 @@
     "name": "Umbricelli",
     "category": "cerstve",
     "description": "Hrube rucne robene spagety z Umbrie.",
+    "composition": "Pšeničná múka a voda, ručne valcované.",
     "imagePath": "assets/images/shapes/umbricelli.jpg"
   },
   {
@@ -151,6 +172,7 @@
     "name": "Vincisgrassi",
     "category": "cerstve",
     "description": "Vrstvene cestoviny typu lasagne z regionu Marche.",
+    "composition": "Hladká pšeničná múka a vajcia.",
     "imagePath": "assets/images/shapes/vincisgrassi.jpg"
   },
   {
@@ -158,6 +180,7 @@
     "name": "Tagliolini",
     "category": "cerstve",
     "description": "Velmi tenke vajecne rezance.",
+    "composition": "Hladká pšeničná múka a vajcia, veľmi tenko krájané.",
     "imagePath": "assets/images/shapes/tagliolini.jpg"
   },
   {
@@ -165,6 +188,7 @@
     "name": "Spaghetti",
     "category": "susene",
     "description": "Klasicke okruhle susene cestoviny.",
+    "composition": "Tvrdá pšeničná múka (semolina) a voda.",
     "imagePath": "assets/images/shapes/spaghetti.jpg"
   },
   {
@@ -172,6 +196,7 @@
     "name": "Bucatini",
     "category": "susene",
     "description": "Hrubsie spagety s dierkou v strede, typicke pre Lazio.",
+    "composition": "Tvrdá pšeničná múka (semolina) a voda.",
     "imagePath": "assets/images/shapes/bucatini.jpg"
   },
   {
@@ -179,6 +204,7 @@
     "name": "Tonnarelli",
     "category": "cerstve",
     "description": "Hranate vajecne cestoviny podobne spagetam.",
+    "composition": "Hladká pšeničná múka a vajcia, hranatý prierez.",
     "imagePath": "assets/images/shapes/tonnarelli.jpg"
   },
   {
@@ -186,6 +212,7 @@
     "name": "Spaghetti alla chitarra",
     "category": "cerstve",
     "description": "Hranate spagety rezane na dreveno-drotenej 'gitare' z Abruzza.",
+    "composition": "Vaječné cesto rezané na strunovej 'gitare'.",
     "imagePath": "assets/images/shapes/spaghetti-alla-chitarra.jpg"
   },
   {
@@ -193,6 +220,7 @@
     "name": "Sagne",
     "category": "cerstve",
     "description": "Kratke tagliatelle typicke pre Abruzzo.",
+    "composition": "Hladká pšeničná múka a vajcia.",
     "imagePath": "assets/images/shapes/sagne.jpg"
   },
   {
@@ -200,6 +228,7 @@
     "name": "Cavatelli",
     "category": "cerstve",
     "description": "Male pretocene cestoviny s drazkou z Molise a juzneho Talianska.",
+    "composition": "Tvrdá pšeničná múka (semolina) a voda, bez vajec.",
     "imagePath": "assets/images/shapes/cavatelli.jpg"
   },
   {
@@ -207,6 +236,7 @@
     "name": "Ziti",
     "category": "susene",
     "description": "Dlhe rurkovite cestoviny, pred varenim sa lamu.",
+    "composition": "Tvrdá pšeničná múka (semolina) a voda.",
     "imagePath": "assets/images/shapes/ziti.jpg"
   },
   {
@@ -214,6 +244,7 @@
     "name": "Paccheri",
     "category": "susene",
     "description": "Velke hladke rurkovite cestoviny z Kampanska.",
+    "composition": "Tvrdá pšeničná múka (semolina) a voda.",
     "imagePath": "assets/images/shapes/paccheri.jpg"
   },
   {
@@ -221,6 +252,7 @@
     "name": "Orecchiette",
     "category": "cerstve",
     "description": "Cestoviny v tvare usok, typicke pre Apuliu.",
+    "composition": "Tvrdá pšeničná múka (semolina) a voda, bez vajec.",
     "imagePath": "assets/images/shapes/orecchiette.jpg"
   },
   {
@@ -228,6 +260,7 @@
     "name": "Tria",
     "category": "susene",
     "description": "Cast cestovin je vyprazana, typicke pre jedlo Ciceri e tria.",
+    "composition": "Tvrdá pšeničná múka a voda, časť sa vypráža na oleji.",
     "imagePath": "assets/images/shapes/tria.jpg"
   },
   {
@@ -235,6 +268,7 @@
     "name": "Strascinati",
     "category": "cerstve",
     "description": "Pretahovane cestoviny podobne orecchiette, z Basilicaty.",
+    "composition": "Tvrdá pšeničná múka (semolina) a voda.",
     "imagePath": "assets/images/shapes/strascinati.jpg"
   },
   {
@@ -242,6 +276,7 @@
     "name": "Ravioli",
     "category": "plnene",
     "description": "Stvorcove plnene cestoviny.",
+    "composition": "Vaječné cesto plnené podľa receptu (mäso, syr alebo zelenina).",
     "imagePath": "assets/images/shapes/ravioli.jpg"
   },
   {
@@ -249,6 +284,7 @@
     "name": "Fileja",
     "category": "cerstve",
     "description": "Dlhe krutene cestoviny z Kalabrie.",
+    "composition": "Tvrdá pšeničná múka a voda, ručne točené okolo tenkého drôtu.",
     "imagePath": "assets/images/shapes/fileja.jpg"
   },
   {
@@ -256,6 +292,7 @@
     "name": "Rigatoni",
     "category": "susene",
     "description": "Rurkovite ryhovane cestoviny.",
+    "composition": "Tvrdá pšeničná múka (semolina) a voda.",
     "imagePath": "assets/images/shapes/rigatoni.jpg"
   },
   {
@@ -263,6 +300,7 @@
     "name": "Busiate",
     "category": "cerstve",
     "description": "Krutene cestoviny zo Sicilie.",
+    "composition": "Tvrdá pšeničná múka a voda, ručne krútené okolo ihlice.",
     "imagePath": "assets/images/shapes/busiate.jpg"
   },
   {
@@ -270,6 +308,7 @@
     "name": "Malloreddus",
     "category": "cerstve",
     "description": "Drobne ryhovane 'gnocchetti' zo Sardinie.",
+    "composition": "Krupica z tvrdej pšenice, voda a niekedy šafran.",
     "imagePath": "assets/images/shapes/malloreddus.jpg"
   },
   {
@@ -277,6 +316,7 @@
     "name": "Fregola",
     "category": "cerstve",
     "description": "Drobne pripekane guliocky z cesta, sardinska obdoba kuskusu.",
+    "composition": "Krupica z tvrdej pšenice a voda, opekaná do zlatista.",
     "imagePath": "assets/images/shapes/fregola.jpg"
   },
   {
@@ -284,6 +324,7 @@
     "name": "Culurgiones",
     "category": "plnene",
     "description": "Plnene cestoviny podobne knedlickam zo Sardinie.",
+    "composition": "Cesto z tvrdej pšeničnej múky a vody, plnené zemiakmi, mätou a syrom.",
     "imagePath": "assets/images/shapes/culurgiones.jpg"
   },
   {
@@ -291,6 +332,7 @@
     "name": "Penne",
     "category": "susene",
     "description": "Kratke sikmo rezane rurkovite cestoviny.",
+    "composition": "Tvrdá pšeničná múka (semolina) a voda.",
     "imagePath": "assets/images/shapes/penne.jpg"
   },
   {
@@ -298,6 +340,7 @@
     "name": "Ditali",
     "category": "susene",
     "description": "Velmi kratke rurkovite cestoviny do polievok, typicke pre pasta e ceci/fagioli.",
+    "composition": "Tvrdá pšeničná múka (semolina) a voda.",
     "imagePath": "assets/images/shapes/ditali.jpg"
   },
   {
@@ -305,6 +348,7 @@
     "name": "Cappellacci",
     "category": "plnene",
     "description": "Plnene cestoviny v tvare malych klobucikov, specialita Ferrary (Emilia-Romagna).",
+    "composition": "Vaječné cesto plnené tekvicou a parmezánom.",
     "imagePath": "assets/images/shapes/cappellacci.jpg"
   },
   {
@@ -312,6 +356,7 @@
     "name": "Fusilli",
     "category": "cerstve",
     "description": "Kratke skrutkovite cestoviny, v juznom Taliansku rucne tocene okolo tenkeho drotu (ferretto).",
+    "composition": "Tvrdá pšeničná múka a voda, ručne točené okolo tenkého drôtu.",
     "imagePath": "assets/images/shapes/fusilli.jpg"
   }
 ]

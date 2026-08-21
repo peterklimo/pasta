@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../state/providers.dart';
+import '../widgets/pasta_shape_icon.dart';
 
 class ShapeDetailScreen extends ConsumerWidget {
   const ShapeDetailScreen({super.key, required this.shapeId});
@@ -30,7 +31,16 @@ class ShapeDetailScreen extends ConsumerWidget {
           body: ListView(
             padding: const EdgeInsets.all(16),
             children: [
+              Center(child: PastaShapeIcon(shapeId: shape.id, size: 120)),
+              const SizedBox(height: 16),
               Text(shape.description),
+              if (shape.composition.isNotEmpty) ...[
+                const SizedBox(height: 16),
+                Text('Zloženie cesta',
+                    style: Theme.of(context).textTheme.titleMedium),
+                const SizedBox(height: 4),
+                Text(shape.composition),
+              ],
               const SizedBox(height: 16),
               Text('Jedlá s týmto tvarom',
                   style: Theme.of(context).textTheme.titleMedium),

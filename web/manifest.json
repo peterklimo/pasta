@@ -1,11 +1,11 @@
 {
-    "name": "talianske_cestoviny",
-    "short_name": "talianske_cestoviny",
+    "name": "Pastaverse",
+    "short_name": "Pastaverse",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Objavuj talianske regionálne cestoviny podľa regiónu, surovín, ceny a času varenia.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

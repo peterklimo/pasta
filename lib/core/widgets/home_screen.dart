@@ -8,7 +8,7 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Talianske cestoviny')),
+      appBar: AppBar(title: const Text('Pastaverse')),
       body: GridView.count(
         padding: const EdgeInsets.all(16),
         crossAxisCount: 2,

@@ -20,6 +20,7 @@ class PastaShape {
   final String name;
   final PastaShapeCategory category;
   final String description;
+  final String composition;
   final String imagePath;
 
   const PastaShape({
@@ -27,6 +28,7 @@ class PastaShape {
     required this.name,
     required this.category,
     this.description = '',
+    this.composition = '',
     this.imagePath = '',
   });
 
@@ -35,6 +37,7 @@ class PastaShape {
         name: json['name'] as String,
         category: pastaShapeCategoryFromJson(json['category'] as String),
         description: (json['description'] as String?) ?? '',
+        composition: (json['composition'] as String?) ?? '',
         imagePath: (json['imagePath'] as String?) ?? '',
       );
 }

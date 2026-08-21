@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../state/providers.dart';
+import '../widgets/pasta_shape_icon.dart';
 
 class ShapeCatalogScreen extends ConsumerWidget {
   const ShapeCatalogScreen({super.key});
@@ -22,7 +23,7 @@ class ShapeCatalogScreen extends ConsumerWidget {
             crossAxisCount: 2,
             mainAxisSpacing: 12,
             crossAxisSpacing: 12,
-            childAspectRatio: 1.3,
+            childAspectRatio: 0.95,
           ),
           itemCount: repo.pastaShapes.length,
           itemBuilder: (context, index) {
@@ -37,6 +38,8 @@ class ShapeCatalogScreen extends ConsumerWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     mainAxisAlignment: MainAxisAlignment.end,
                     children: [
+                      PastaShapeIcon(shapeId: shape.id, size: 56),
+                      const SizedBox(height: 8),
                       Text(shape.name,
                           style: Theme.of(context).textTheme.titleMedium),
                       Text('$dishCount jedál'),
